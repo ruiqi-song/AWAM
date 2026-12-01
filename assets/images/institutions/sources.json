@@ -83,5 +83,11 @@
     "source": "Latest AWAM manuscript, first-page Microsoft Research logo",
     "sha256": "3bc27b66eddf57c3a09920b8c9a2cf34024af424023c09e03b1f52a22b7dd24e",
     "processing": "Extracted PDF image with its original alpha mask"
+  },
+  {
+    "file": "microsoft-2012.png",
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Microsoft_logo_%282012%29.svg/960px-Microsoft_logo_%282012%29.svg.png",
+    "sha256": "d34f6d761754bef55f17ffccdb28c2bf17d84e8f3796ba8431cddecec8b637e7",
+    "processing": "none"
   }
 ]
