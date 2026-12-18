@@ -1,0 +1,296 @@
+[
+  {
+    "source_id": "align_blocks",
+    "task": "align_blocks",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "arrange_largest_number",
+    "task": "arrange_largest_number",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "arrange_largest_number_random",
+    "task": "arrange_largest_number_random",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "build_tower",
+    "task": "build_tower",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "classify_objects",
+    "task": "classify_objects",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "classify_objects_by_language",
+    "task": "classify_objects_by_language",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "cover_blocks",
+    "task": "cover_blocks",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "deposit_coin",
+    "task": "deposit_coin",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "fasten_screws",
+    "task": "fasten_screws",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "fill_egg_holder",
+    "task": "fill_egg_holder",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "fill_pen_holder",
+    "task": "fill_pen_holder",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "general_pickup",
+    "task": "general_pickup",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "hang_mugs",
+    "task": "hang_mugs",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "hang_mugs_random",
+    "task": "hang_mugs_random",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "imitate_sorting_sequence",
+    "task": "imitate_sorting_sequence",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "insert_key",
+    "task": "insert_key",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "insert_tubes",
+    "task": "insert_tubes",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "make_kong",
+    "task": "make_kong",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "make_toast",
+    "task": "make_toast",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "make_toast_random",
+    "task": "make_toast_random",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "match_and_pick_from_conveyor",
+    "task": "match_and_pick_from_conveyor",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "organize_table",
+    "task": "organize_table",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "pack_objects_into_box",
+    "task": "pack_objects_into_box",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "pack_objects_into_box_random",
+    "task": "pack_objects_into_box_random",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "pick_from_conveyor_by_image",
+    "task": "pick_from_conveyor_by_image",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "play_Xylophone",
+    "task": "play_Xylophone",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "play_stacking_toy",
+    "task": "play_stacking_toy",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "play_tic_tac_toe",
+    "task": "play_tic_tac_toe",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "plug_in_charger",
+    "task": "plug_in_charger",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "pour_balls_into_vase",
+    "task": "pour_balls_into_vase",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "press_by_number",
+    "task": "press_by_number",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "push_T",
+    "task": "push_T",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "push_T_random",
+    "task": "push_T_random",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "put_bottles_into_dustbin",
+    "task": "put_bottles_into_dustbin",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "solve_equation",
+    "task": "solve_equation",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "sort_nesting_dolls_by_size",
+    "task": "sort_nesting_dolls_by_size",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "sort_nesting_dolls_by_size_random",
+    "task": "sort_nesting_dolls_by_size_random",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "stack_blocks",
+    "task": "stack_blocks",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "stack_blocks_by_language",
+    "task": "stack_blocks_by_language",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "stack_blocks_random",
+    "task": "stack_blocks_random",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "stack_bowls",
+    "task": "stack_bowls",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "stack_bowls_random",
+    "task": "stack_bowls_random",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "store_laptop_and_headphones",
+    "task": "store_laptop_and_headphones",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "store_laptop_and_headphones_random",
+    "task": "store_laptop_and_headphones_random",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "store_tools_in_toolbox",
+    "task": "store_tools_in_toolbox",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "swap_T",
+    "task": "swap_T",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "swap_blocks",
+    "task": "swap_blocks",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "sweep_blocks",
+    "task": "sweep_blocks",
+    "layout": 0,
+    "physics_device": "cuda"
+  },
+  {
+    "source_id": "sweep_blocks_random",
+    "task": "sweep_blocks_random",
+    "layout": 0,
+    "physics_device": "cuda"
+  }
+]

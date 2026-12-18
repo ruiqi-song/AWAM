@@ -1,0 +1,460 @@
+{
+  "task": "stack_blocks",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Stack the three blocks with different textures.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__stack_blocks__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "ba46654f0282bc11a8db943338565ed44a6399a4f8a96c0cc25159de46b816ba",
+  "skills": [
+    {
+      "skill_name": "arrange_objects",
+      "start_frame": 0,
+      "end_frame": 235,
+      "arguments": {
+        "objects": "all blocks on the table",
+        "relation": "into a vertical stack"
+      },
+      "instruction": "Arrange all blocks on the table into a vertical stack."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 236,
+      "end_frame": 266,
+      "arguments": {},
+      "instruction": ""
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "stack_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        34
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          72
+        ],
+        "right": [
+          0,
+          34
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 72,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 34,
+          "arguments": {
+            "target": "a block",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a block"
+        }
+      },
+      "instruction": "Grasp a block with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a block"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__stack_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "ba46654f0282bc11a8db943338565ed44a6399a4f8a96c0cc25159de46b816ba",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__stack_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "ba46654f0282bc11a8db943338565ed44a6399a4f8a96c0cc25159de46b816ba",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "a block"
+        }
+      }
+    },
+    {
+      "task": "stack_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        35,
+        72
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          72
+        ],
+        "right": [
+          35,
+          72
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 72,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 35,
+          "end_frame": 72,
+          "arguments": {
+            "placement_relation": "in the middle of the table",
+            "target": "the block",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Place",
+          "object": "the block",
+          "reference": "in the middle of the table"
+        }
+      },
+      "instruction": "Place the block in the middle of the table with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Place",
+          "object": "the block",
+          "reference": "in the middle of the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__stack_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "ba46654f0282bc11a8db943338565ed44a6399a4f8a96c0cc25159de46b816ba",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__stack_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "ba46654f0282bc11a8db943338565ed44a6399a4f8a96c0cc25159de46b816ba",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Place",
+          "object": "the block",
+          "reference": "in the middle of the table"
+        }
+      }
+    },
+    {
+      "task": "stack_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        73,
+        117
+      ],
+      "source_segments": {
+        "left": [
+          73,
+          117
+        ],
+        "right": [
+          73,
+          117
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 73,
+          "end_frame": 117,
+          "arguments": {
+            "target": "another uncaught block",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 73,
+          "end_frame": 117,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "another uncaught block"
+        }
+      },
+      "instruction": "Grasp another uncaught block with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "another uncaught block"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__stack_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "ba46654f0282bc11a8db943338565ed44a6399a4f8a96c0cc25159de46b816ba",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__stack_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "ba46654f0282bc11a8db943338565ed44a6399a4f8a96c0cc25159de46b816ba",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "another uncaught block"
+        }
+      }
+    },
+    {
+      "task": "stack_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        118,
+        156
+      ],
+      "source_segments": {
+        "left": [
+          118,
+          156
+        ],
+        "right": [
+          118,
+          266
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 118,
+          "end_frame": 156,
+          "arguments": {
+            "placement_relation": "on top of the first block in the middle of the table",
+            "target": "the block",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 118,
+          "end_frame": 266,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the block",
+          "reference": "on top of the first block in the middle of the table"
+        }
+      },
+      "instruction": "Precisely place the block on top of the first block in the middle of the table with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the block",
+          "reference": "on top of the first block in the middle of the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__stack_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "ba46654f0282bc11a8db943338565ed44a6399a4f8a96c0cc25159de46b816ba",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__stack_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "ba46654f0282bc11a8db943338565ed44a6399a4f8a96c0cc25159de46b816ba",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the block",
+          "reference": "on top of the first block in the middle of the table"
+        }
+      }
+    },
+    {
+      "task": "stack_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 5,
+      "interval": [
+        157,
+        195
+      ],
+      "source_segments": {
+        "left": [
+          157,
+          195
+        ],
+        "right": [
+          118,
+          266
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 157,
+          "end_frame": 195,
+          "arguments": {
+            "target": "the last uncaught block",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 118,
+          "end_frame": 266,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the last uncaught block"
+        }
+      },
+      "instruction": "Grasp the last uncaught block with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the last uncaught block"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__stack_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "ba46654f0282bc11a8db943338565ed44a6399a4f8a96c0cc25159de46b816ba",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__stack_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "ba46654f0282bc11a8db943338565ed44a6399a4f8a96c0cc25159de46b816ba",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the last uncaught block"
+        }
+      }
+    },
+    {
+      "task": "stack_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 6,
+      "interval": [
+        196,
+        235
+      ],
+      "source_segments": {
+        "left": [
+          196,
+          235
+        ],
+        "right": [
+          118,
+          266
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 196,
+          "end_frame": 235,
+          "arguments": {
+            "placement_relation": "on top of the stack in the middle of the table",
+            "target": "the block",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 118,
+          "end_frame": 266,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the block",
+          "reference": "on top of the stack in the middle of the table"
+        }
+      },
+      "instruction": "Precisely place the block on top of the stack in the middle of the table with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the block",
+          "reference": "on top of the stack in the middle of the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__stack_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "ba46654f0282bc11a8db943338565ed44a6399a4f8a96c0cc25159de46b816ba",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__stack_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "ba46654f0282bc11a8db943338565ed44a6399a4f8a96c0cc25159de46b816ba",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the block",
+          "reference": "on top of the stack in the middle of the table"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "a block",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "another uncaught block",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_2",
+      "referring_expression": "the block",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_3",
+      "referring_expression": "the last uncaught block",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

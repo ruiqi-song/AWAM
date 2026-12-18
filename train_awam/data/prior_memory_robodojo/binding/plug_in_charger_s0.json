@@ -1,0 +1,277 @@
+{
+  "task": "plug_in_charger",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Plug the charger into the power strip.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__plug_in_charger__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "e4cb95fb7348848256c2d926c2cbcb7b809bfe1c87518d3dfe0579484d57b564",
+  "skills": [
+    {
+      "skill_name": "acquire_objects",
+      "start_frame": 0,
+      "end_frame": 31,
+      "arguments": {
+        "objects": "the charger",
+        "arm": "right"
+      },
+      "instruction": "Pick up the charger with the right arm."
+    },
+    {
+      "skill_name": "handover",
+      "start_frame": 32,
+      "end_frame": 127,
+      "arguments": {
+        "target": "the charger",
+        "giver_arm": "right",
+        "receiver_arm": "left"
+      },
+      "instruction": "Pass the charger from the right arm to the left arm, releasing it only after the receiving arm holds it."
+    },
+    {
+      "skill_name": "place_objects",
+      "start_frame": 128,
+      "end_frame": 172,
+      "arguments": {
+        "constraint": "with the plug fully inserted",
+        "destination": "into the power strip",
+        "objects": "the charger"
+      },
+      "instruction": "Place the charger into the power strip with the plug fully inserted."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 173,
+      "end_frame": 194,
+      "arguments": {},
+      "instruction": ""
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "plug_in_charger",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        31
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          31
+        ],
+        "right": [
+          0,
+          31
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 31,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 31,
+          "arguments": {
+            "target": "the charger",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the charger"
+        }
+      },
+      "instruction": "Grasp the charger with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the charger"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__plug_in_charger__arx_x5__0.annotation.json",
+      "annotation_sha256": "e4cb95fb7348848256c2d926c2cbcb7b809bfe1c87518d3dfe0579484d57b564",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__plug_in_charger__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e4cb95fb7348848256c2d926c2cbcb7b809bfe1c87518d3dfe0579484d57b564",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the charger"
+        }
+      }
+    },
+    {
+      "task": "plug_in_charger",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        32,
+        127
+      ],
+      "source_segments": {
+        "left": [
+          32,
+          127
+        ],
+        "right": [
+          32,
+          127
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Handover",
+          "start_frame": 32,
+          "end_frame": 127,
+          "arguments": {
+            "target": "the charger",
+            "giver_arm": "right",
+            "receiver_arm": "left",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Handover",
+          "start_frame": 32,
+          "end_frame": 127,
+          "arguments": {
+            "target": "the charger",
+            "giver_arm": "right",
+            "receiver_arm": "left",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the charger",
+          "giver_arm": "right",
+          "receiver_arm": "left"
+        }
+      },
+      "instruction": "Pass the charger from the right arm to the left arm, releasing it only after the receiving arm holds it.",
+      "mode": "handover",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the charger",
+          "giver_arm": "right",
+          "receiver_arm": "left"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__plug_in_charger__arx_x5__0.annotation.json",
+      "annotation_sha256": "e4cb95fb7348848256c2d926c2cbcb7b809bfe1c87518d3dfe0579484d57b564",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__plug_in_charger__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e4cb95fb7348848256c2d926c2cbcb7b809bfe1c87518d3dfe0579484d57b564",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the charger",
+          "giver_arm": "right",
+          "receiver_arm": "left"
+        }
+      }
+    },
+    {
+      "task": "plug_in_charger",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        128,
+        172
+      ],
+      "source_segments": {
+        "left": [
+          128,
+          172
+        ],
+        "right": [
+          128,
+          172
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Insert",
+          "start_frame": 128,
+          "end_frame": 172,
+          "arguments": {
+            "object": "the charger",
+            "target": "the power strip",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 128,
+          "end_frame": 172,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Insert",
+          "object": "the charger",
+          "reference": "the power strip"
+        }
+      },
+      "instruction": "Insert the charger into the power strip with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Insert",
+          "object": "the charger",
+          "reference": "the power strip"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__plug_in_charger__arx_x5__0.annotation.json",
+      "annotation_sha256": "e4cb95fb7348848256c2d926c2cbcb7b809bfe1c87518d3dfe0579484d57b564",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__plug_in_charger__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e4cb95fb7348848256c2d926c2cbcb7b809bfe1c87518d3dfe0579484d57b564",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Insert",
+          "object": "the charger",
+          "reference": "the power strip"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "the charger",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

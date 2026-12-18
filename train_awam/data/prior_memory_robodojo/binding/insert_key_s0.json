@@ -1,0 +1,350 @@
+{
+  "task": "insert_key",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Pick up the key, hand it over to the other hand, insert it into the keyhole, then turn it.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__insert_key__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "be530df0c9d2a0a20a543e43f3c882c5b22e2995af4eb86ce144e6b9952b0860",
+  "skills": [
+    {
+      "skill_name": "acquire_objects",
+      "start_frame": 0,
+      "end_frame": 30,
+      "arguments": {
+        "objects": "the key",
+        "arm": "right"
+      },
+      "instruction": "Pick up the key with the right arm."
+    },
+    {
+      "skill_name": "handover",
+      "start_frame": 31,
+      "end_frame": 104,
+      "arguments": {
+        "target": "the key",
+        "giver_arm": "right",
+        "receiver_arm": "left"
+      },
+      "instruction": "Pass the key from the right arm to the left arm, releasing it only after the receiving arm holds it."
+    },
+    {
+      "skill_name": "use_tool",
+      "start_frame": 105,
+      "end_frame": 174,
+      "arguments": {
+        "effect": "turn",
+        "goal": "after inserting the key into the key hole",
+        "target": "lock",
+        "tool": "key"
+      },
+      "instruction": "Use the key to turn the lock after inserting the key into the key hole."
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "insert_key",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        30
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          30
+        ],
+        "right": [
+          0,
+          30
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 30,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 30,
+          "arguments": {
+            "target": "the key on the table",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the key on the table"
+        }
+      },
+      "instruction": "Grasp the key on the table with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the key on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__insert_key__arx_x5__0.annotation.json",
+      "annotation_sha256": "be530df0c9d2a0a20a543e43f3c882c5b22e2995af4eb86ce144e6b9952b0860",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__insert_key__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "be530df0c9d2a0a20a543e43f3c882c5b22e2995af4eb86ce144e6b9952b0860",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the key on the table"
+        }
+      }
+    },
+    {
+      "task": "insert_key",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        31,
+        104
+      ],
+      "source_segments": {
+        "left": [
+          31,
+          104
+        ],
+        "right": [
+          31,
+          104
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Handover",
+          "start_frame": 31,
+          "end_frame": 104,
+          "arguments": {
+            "target": "the key",
+            "giver_arm": "right",
+            "receiver_arm": "left",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Handover",
+          "start_frame": 31,
+          "end_frame": 104,
+          "arguments": {
+            "target": "the key",
+            "giver_arm": "right",
+            "receiver_arm": "left",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the key",
+          "giver_arm": "right",
+          "receiver_arm": "left"
+        }
+      },
+      "instruction": "Pass the key from the right arm to the left arm, releasing it only after the receiving arm holds it.",
+      "mode": "handover",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the key",
+          "giver_arm": "right",
+          "receiver_arm": "left"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__insert_key__arx_x5__0.annotation.json",
+      "annotation_sha256": "be530df0c9d2a0a20a543e43f3c882c5b22e2995af4eb86ce144e6b9952b0860",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__insert_key__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "be530df0c9d2a0a20a543e43f3c882c5b22e2995af4eb86ce144e6b9952b0860",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the key",
+          "giver_arm": "right",
+          "receiver_arm": "left"
+        }
+      }
+    },
+    {
+      "task": "insert_key",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        105,
+        159
+      ],
+      "source_segments": {
+        "left": [
+          105,
+          159
+        ],
+        "right": [
+          105,
+          159
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Insert",
+          "start_frame": 105,
+          "end_frame": 159,
+          "arguments": {
+            "object": "the key",
+            "target": "the key hole",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 105,
+          "end_frame": 159,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Insert",
+          "object": "the key",
+          "reference": "the key hole"
+        }
+      },
+      "instruction": "Insert the key into the key hole with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Insert",
+          "object": "the key",
+          "reference": "the key hole"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__insert_key__arx_x5__0.annotation.json",
+      "annotation_sha256": "be530df0c9d2a0a20a543e43f3c882c5b22e2995af4eb86ce144e6b9952b0860",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__insert_key__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "be530df0c9d2a0a20a543e43f3c882c5b22e2995af4eb86ce144e6b9952b0860",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Insert",
+          "object": "the key",
+          "reference": "the key hole"
+        }
+      }
+    },
+    {
+      "task": "insert_key",
+      "episode": 0,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        160,
+        174
+      ],
+      "source_segments": {
+        "left": [
+          160,
+          174
+        ],
+        "right": [
+          160,
+          174
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Twist",
+          "start_frame": 160,
+          "end_frame": 174,
+          "arguments": {
+            "axis_reference": "the key hole",
+            "direction": "clockwise",
+            "goal_condition": "about 90 degrees",
+            "target": "the key",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 160,
+          "end_frame": 174,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Twist",
+          "object": "the key",
+          "reference": "the key hole",
+          "direction": "clockwise"
+        }
+      },
+      "instruction": "Twist the key clockwise around the axis of the key hole with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Twist",
+          "object": "the key",
+          "reference": "the key hole",
+          "direction": "clockwise"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__insert_key__arx_x5__0.annotation.json",
+      "annotation_sha256": "be530df0c9d2a0a20a543e43f3c882c5b22e2995af4eb86ce144e6b9952b0860",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__insert_key__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "be530df0c9d2a0a20a543e43f3c882c5b22e2995af4eb86ce144e6b9952b0860",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Twist",
+          "object": "the key",
+          "reference": "the key hole",
+          "direction": "clockwise"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "the key",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "the key on the table",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

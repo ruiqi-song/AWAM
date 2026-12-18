@@ -1,0 +1,876 @@
+{
+  "task": "cover_blocks",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Cover the blocks from left to right, remember their colors, then uncover them in the order: red, green, and blue.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__cover_blocks__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "562e42e8a9b752a5e7b1fb238cfa0d4f0bdc0ac68773c9b4e52dbee049872cdc",
+  "skills": [
+    {
+      "skill_name": "place_objects",
+      "start_frame": 0,
+      "end_frame": 241,
+      "arguments": {
+        "constraint": "from left to right",
+        "destination": "over the blocks",
+        "objects": "the cups"
+      },
+      "instruction": "Place the cups over the blocks from left to right."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 242,
+      "end_frame": 271,
+      "arguments": {},
+      "instruction": ""
+    },
+    {
+      "skill_name": "place_objects",
+      "start_frame": 272,
+      "end_frame": 522,
+      "arguments": {
+        "constraint": "in the order of red, green and blue",
+        "destination": "away from the blocks",
+        "objects": "the cups"
+      },
+      "instruction": "Place the cups away from the blocks in the order of red, green and blue."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 523,
+      "end_frame": 554,
+      "arguments": {},
+      "instruction": ""
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "cover_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        31
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          31
+        ],
+        "right": [
+          0,
+          151
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 31,
+          "arguments": {
+            "target": "the cup on the left",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 151,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the cup on the left"
+        }
+      },
+      "instruction": "Grasp the cup on the left with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the cup on the left"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__cover_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "562e42e8a9b752a5e7b1fb238cfa0d4f0bdc0ac68773c9b4e52dbee049872cdc",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__cover_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "562e42e8a9b752a5e7b1fb238cfa0d4f0bdc0ac68773c9b4e52dbee049872cdc",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the cup on the left"
+        }
+      }
+    },
+    {
+      "task": "cover_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        32,
+        73
+      ],
+      "source_segments": {
+        "left": [
+          32,
+          73
+        ],
+        "right": [
+          0,
+          151
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 32,
+          "end_frame": 73,
+          "arguments": {
+            "placement_relation": "over the block above the cup",
+            "target": "the cup on the left",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 151,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the cup on the left",
+          "reference": "over the block above the cup"
+        }
+      },
+      "instruction": "Precisely place the cup on the left over the block above the cup with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the cup on the left",
+          "reference": "over the block above the cup"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__cover_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "562e42e8a9b752a5e7b1fb238cfa0d4f0bdc0ac68773c9b4e52dbee049872cdc",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__cover_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "562e42e8a9b752a5e7b1fb238cfa0d4f0bdc0ac68773c9b4e52dbee049872cdc",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the cup on the left",
+          "reference": "over the block above the cup"
+        }
+      }
+    },
+    {
+      "task": "cover_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        74,
+        107
+      ],
+      "source_segments": {
+        "left": [
+          74,
+          107
+        ],
+        "right": [
+          0,
+          151
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 74,
+          "end_frame": 107,
+          "arguments": {
+            "target": "the cup in the middle",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 151,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the cup in the middle"
+        }
+      },
+      "instruction": "Grasp the cup in the middle with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the cup in the middle"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__cover_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "562e42e8a9b752a5e7b1fb238cfa0d4f0bdc0ac68773c9b4e52dbee049872cdc",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__cover_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "562e42e8a9b752a5e7b1fb238cfa0d4f0bdc0ac68773c9b4e52dbee049872cdc",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the cup in the middle"
+        }
+      }
+    },
+    {
+      "task": "cover_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        108,
+        151
+      ],
+      "source_segments": {
+        "left": [
+          108,
+          151
+        ],
+        "right": [
+          0,
+          151
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 108,
+          "end_frame": 151,
+          "arguments": {
+            "placement_relation": "over the block above the cup",
+            "target": "the cup in the middle",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 151,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the cup in the middle",
+          "reference": "over the block above the cup"
+        }
+      },
+      "instruction": "Precisely place the cup in the middle over the block above the cup with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the cup in the middle",
+          "reference": "over the block above the cup"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__cover_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "562e42e8a9b752a5e7b1fb238cfa0d4f0bdc0ac68773c9b4e52dbee049872cdc",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__cover_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "562e42e8a9b752a5e7b1fb238cfa0d4f0bdc0ac68773c9b4e52dbee049872cdc",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the cup in the middle",
+          "reference": "over the block above the cup"
+        }
+      }
+    },
+    {
+      "task": "cover_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 5,
+      "interval": [
+        152,
+        200
+      ],
+      "source_segments": {
+        "left": [
+          152,
+          200
+        ],
+        "right": [
+          152,
+          200
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 152,
+          "end_frame": 200,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 152,
+          "end_frame": 200,
+          "arguments": {
+            "target": "the cup on the right",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the cup on the right"
+        }
+      },
+      "instruction": "Grasp the cup on the right with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the cup on the right"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__cover_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "562e42e8a9b752a5e7b1fb238cfa0d4f0bdc0ac68773c9b4e52dbee049872cdc",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__cover_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "562e42e8a9b752a5e7b1fb238cfa0d4f0bdc0ac68773c9b4e52dbee049872cdc",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the cup on the right"
+        }
+      }
+    },
+    {
+      "task": "cover_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 6,
+      "interval": [
+        201,
+        241
+      ],
+      "source_segments": {
+        "left": [
+          201,
+          345
+        ],
+        "right": [
+          201,
+          241
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 201,
+          "end_frame": 345,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 201,
+          "end_frame": 241,
+          "arguments": {
+            "placement_relation": "over the block above the cup",
+            "target": "the cup on the right",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the cup on the right",
+          "reference": "over the block above the cup"
+        }
+      },
+      "instruction": "Precisely place the cup on the right over the block above the cup with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the cup on the right",
+          "reference": "over the block above the cup"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__cover_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "562e42e8a9b752a5e7b1fb238cfa0d4f0bdc0ac68773c9b4e52dbee049872cdc",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__cover_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "562e42e8a9b752a5e7b1fb238cfa0d4f0bdc0ac68773c9b4e52dbee049872cdc",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the cup on the right",
+          "reference": "over the block above the cup"
+        }
+      }
+    },
+    {
+      "task": "cover_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 8,
+      "interval": [
+        272,
+        304
+      ],
+      "source_segments": {
+        "left": [
+          201,
+          345
+        ],
+        "right": [
+          272,
+          304
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 201,
+          "end_frame": 345,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 272,
+          "end_frame": 304,
+          "arguments": {
+            "target": "the cup on the right",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the cup on the right"
+        }
+      },
+      "instruction": "Grasp the cup on the right with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the cup on the right"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__cover_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "562e42e8a9b752a5e7b1fb238cfa0d4f0bdc0ac68773c9b4e52dbee049872cdc",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__cover_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "562e42e8a9b752a5e7b1fb238cfa0d4f0bdc0ac68773c9b4e52dbee049872cdc",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the cup on the right"
+        }
+      }
+    },
+    {
+      "task": "cover_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 9,
+      "interval": [
+        305,
+        345
+      ],
+      "source_segments": {
+        "left": [
+          201,
+          345
+        ],
+        "right": [
+          305,
+          345
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 201,
+          "end_frame": 345,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 305,
+          "end_frame": 345,
+          "arguments": {
+            "placement_relation": "below the block",
+            "target": "the cup on the right",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Place",
+          "object": "the cup on the right",
+          "reference": "below the block"
+        }
+      },
+      "instruction": "Place the cup on the right below the block with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Place",
+          "object": "the cup on the right",
+          "reference": "below the block"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__cover_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "562e42e8a9b752a5e7b1fb238cfa0d4f0bdc0ac68773c9b4e52dbee049872cdc",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__cover_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "562e42e8a9b752a5e7b1fb238cfa0d4f0bdc0ac68773c9b4e52dbee049872cdc",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Place",
+          "object": "the cup on the right",
+          "reference": "below the block"
+        }
+      }
+    },
+    {
+      "task": "cover_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 10,
+      "interval": [
+        346,
+        387
+      ],
+      "source_segments": {
+        "left": [
+          346,
+          387
+        ],
+        "right": [
+          346,
+          387
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 346,
+          "end_frame": 387,
+          "arguments": {
+            "target": "the cup on the left",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 346,
+          "end_frame": 387,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the cup on the left"
+        }
+      },
+      "instruction": "Grasp the cup on the left with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the cup on the left"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__cover_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "562e42e8a9b752a5e7b1fb238cfa0d4f0bdc0ac68773c9b4e52dbee049872cdc",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__cover_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "562e42e8a9b752a5e7b1fb238cfa0d4f0bdc0ac68773c9b4e52dbee049872cdc",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the cup on the left"
+        }
+      }
+    },
+    {
+      "task": "cover_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 11,
+      "interval": [
+        388,
+        428
+      ],
+      "source_segments": {
+        "left": [
+          388,
+          428
+        ],
+        "right": [
+          388,
+          428
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 388,
+          "end_frame": 428,
+          "arguments": {
+            "placement_relation": "below the block",
+            "target": "the cup on the left",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 388,
+          "end_frame": 428,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Place",
+          "object": "the cup on the left",
+          "reference": "below the block"
+        }
+      },
+      "instruction": "Place the cup on the left below the block with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Place",
+          "object": "the cup on the left",
+          "reference": "below the block"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__cover_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "562e42e8a9b752a5e7b1fb238cfa0d4f0bdc0ac68773c9b4e52dbee049872cdc",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__cover_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "562e42e8a9b752a5e7b1fb238cfa0d4f0bdc0ac68773c9b4e52dbee049872cdc",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Place",
+          "object": "the cup on the left",
+          "reference": "below the block"
+        }
+      }
+    },
+    {
+      "task": "cover_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 12,
+      "interval": [
+        429,
+        477
+      ],
+      "source_segments": {
+        "left": [
+          429,
+          477
+        ],
+        "right": [
+          429,
+          477
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 429,
+          "end_frame": 477,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 429,
+          "end_frame": 477,
+          "arguments": {
+            "target": "the cup in the middle",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the cup in the middle"
+        }
+      },
+      "instruction": "Grasp the cup in the middle with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the cup in the middle"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__cover_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "562e42e8a9b752a5e7b1fb238cfa0d4f0bdc0ac68773c9b4e52dbee049872cdc",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__cover_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "562e42e8a9b752a5e7b1fb238cfa0d4f0bdc0ac68773c9b4e52dbee049872cdc",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the cup in the middle"
+        }
+      }
+    },
+    {
+      "task": "cover_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 13,
+      "interval": [
+        478,
+        522
+      ],
+      "source_segments": {
+        "left": [
+          478,
+          554
+        ],
+        "right": [
+          478,
+          522
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 478,
+          "end_frame": 554,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 478,
+          "end_frame": 522,
+          "arguments": {
+            "placement_relation": "below the block",
+            "target": "the cup in the middle",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Place",
+          "object": "the cup in the middle",
+          "reference": "below the block"
+        }
+      },
+      "instruction": "Place the cup in the middle below the block with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Place",
+          "object": "the cup in the middle",
+          "reference": "below the block"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__cover_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "562e42e8a9b752a5e7b1fb238cfa0d4f0bdc0ac68773c9b4e52dbee049872cdc",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__cover_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "562e42e8a9b752a5e7b1fb238cfa0d4f0bdc0ac68773c9b4e52dbee049872cdc",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Place",
+          "object": "the cup in the middle",
+          "reference": "below the block"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "the cup in the middle",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "the cup on the left",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_2",
+      "referring_expression": "the cup on the right",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Current BiCoord Memory
+
+18 tasks, v13 condition catalog. Decision workflow aligned to current RoboDojo: Global-before-Family bootstrap, observation attribution in Prompt, task requirements distinct from route preference, evidence-based continuation/provisional advancement/repair and controller responsibilities. Active globals are BiCoord Primitive and adapted Strategy; Failure placeholder and historical Perception are inactive. BiCoord Primitive, all18 Families and bindings preserved. No imported RoboDojo fixed execution schedules. Online effectiveness NOT_RUN. See lineage/robodojo_alignment_20261125.json.

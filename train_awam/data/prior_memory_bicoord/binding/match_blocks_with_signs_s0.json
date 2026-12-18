@@ -1,0 +1,794 @@
+{
+  "actor_attributes": {},
+  "instruction": "Place the cuboid on the corresponding target area based on the size of its bottom face.",
+  "object_registry": [
+    {
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+      "instance_id": "semantic-role:4a436d3c8f2a4bf6f5f1",
+      "referring_expression": "the block on the left"
+    },
+    {
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+      "instance_id": "semantic-role:d146947e85738224e5d6",
+      "referring_expression": "the middle area"
+    },
+    {
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+      "instance_id": "semantic-role:75175d9e32ff8caf7155",
+      "referring_expression": "the right gripper"
+    },
+    {
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+      "instance_id": "semantic-role:12f673dd204f0a60c0e5",
+      "referring_expression": "the block in the middle"
+    },
+    {
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+      "instance_id": "semantic-role:8fa5e50bc7c37554404b",
+      "referring_expression": "the grey pad on the top"
+    },
+    {
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+      "instance_id": "semantic-role:c1494ca290b962aa1293",
+      "referring_expression": "the block on the right"
+    },
+    {
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+      "instance_id": "semantic-role:50284f2d9f8795746de1",
+      "referring_expression": "the grey pad in the middle"
+    },
+    {
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+      "instance_id": "semantic-role:f0c5f9cd66fc261dcef9",
+      "referring_expression": "the grey pad on the bottom"
+    }
+  ],
+  "records": [
+    {
+      "arguments": {
+        "left_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:4a436d3c8f2a4bf6f5f1",
+          "referring_expression": "the block on the left"
+        }
+      },
+      "binding_provider": "corrected_train_source_semantic_role",
+      "primitive_id": "match_blocks_with_signs/corrected/0",
+      "released_step": {
+        "dependency": "none",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "controller": "left",
+          "instruction_template": "grasp.pick_up/v1",
+          "primitive": "Grasp",
+          "target": "the block on the left",
+          "termination_contract": {
+            "end": "stable control established",
+            "excludes": [
+              "destination transport"
+            ],
+            "goal": "establish stable control",
+            "start": "goal-directed acquisition approach"
+          }
+        },
+        "local_execution_goal": "Pick up the block on the left with the left arm.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": null,
+        "schema_version": "12.0",
+        "step_id": "116c9d5316413469715c11f3a5a50ae949a739fb0850668b9f6966524d19c4d2"
+      },
+      "released_wam_condition": "Pick up the block on the left with the left arm.",
+      "source_interval": [
+        0,
+        64
+      ],
+      "type": "Grasp"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:4a436d3c8f2a4bf6f5f1",
+          "referring_expression": "the block on the left"
+        },
+        "left_reference": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:d146947e85738224e5d6",
+          "referring_expression": "the middle area"
+        },
+        "right_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:75175d9e32ff8caf7155",
+          "referring_expression": "the right gripper"
+        },
+        "right_reference": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:4a436d3c8f2a4bf6f5f1",
+          "referring_expression": "the block on the left"
+        }
+      },
+      "binding_provider": "corrected_train_source_semantic_role",
+      "primitive_id": "match_blocks_with_signs/corrected/1",
+      "released_step": {
+        "dependency": "asymmetric",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "destination": "the middle area",
+          "instruction_template": "carry.move_to_destination/v2",
+          "position_goal": {
+            "instruction": "reach toward the middle area while retaining control"
+          },
+          "primitive": "Carry",
+          "reference_relation": "toward",
+          "target": "the block on the left",
+          "termination_contract": {
+            "end": "intermediate destination reached with control retained",
+            "excludes": [
+              "empty-arm motion",
+              "final placement transport"
+            ],
+            "goal": "controlled transport to an independently useful intermediate destination",
+            "start": "stable control plus purposeful intermediate transport"
+          }
+        },
+        "local_execution_goal": "Move the block on the left toward the middle area with the left arm while you align the right gripper with the block on the left using the right arm.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "alignment_goal": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "referring_expression": "reach the receiving pose relative to the block on the left"
+          },
+          "instruction_template": "align.target_reference/v2",
+          "primitive": "Align",
+          "reference": {
+            "binding_provider": "same_episode_acquisition_and_control_continuity",
+            "binding_status": "EPISODE_LOCAL_CONTROL_CONTINUITY_BOUND",
+            "instance_uid": "bicoord__match_blocks_with_signs__clean__0/object/left-acquisition-0",
+            "referring_expression": "the block on the left"
+          },
+          "target": "the right gripper",
+          "termination_contract": {
+            "end": "declared relation reached",
+            "excludes": [
+              "unverifiable generic motion"
+            ],
+            "goal": "establish an independently verifiable geometric relation",
+            "start": "purposeful relative-pose correction"
+          }
+        },
+        "schema_version": "12.0",
+        "step_id": "e9ca30780ea4e475b8040484fd9bb89cf9339052c161e73c060d6c2a31d38214"
+      },
+      "released_wam_condition": "Move the block on the left toward the middle area with the left arm while you align the right gripper with the block on the left using the right arm.",
+      "source_interval": [
+        65,
+        135
+      ],
+      "type": "Carry+Align"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:4a436d3c8f2a4bf6f5f1",
+          "referring_expression": "the block on the left"
+        },
+        "right_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:4a436d3c8f2a4bf6f5f1",
+          "referring_expression": "the block on the left"
+        }
+      },
+      "binding_provider": "corrected_train_source_semantic_role",
+      "primitive_id": "match_blocks_with_signs/corrected/2",
+      "released_step": {
+        "dependency": "handover",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "giver_arm": "left",
+          "instruction_template": "handover.pass_between_arms/v2",
+          "primitive": "Handover",
+          "receiver_arm": "right",
+          "target": {
+            "binding_provider": "same_episode_acquisition_and_control_continuity",
+            "binding_status": "EPISODE_LOCAL_CONTROL_CONTINUITY_BOUND",
+            "instance_uid": "bicoord__match_blocks_with_signs__clean__0/object/left-acquisition-0",
+            "referring_expression": "the block on the left"
+          },
+          "termination_contract": {
+            "end": "receiver stable control and giver release complete",
+            "excludes": [
+              "receiver approach",
+              "pre-transfer giver Carry"
+            ],
+            "goal": "transfer stable control from giver to receiver",
+            "invariants": [
+              "two synchronized lanes",
+              "same target",
+              "same roles",
+              "same transfer_id"
+            ],
+            "start": "receiver effective contact or gripper-close onset"
+          },
+          "transfer_id": "bicoord__match_blocks_with_signs__clean__0/handover/65-172"
+        },
+        "local_execution_goal": "Pass the block on the left from the left arm to the right arm.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "giver_arm": "left",
+          "instruction_template": "handover.pass_between_arms/v2",
+          "primitive": "Handover",
+          "receiver_arm": "right",
+          "target": {
+            "binding_provider": "same_episode_acquisition_and_control_continuity",
+            "binding_status": "EPISODE_LOCAL_CONTROL_CONTINUITY_BOUND",
+            "instance_uid": "bicoord__match_blocks_with_signs__clean__0/object/left-acquisition-0",
+            "referring_expression": "the block on the left"
+          },
+          "termination_contract": {
+            "end": "receiver stable control and giver release complete",
+            "excludes": [
+              "receiver approach",
+              "pre-transfer giver Carry"
+            ],
+            "goal": "transfer stable control from giver to receiver",
+            "invariants": [
+              "two synchronized lanes",
+              "same target",
+              "same roles",
+              "same transfer_id"
+            ],
+            "start": "receiver effective contact or gripper-close onset"
+          },
+          "transfer_id": "bicoord__match_blocks_with_signs__clean__0/handover/65-172"
+        },
+        "schema_version": "12.0",
+        "step_id": "fc4a61a5bf2aeab07f55aaeec2c941c79796b2ca8d4193b4be45620fa9cf72af"
+      },
+      "released_wam_condition": "Pass the block on the left from the left arm to the right arm.",
+      "source_interval": [
+        136,
+        172
+      ],
+      "type": "Handover+Handover"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:12f673dd204f0a60c0e5",
+          "referring_expression": "the block in the middle"
+        },
+        "right_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:4a436d3c8f2a4bf6f5f1",
+          "referring_expression": "the block on the left"
+        },
+        "right_reference": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:8fa5e50bc7c37554404b",
+          "referring_expression": "the grey pad on the top"
+        }
+      },
+      "binding_provider": "corrected_train_source_semantic_role",
+      "primitive_id": "match_blocks_with_signs/corrected/3",
+      "released_step": {
+        "dependency": "parallel",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "controller": "left",
+          "instruction_template": "grasp.pick_up/v1",
+          "primitive": "Grasp",
+          "target": "the block in the middle",
+          "termination_contract": {
+            "end": "stable control established",
+            "excludes": [
+              "destination transport"
+            ],
+            "goal": "establish stable control",
+            "start": "goal-directed acquisition approach"
+          }
+        },
+        "local_execution_goal": "Pick up the block in the middle with the left arm and place the block on the left onto the grey pad on the top with the right arm.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "destination": "the grey pad on the top",
+          "instruction_template": "place.target_relation/v2",
+          "placement_relation": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "instance_uid": "bicoord__match_blocks_with_signs__clean__0/relation/onto_the_grey_pad_on_the_top",
+            "referring_expression": "onto the grey pad on the top"
+          },
+          "primitive": "Place",
+          "reference_relation": "onto",
+          "target": "the block on the left",
+          "termination_contract": {
+            "end": "final relation, release, and stabilization established",
+            "excludes": [
+              "independent intermediate transport"
+            ],
+            "goal": "establish the final relation, release, and stabilize",
+            "start": "final-destination transport after stable control"
+          }
+        },
+        "schema_version": "12.0",
+        "step_id": "025acb158b3e7f65fe6b5f47c283a0c782724d2784994a4b3b6bd69a80787bb4"
+      },
+      "released_wam_condition": "Pick up the block in the middle with the left arm and place the block on the left onto the grey pad on the top with the right arm.",
+      "source_interval": [
+        173,
+        256
+      ],
+      "type": "Grasp+Place"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:12f673dd204f0a60c0e5",
+          "referring_expression": "the block in the middle"
+        },
+        "left_reference": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:d146947e85738224e5d6",
+          "referring_expression": "the middle area"
+        },
+        "right_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:75175d9e32ff8caf7155",
+          "referring_expression": "the right gripper"
+        },
+        "right_reference": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:12f673dd204f0a60c0e5",
+          "referring_expression": "the block in the middle"
+        }
+      },
+      "binding_provider": "corrected_train_source_semantic_role",
+      "primitive_id": "match_blocks_with_signs/corrected/4",
+      "released_step": {
+        "dependency": "asymmetric",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "destination": "the middle area",
+          "instruction_template": "carry.move_to_destination/v2",
+          "position_goal": {
+            "instruction": "reach toward the middle area while retaining control"
+          },
+          "primitive": "Carry",
+          "reference_relation": "toward",
+          "target": "the block in the middle",
+          "termination_contract": {
+            "end": "intermediate destination reached with control retained",
+            "excludes": [
+              "empty-arm motion",
+              "final placement transport"
+            ],
+            "goal": "controlled transport to an independently useful intermediate destination",
+            "start": "stable control plus purposeful intermediate transport"
+          }
+        },
+        "local_execution_goal": "Move the block in the middle toward the middle area with the left arm while you align the right gripper with the block in the middle using the right arm.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "alignment_goal": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "referring_expression": "reach the receiving pose relative to the block in the middle"
+          },
+          "instruction_template": "align.target_reference/v2",
+          "primitive": "Align",
+          "reference": {
+            "binding_provider": "same_episode_acquisition_and_control_continuity",
+            "binding_status": "EPISODE_LOCAL_CONTROL_CONTINUITY_BOUND",
+            "instance_uid": "bicoord__match_blocks_with_signs__clean__0/object/left-acquisition-2",
+            "referring_expression": "the block in the middle"
+          },
+          "target": "the right gripper",
+          "termination_contract": {
+            "end": "declared relation reached",
+            "excludes": [
+              "unverifiable generic motion"
+            ],
+            "goal": "establish an independently verifiable geometric relation",
+            "start": "purposeful relative-pose correction"
+          }
+        },
+        "schema_version": "12.0",
+        "step_id": "2ea558692ba8a83a4b0cd4c84995c7d272f9727e2860d42843aa00b7c48d6ced"
+      },
+      "released_wam_condition": "Move the block in the middle toward the middle area with the left arm while you align the right gripper with the block in the middle using the right arm.",
+      "source_interval": [
+        257,
+        329
+      ],
+      "type": "Carry+Align"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:12f673dd204f0a60c0e5",
+          "referring_expression": "the block in the middle"
+        },
+        "right_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:12f673dd204f0a60c0e5",
+          "referring_expression": "the block in the middle"
+        }
+      },
+      "binding_provider": "corrected_train_source_semantic_role",
+      "primitive_id": "match_blocks_with_signs/corrected/5",
+      "released_step": {
+        "dependency": "handover",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "giver_arm": "left",
+          "instruction_template": "handover.pass_between_arms/v2",
+          "primitive": "Handover",
+          "receiver_arm": "right",
+          "target": {
+            "binding_provider": "same_episode_acquisition_and_control_continuity",
+            "binding_status": "EPISODE_LOCAL_CONTROL_CONTINUITY_BOUND",
+            "instance_uid": "bicoord__match_blocks_with_signs__clean__0/object/left-acquisition-2",
+            "referring_expression": "the block in the middle"
+          },
+          "termination_contract": {
+            "end": "receiver stable control and giver release complete",
+            "excludes": [
+              "receiver approach",
+              "pre-transfer giver Carry"
+            ],
+            "goal": "transfer stable control from giver to receiver",
+            "invariants": [
+              "two synchronized lanes",
+              "same target",
+              "same roles",
+              "same transfer_id"
+            ],
+            "start": "receiver effective contact or gripper-close onset"
+          },
+          "transfer_id": "bicoord__match_blocks_with_signs__clean__0/handover/257-366"
+        },
+        "local_execution_goal": "Pass the block in the middle from the left arm to the right arm.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "giver_arm": "left",
+          "instruction_template": "handover.pass_between_arms/v2",
+          "primitive": "Handover",
+          "receiver_arm": "right",
+          "target": {
+            "binding_provider": "same_episode_acquisition_and_control_continuity",
+            "binding_status": "EPISODE_LOCAL_CONTROL_CONTINUITY_BOUND",
+            "instance_uid": "bicoord__match_blocks_with_signs__clean__0/object/left-acquisition-2",
+            "referring_expression": "the block in the middle"
+          },
+          "termination_contract": {
+            "end": "receiver stable control and giver release complete",
+            "excludes": [
+              "receiver approach",
+              "pre-transfer giver Carry"
+            ],
+            "goal": "transfer stable control from giver to receiver",
+            "invariants": [
+              "two synchronized lanes",
+              "same target",
+              "same roles",
+              "same transfer_id"
+            ],
+            "start": "receiver effective contact or gripper-close onset"
+          },
+          "transfer_id": "bicoord__match_blocks_with_signs__clean__0/handover/257-366"
+        },
+        "schema_version": "12.0",
+        "step_id": "61a7ac6c37e696857510364dfbe1bebe20175801bea9c53f781be4828e3f2712"
+      },
+      "released_wam_condition": "Pass the block in the middle from the left arm to the right arm.",
+      "source_interval": [
+        330,
+        366
+      ],
+      "type": "Handover+Handover"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:c1494ca290b962aa1293",
+          "referring_expression": "the block on the right"
+        },
+        "right_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:12f673dd204f0a60c0e5",
+          "referring_expression": "the block in the middle"
+        },
+        "right_reference": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:50284f2d9f8795746de1",
+          "referring_expression": "the grey pad in the middle"
+        }
+      },
+      "binding_provider": "corrected_train_source_semantic_role",
+      "primitive_id": "match_blocks_with_signs/corrected/6",
+      "released_step": {
+        "dependency": "parallel",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "controller": "left",
+          "instruction_template": "grasp.pick_up/v1",
+          "primitive": "Grasp",
+          "target": "the block on the right",
+          "termination_contract": {
+            "end": "stable control established",
+            "excludes": [
+              "destination transport"
+            ],
+            "goal": "establish stable control",
+            "start": "goal-directed acquisition approach"
+          }
+        },
+        "local_execution_goal": "Pick up the block on the right with the left arm and place the block in the middle onto the grey pad in the middle with the right arm.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "destination": "the grey pad in the middle",
+          "instruction_template": "place.target_relation/v2",
+          "placement_relation": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "instance_uid": "bicoord__match_blocks_with_signs__clean__0/relation/onto_the_grey_pad_in_the_middle",
+            "referring_expression": "onto the grey pad in the middle"
+          },
+          "primitive": "Place",
+          "reference_relation": "onto",
+          "target": "the block in the middle",
+          "termination_contract": {
+            "end": "final relation, release, and stabilization established",
+            "excludes": [
+              "independent intermediate transport"
+            ],
+            "goal": "establish the final relation, release, and stabilize",
+            "start": "final-destination transport after stable control"
+          }
+        },
+        "schema_version": "12.0",
+        "step_id": "9e63477178140771bf81ab23b0d914d6e13e9da3da8882c5d7e2732bb2c36b8e"
+      },
+      "released_wam_condition": "Pick up the block on the right with the left arm and place the block in the middle onto the grey pad in the middle with the right arm.",
+      "source_interval": [
+        367,
+        450
+      ],
+      "type": "Grasp+Place"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:c1494ca290b962aa1293",
+          "referring_expression": "the block on the right"
+        },
+        "left_reference": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:d146947e85738224e5d6",
+          "referring_expression": "the middle area"
+        },
+        "right_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:75175d9e32ff8caf7155",
+          "referring_expression": "the right gripper"
+        },
+        "right_reference": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:c1494ca290b962aa1293",
+          "referring_expression": "the block on the right"
+        }
+      },
+      "binding_provider": "corrected_train_source_semantic_role",
+      "primitive_id": "match_blocks_with_signs/corrected/7",
+      "released_step": {
+        "dependency": "asymmetric",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "destination": "the middle area",
+          "instruction_template": "carry.move_to_destination/v2",
+          "position_goal": {
+            "instruction": "reach toward the middle area while retaining control"
+          },
+          "primitive": "Carry",
+          "reference_relation": "toward",
+          "target": "the block on the right",
+          "termination_contract": {
+            "end": "intermediate destination reached with control retained",
+            "excludes": [
+              "empty-arm motion",
+              "final placement transport"
+            ],
+            "goal": "controlled transport to an independently useful intermediate destination",
+            "start": "stable control plus purposeful intermediate transport"
+          }
+        },
+        "local_execution_goal": "Move the block on the right toward the middle area with the left arm while you align the right gripper with the block on the right using the right arm.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "alignment_goal": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "referring_expression": "reach the receiving pose relative to the block on the right"
+          },
+          "instruction_template": "align.target_reference/v2",
+          "primitive": "Align",
+          "reference": {
+            "binding_provider": "same_episode_acquisition_and_control_continuity",
+            "binding_status": "EPISODE_LOCAL_CONTROL_CONTINUITY_BOUND",
+            "instance_uid": "bicoord__match_blocks_with_signs__clean__0/object/left-acquisition-4",
+            "referring_expression": "the block on the right"
+          },
+          "target": "the right gripper",
+          "termination_contract": {
+            "end": "declared relation reached",
+            "excludes": [
+              "unverifiable generic motion"
+            ],
+            "goal": "establish an independently verifiable geometric relation",
+            "start": "purposeful relative-pose correction"
+          }
+        },
+        "schema_version": "12.0",
+        "step_id": "ecdd6eb24c112c16e054148f9f2a8335ebd758a6b613eee97e22656818781ab5"
+      },
+      "released_wam_condition": "Move the block on the right toward the middle area with the left arm while you align the right gripper with the block on the right using the right arm.",
+      "source_interval": [
+        451,
+        522
+      ],
+      "type": "Carry+Align"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:c1494ca290b962aa1293",
+          "referring_expression": "the block on the right"
+        },
+        "right_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:c1494ca290b962aa1293",
+          "referring_expression": "the block on the right"
+        }
+      },
+      "binding_provider": "corrected_train_source_semantic_role",
+      "primitive_id": "match_blocks_with_signs/corrected/8",
+      "released_step": {
+        "dependency": "handover",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "giver_arm": "left",
+          "instruction_template": "handover.pass_between_arms/v2",
+          "primitive": "Handover",
+          "receiver_arm": "right",
+          "target": {
+            "binding_provider": "same_episode_acquisition_and_control_continuity",
+            "binding_status": "EPISODE_LOCAL_CONTROL_CONTINUITY_BOUND",
+            "instance_uid": "bicoord__match_blocks_with_signs__clean__0/object/left-acquisition-4",
+            "referring_expression": "the block on the right"
+          },
+          "termination_contract": {
+            "end": "receiver stable control and giver release complete",
+            "excludes": [
+              "receiver approach",
+              "pre-transfer giver Carry"
+            ],
+            "goal": "transfer stable control from giver to receiver",
+            "invariants": [
+              "two synchronized lanes",
+              "same target",
+              "same roles",
+              "same transfer_id"
+            ],
+            "start": "receiver effective contact or gripper-close onset"
+          },
+          "transfer_id": "bicoord__match_blocks_with_signs__clean__0/handover/451-559"
+        },
+        "local_execution_goal": "Pass the block on the right from the left arm to the right arm.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "giver_arm": "left",
+          "instruction_template": "handover.pass_between_arms/v2",
+          "primitive": "Handover",
+          "receiver_arm": "right",
+          "target": {
+            "binding_provider": "same_episode_acquisition_and_control_continuity",
+            "binding_status": "EPISODE_LOCAL_CONTROL_CONTINUITY_BOUND",
+            "instance_uid": "bicoord__match_blocks_with_signs__clean__0/object/left-acquisition-4",
+            "referring_expression": "the block on the right"
+          },
+          "termination_contract": {
+            "end": "receiver stable control and giver release complete",
+            "excludes": [
+              "receiver approach",
+              "pre-transfer giver Carry"
+            ],
+            "goal": "transfer stable control from giver to receiver",
+            "invariants": [
+              "two synchronized lanes",
+              "same target",
+              "same roles",
+              "same transfer_id"
+            ],
+            "start": "receiver effective contact or gripper-close onset"
+          },
+          "transfer_id": "bicoord__match_blocks_with_signs__clean__0/handover/451-559"
+        },
+        "schema_version": "12.0",
+        "step_id": "8c4df361de4b1e6598ca9ec33e67d1767aff202b5eb55cdfbfc817b2bc9fb7f1"
+      },
+      "released_wam_condition": "Pass the block on the right from the left arm to the right arm.",
+      "source_interval": [
+        523,
+        559
+      ],
+      "type": "Handover+Handover"
+    },
+    {
+      "arguments": {
+        "right_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:c1494ca290b962aa1293",
+          "referring_expression": "the block on the right"
+        },
+        "right_reference": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:f0c5f9cd66fc261dcef9",
+          "referring_expression": "the grey pad on the bottom"
+        }
+      },
+      "binding_provider": "corrected_train_source_semantic_role",
+      "primitive_id": "match_blocks_with_signs/corrected/9",
+      "released_step": {
+        "dependency": "none",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": null,
+        "local_execution_goal": "Place the block on the right onto the grey pad on the bottom with the right arm.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "destination": "the grey pad on the bottom",
+          "instruction_template": "place.target_relation/v2",
+          "placement_relation": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "instance_uid": "bicoord__match_blocks_with_signs__clean__0/relation/onto_the_grey_pad_on_the_bottom",
+            "referring_expression": "onto the grey pad on the bottom"
+          },
+          "primitive": "Place",
+          "reference_relation": "onto",
+          "target": "the block on the right",
+          "termination_contract": {
+            "end": "final relation, release, and stabilization established",
+            "excludes": [
+              "independent intermediate transport"
+            ],
+            "goal": "establish the final relation, release, and stabilize",
+            "start": "final-destination transport after stable control"
+          }
+        },
+        "schema_version": "12.0",
+        "step_id": "f73539173949b0f12e9c3c771618452dfbfeb0a1bfc7d4c28b2a7f0dc6aac872"
+      },
+      "released_wam_condition": "Place the block on the right onto the grey pad on the bottom with the right arm.",
+      "source_interval": [
+        560,
+        640
+      ],
+      "type": "Place"
+    }
+  ],
+  "source_episode": 0,
+  "sources": [
+    {
+      "path": "data/datasets/primitivewam_13/samples.jsonl",
+      "sha256": "15211a596108aa4f6c670837eddc2b8ef697f856725c3553e25234c34e6b56a7"
+    }
+  ]
+}

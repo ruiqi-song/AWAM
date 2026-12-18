@@ -1,0 +1,179 @@
+{
+  "task": "match_and_pick_from_conveyor",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Remember the first object on the conveyor, then pick the matching object when it appears again.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__match_and_pick_from_conveyor__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "0e154ebbb0ac826a8c10f67b39ed3c7c8f0ef363c76e47b9af5540a6e0772db3",
+  "skills": [
+    {
+      "skill_name": "observe",
+      "start_frame": 0,
+      "end_frame": 405,
+      "arguments": {},
+      "instruction": "Observe."
+    },
+    {
+      "skill_name": "acquire_objects",
+      "start_frame": 406,
+      "end_frame": 473,
+      "arguments": {
+        "objects": "the toy frog",
+        "arm": "right"
+      },
+      "instruction": "Pick up the toy frog with the right arm."
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "match_and_pick_from_conveyor",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        406,
+        457
+      ],
+      "source_segments": {
+        "left": [
+          406,
+          473
+        ],
+        "right": [
+          406,
+          457
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 406,
+          "end_frame": 473,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 406,
+          "end_frame": 457,
+          "arguments": {
+            "target": "the toy frog",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the toy frog"
+        }
+      },
+      "instruction": "Grasp the toy frog with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the toy frog"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__match_and_pick_from_conveyor__arx_x5__0.annotation.json",
+      "annotation_sha256": "0e154ebbb0ac826a8c10f67b39ed3c7c8f0ef363c76e47b9af5540a6e0772db3",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__match_and_pick_from_conveyor__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "0e154ebbb0ac826a8c10f67b39ed3c7c8f0ef363c76e47b9af5540a6e0772db3",
+      "executable_capability": false,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the toy frog"
+        }
+      },
+      "capability_support_status": "UNSUPPORTED_INSUFFICIENT_EXPERT_EPISODES"
+    },
+    {
+      "task": "match_and_pick_from_conveyor",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        458,
+        473
+      ],
+      "source_segments": {
+        "left": [
+          406,
+          473
+        ],
+        "right": [
+          458,
+          473
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 406,
+          "end_frame": 473,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Carry",
+          "start_frame": 458,
+          "end_frame": 473,
+          "arguments": {
+            "destination": "suspended in the air",
+            "target": "the toy frog",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Carry",
+          "object": "the toy frog",
+          "reference": "to a position suspended in the air"
+        }
+      },
+      "instruction": "Move the toy frog to a position suspended in the air with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Carry",
+          "object": "the toy frog",
+          "reference": "to a position suspended in the air"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__match_and_pick_from_conveyor__arx_x5__0.annotation.json",
+      "annotation_sha256": "0e154ebbb0ac826a8c10f67b39ed3c7c8f0ef363c76e47b9af5540a6e0772db3",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__match_and_pick_from_conveyor__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "0e154ebbb0ac826a8c10f67b39ed3c7c8f0ef363c76e47b9af5540a6e0772db3",
+      "executable_capability": false,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Carry",
+          "object": "the toy frog",
+          "reference": "to a position suspended in the air"
+        }
+      },
+      "capability_support_status": "UNSUPPORTED_INSUFFICIENT_EXPERT_EPISODES"
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": false,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "the toy frog",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

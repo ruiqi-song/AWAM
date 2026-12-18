@@ -1,0 +1,1871 @@
+{
+  "records": [
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the lower-left pen"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the lower-right pen"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "primitive_id": "collect_pens/released/0",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the lower-left pen",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the lower-left pen"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 61,
+                "kind": "close",
+                "start": 48
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 61,
+                  "kind": "close",
+                  "start": 48
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 48,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:left:0",
+            "pixel_xy": [
+              27.93,
+              150.1
+            ],
+            "referring_expression": "the lower-left pen",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the lower-right pen",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the lower-right pen"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 61,
+                "kind": "close",
+                "start": 48
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 61,
+                  "kind": "close",
+                  "start": 48
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 48,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:right:0",
+            "pixel_xy": [
+              263.96,
+              153.86
+            ],
+            "referring_expression": "the lower-right pen",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__collect_pens__clean__10/native-stage-0",
+        "step_id": "c07f1b69da33b58400b07747af507ba41d3f03936afbdf18cfae724a1c8dd526"
+      },
+      "released_wam_condition": "Pick up a pen on the left with the left arm, and pick up a pen on the right with the right arm.",
+      "skill_id": "bicoord__collect_pens__clean__10/native-stage-0",
+      "skill_instruction": "Pick up the first pen and the second pen.",
+      "skill_name": "acquire_objects",
+      "source_interval": [
+        0,
+        61
+      ],
+      "type": "grasp",
+      "v4_primitive": "Grasp"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the lower-left pen"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the lower-right pen"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "position_goal": "reach the placement position",
+      "primitive_id": "collect_pens/released/1",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the pen holder",
+            "target": "the lower-left pen",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the pen holder",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the lower-left pen"
+          },
+          "destination": {
+            "category": "holder",
+            "instance_id": "semantic-reference:pen_holder",
+            "referring_expression": "the pen holder"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 61,
+                "kind": "close",
+                "start": 48
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 61,
+                  "kind": "close",
+                  "start": 48
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 48,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:left:0",
+            "pixel_xy": [
+              27.93,
+              150.1
+            ],
+            "referring_expression": "the lower-left pen",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "maintain control of the object",
+            "reference": null,
+            "target": "the lower-right pen",
+            "tool": null
+          },
+          "arguments": {
+            "effect_description": "maintain control of the object",
+            "hold_interval": "throughout the accompanying manipulation",
+            "hold_relation": "maintain control of the object",
+            "target": "the lower-right pen"
+          },
+          "effect_description": "maintain control of the object",
+          "hold_interval": "throughout the accompanying manipulation",
+          "hold_relation": "maintain control of the object",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 61,
+                "kind": "close",
+                "start": 48
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 61,
+                  "kind": "close",
+                  "start": 48
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 48,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:right:0",
+            "pixel_xy": [
+              263.96,
+              153.86
+            ],
+            "referring_expression": "the lower-right pen",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__collect_pens__clean__10/native-stage-1",
+        "step_id": "5c70608e80254c1a51eef7db5f47f5cbdf7e027f5a699b36b217d96fc9ed3cfc"
+      },
+      "released_wam_condition": "Place the pen you are holding into the pen holder with the left arm, and keep still with the right arm.",
+      "skill_id": "bicoord__collect_pens__clean__10/native-stage-1",
+      "skill_instruction": "Place the first pen into the pen holder.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        62,
+        112
+      ],
+      "type": "hold",
+      "v4_primitive": "Hold"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the lower-left pen"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the lower-right pen"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "placement_relation": "inside the pen holder",
+      "primitive_id": "collect_pens/released/2",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "inside the pen holder",
+            "reference": "the pen holder",
+            "target": "the lower-left pen",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the pen holder",
+            "effect_description": "inside the pen holder",
+            "placement_relation": "inside the pen holder",
+            "target": "the lower-left pen"
+          },
+          "destination": {
+            "category": "holder",
+            "instance_id": "semantic-reference:pen_holder",
+            "referring_expression": "the pen holder"
+          },
+          "effect_description": "inside the pen holder",
+          "placement_relation": "inside the pen holder",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 61,
+                "kind": "close",
+                "start": 48
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 61,
+                  "kind": "close",
+                  "start": 48
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 48,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:left:0",
+            "pixel_xy": [
+              27.93,
+              150.1
+            ],
+            "referring_expression": "the lower-left pen",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "maintain control of the object",
+            "reference": null,
+            "target": "the lower-right pen",
+            "tool": null
+          },
+          "arguments": {
+            "effect_description": "maintain control of the object",
+            "hold_interval": "throughout the accompanying manipulation",
+            "hold_relation": "maintain control of the object",
+            "target": "the lower-right pen"
+          },
+          "effect_description": "maintain control of the object",
+          "hold_interval": "throughout the accompanying manipulation",
+          "hold_relation": "maintain control of the object",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 61,
+                "kind": "close",
+                "start": 48
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 61,
+                  "kind": "close",
+                  "start": 48
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 48,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:right:0",
+            "pixel_xy": [
+              263.96,
+              153.86
+            ],
+            "referring_expression": "the lower-right pen",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__collect_pens__clean__10/native-stage-1",
+        "step_id": "1d2decc1faaef3ae8c041836c944cedc8a45ee5db489b3e86d37ca6fa9bba373"
+      },
+      "released_wam_condition": "Place the pen you are holding into the pen holder with the left arm, and keep still with the right arm.",
+      "skill_id": "bicoord__collect_pens__clean__10/native-stage-1",
+      "skill_instruction": "Place the first pen into the pen holder.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        113,
+        129
+      ],
+      "type": "hold",
+      "v4_primitive": "Hold"
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "collect_pens/released/mixed/3",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the upper-left pen",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the upper-left pen"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 232,
+                "kind": "close",
+                "start": 219
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 232,
+                  "kind": "close",
+                  "start": 219
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 219,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:left:1",
+            "pixel_xy": [
+              58.57,
+              92.08
+            ],
+            "referring_expression": "the upper-left pen",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "maintain control of the object",
+            "reference": null,
+            "target": "the lower-right pen",
+            "tool": null
+          },
+          "arguments": {
+            "effect_description": "maintain control of the object",
+            "hold_interval": "throughout the accompanying manipulation",
+            "hold_relation": "maintain control of the object",
+            "target": "the lower-right pen"
+          },
+          "effect_description": "maintain control of the object",
+          "hold_interval": "throughout the accompanying manipulation",
+          "hold_relation": "maintain control of the object",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 61,
+                "kind": "close",
+                "start": 48
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 61,
+                  "kind": "close",
+                  "start": 48
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 48,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:right:0",
+            "pixel_xy": [
+              263.96,
+              153.86
+            ],
+            "referring_expression": "the lower-right pen",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__collect_pens__clean__10/native-stage-2",
+        "step_id": "c8e4debf67ca7f7955e029876ead3ce6b12dd238e2b7e9c41f796948692b97f0"
+      },
+      "released_wam_condition": "Pick up the remained pen on the left with the left arm, and place the pen you are holding into the pen holder with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__collect_pens__clean__10/native-stage-2",
+      "skill_instruction": "Place the second pen into the pen holder and pick up the third pen.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        130,
+        138
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Grasp",
+        "Hold"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "collect_pens/released/mixed/4",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the upper-left pen",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the upper-left pen"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 232,
+                "kind": "close",
+                "start": 219
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 232,
+                  "kind": "close",
+                  "start": 219
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 219,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:left:1",
+            "pixel_xy": [
+              58.57,
+              92.08
+            ],
+            "referring_expression": "the upper-left pen",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "maintain control of the object",
+            "reference": null,
+            "target": "the lower-right pen",
+            "tool": null
+          },
+          "arguments": {
+            "effect_description": "maintain control of the object",
+            "hold_interval": "throughout the accompanying manipulation",
+            "hold_relation": "maintain control of the object",
+            "target": "the lower-right pen"
+          },
+          "effect_description": "maintain control of the object",
+          "hold_interval": "throughout the accompanying manipulation",
+          "hold_relation": "maintain control of the object",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 61,
+                "kind": "close",
+                "start": 48
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 61,
+                  "kind": "close",
+                  "start": 48
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 48,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:right:0",
+            "pixel_xy": [
+              263.96,
+              153.86
+            ],
+            "referring_expression": "the lower-right pen",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__collect_pens__clean__10/native-stage-2",
+        "step_id": "c8e4debf67ca7f7955e029876ead3ce6b12dd238e2b7e9c41f796948692b97f0"
+      },
+      "released_wam_condition": "Pick up the remained pen on the left with the left arm, and place the pen you are holding into the pen holder with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__collect_pens__clean__10/native-stage-2",
+      "skill_instruction": "Place the second pen into the pen holder and pick up the third pen.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        139,
+        165
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Grasp",
+        "Hold"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "collect_pens/released/mixed/5",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the upper-left pen",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the upper-left pen"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 232,
+                "kind": "close",
+                "start": 219
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 232,
+                  "kind": "close",
+                  "start": 219
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 219,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:left:1",
+            "pixel_xy": [
+              58.57,
+              92.08
+            ],
+            "referring_expression": "the upper-left pen",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "maintain control of the object",
+            "reference": null,
+            "target": "the lower-right pen",
+            "tool": null
+          },
+          "arguments": {
+            "effect_description": "maintain control of the object",
+            "hold_interval": "throughout the accompanying manipulation",
+            "hold_relation": "maintain control of the object",
+            "target": "the lower-right pen"
+          },
+          "effect_description": "maintain control of the object",
+          "hold_interval": "throughout the accompanying manipulation",
+          "hold_relation": "maintain control of the object",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 61,
+                "kind": "close",
+                "start": 48
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 61,
+                  "kind": "close",
+                  "start": 48
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 48,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:right:0",
+            "pixel_xy": [
+              263.96,
+              153.86
+            ],
+            "referring_expression": "the lower-right pen",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__collect_pens__clean__10/native-stage-2",
+        "step_id": "c8e4debf67ca7f7955e029876ead3ce6b12dd238e2b7e9c41f796948692b97f0"
+      },
+      "released_wam_condition": "Pick up the remained pen on the left with the left arm, and place the pen you are holding into the pen holder with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__collect_pens__clean__10/native-stage-2",
+      "skill_instruction": "Place the second pen into the pen holder and pick up the third pen.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        166,
+        183
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Grasp",
+        "Hold"
+      ]
+    },
+    {
+      "arguments": {
+        "arm": "left",
+        "object": {
+          "instance_id": "visual-cycle:left:1",
+          "referring_expression": "the upper-left pen"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "single_arm",
+      "primitive_id": "collect_pens/released/6",
+      "released_step": {
+        "dependency": "none",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the upper-left pen",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the upper-left pen"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 232,
+                "kind": "close",
+                "start": 219
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 232,
+                  "kind": "close",
+                  "start": 219
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 219,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:left:1",
+            "pixel_xy": [
+              58.57,
+              92.08
+            ],
+            "referring_expression": "the upper-left pen",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": null,
+        "schema_version": "4.0",
+        "skill_id": "bicoord__collect_pens__clean__10/native-stage-2",
+        "step_id": "59c69f011cf23c9d745cae709ad9bac9020a8b4d0287b3ed8a27567b7b75e218"
+      },
+      "released_wam_condition": "Pick up the remained pen on the left with the left arm.",
+      "skill_id": "bicoord__collect_pens__clean__10/native-stage-2",
+      "skill_instruction": "Place the second pen into the pen holder and pick up the third pen.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        184,
+        232
+      ],
+      "type": "grasp",
+      "v4_primitive": "Grasp"
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "collect_pens/released/mixed/7",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the upper-left pen",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the upper-left pen"
+          },
+          "controller": "left",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 232,
+                "kind": "close",
+                "start": 219
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 232,
+                  "kind": "close",
+                  "start": 219
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 219,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:left:1",
+            "pixel_xy": [
+              58.57,
+              92.08
+            ],
+            "referring_expression": "the upper-left pen",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the upper-right pen",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the upper-right pen"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 286,
+                "kind": "close",
+                "start": 273
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 286,
+                  "kind": "close",
+                  "start": 273
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 273,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:right:1",
+            "pixel_xy": [
+              248.12,
+              87.96
+            ],
+            "referring_expression": "the upper-right pen",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__collect_pens__clean__10/native-stage-3",
+        "step_id": "fdbec3f29efdcc71cbbd5a50af298e64cc8d36d9784a682bc8df88001616bf65"
+      },
+      "released_wam_condition": "Place the pen you are holding into the pen holder with the left arm, and pick up the remained pen on the right with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__collect_pens__clean__10/native-stage-3",
+      "skill_instruction": "Place the third pen into the pen holder and pick up the fourth pen.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        233,
+        258
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Grasp",
+        "Hold"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "collect_pens/released/mixed/8",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the pen holder",
+            "target": "the upper-left pen",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the pen holder",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the upper-left pen"
+          },
+          "destination": {
+            "category": "holder",
+            "instance_id": "semantic-reference:pen_holder",
+            "referring_expression": "the pen holder"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 232,
+                "kind": "close",
+                "start": 219
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 232,
+                  "kind": "close",
+                  "start": 219
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 219,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:left:1",
+            "pixel_xy": [
+              58.57,
+              92.08
+            ],
+            "referring_expression": "the upper-left pen",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the upper-right pen",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the upper-right pen"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 286,
+                "kind": "close",
+                "start": 273
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 286,
+                  "kind": "close",
+                  "start": 273
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 273,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:right:1",
+            "pixel_xy": [
+              248.12,
+              87.96
+            ],
+            "referring_expression": "the upper-right pen",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__collect_pens__clean__10/native-stage-3",
+        "step_id": "e61620ccaf0953411f3cc655dea3ca3e1e5dce71918091f76de5fa5a9c1435cb"
+      },
+      "released_wam_condition": "Place the pen you are holding into the pen holder with the left arm, and pick up the remained pen on the right with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__collect_pens__clean__10/native-stage-3",
+      "skill_instruction": "Place the third pen into the pen holder and pick up the fourth pen.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        259,
+        286
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Grasp",
+        "Hold"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "collect_pens/released/mixed/9",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the pen holder",
+            "target": "the upper-left pen",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the pen holder",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the upper-left pen"
+          },
+          "destination": {
+            "category": "holder",
+            "instance_id": "semantic-reference:pen_holder",
+            "referring_expression": "the pen holder"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 232,
+                "kind": "close",
+                "start": 219
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 232,
+                  "kind": "close",
+                  "start": 219
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 219,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:left:1",
+            "pixel_xy": [
+              58.57,
+              92.08
+            ],
+            "referring_expression": "the upper-left pen",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the upper-right pen",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the upper-right pen"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 286,
+                "kind": "close",
+                "start": 273
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 286,
+                  "kind": "close",
+                  "start": 273
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 273,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:right:1",
+            "pixel_xy": [
+              248.12,
+              87.96
+            ],
+            "referring_expression": "the upper-right pen",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__collect_pens__clean__10/native-stage-3",
+        "step_id": "e61620ccaf0953411f3cc655dea3ca3e1e5dce71918091f76de5fa5a9c1435cb"
+      },
+      "released_wam_condition": "Place the pen you are holding into the pen holder with the left arm, and pick up the remained pen on the right with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__collect_pens__clean__10/native-stage-3",
+      "skill_instruction": "Place the third pen into the pen holder and pick up the fourth pen.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        287,
+        320
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Grasp",
+        "Hold"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "collect_pens/released/mixed/10",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "at the pen holder",
+            "reference": "the pen holder",
+            "target": "the upper-left pen",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the pen holder",
+            "effect_description": "at the pen holder",
+            "placement_relation": "at the pen holder",
+            "target": "the upper-left pen"
+          },
+          "destination": {
+            "category": "holder",
+            "instance_id": "semantic-reference:pen_holder",
+            "referring_expression": "the pen holder"
+          },
+          "effect_description": "at the pen holder",
+          "placement_relation": "at the pen holder",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 232,
+                "kind": "close",
+                "start": 219
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 232,
+                  "kind": "close",
+                  "start": 219
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 219,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:left:1",
+            "pixel_xy": [
+              58.57,
+              92.08
+            ],
+            "referring_expression": "the upper-left pen",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the upper-right pen",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the upper-right pen"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 286,
+                "kind": "close",
+                "start": 273
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 286,
+                  "kind": "close",
+                  "start": 273
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 273,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:right:1",
+            "pixel_xy": [
+              248.12,
+              87.96
+            ],
+            "referring_expression": "the upper-right pen",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__collect_pens__clean__10/native-stage-3",
+        "step_id": "87b3ada359f7394aad2de52f212fec2ee517f06e49c7f99c41c9bfaa449c9411"
+      },
+      "released_wam_condition": "Place the pen you are holding into the pen holder with the left arm, and pick up the remained pen on the right with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__collect_pens__clean__10/native-stage-3",
+      "skill_instruction": "Place the third pen into the pen holder and pick up the fourth pen.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        321,
+        324
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Grasp",
+        "Hold"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "collect_pens/released/mixed/11",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "at the pen holder",
+            "reference": "the pen holder",
+            "target": "the upper-left pen",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the pen holder",
+            "effect_description": "at the pen holder",
+            "placement_relation": "at the pen holder",
+            "target": "the upper-left pen"
+          },
+          "destination": {
+            "category": "holder",
+            "instance_id": "semantic-reference:pen_holder",
+            "referring_expression": "the pen holder"
+          },
+          "effect_description": "at the pen holder",
+          "placement_relation": "at the pen holder",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 232,
+                "kind": "close",
+                "start": 219
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 232,
+                  "kind": "close",
+                  "start": 219
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 219,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:left:1",
+            "pixel_xy": [
+              58.57,
+              92.08
+            ],
+            "referring_expression": "the upper-left pen",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the upper-right pen",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the upper-right pen"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 286,
+                "kind": "close",
+                "start": 273
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 286,
+                  "kind": "close",
+                  "start": 273
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 273,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:right:1",
+            "pixel_xy": [
+              248.12,
+              87.96
+            ],
+            "referring_expression": "the upper-right pen",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__collect_pens__clean__10/native-stage-3",
+        "step_id": "87b3ada359f7394aad2de52f212fec2ee517f06e49c7f99c41c9bfaa449c9411"
+      },
+      "released_wam_condition": "Place the pen you are holding into the pen holder with the left arm, and pick up the remained pen on the right with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__collect_pens__clean__10/native-stage-3",
+      "skill_instruction": "Place the third pen into the pen holder and pick up the fourth pen.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        325,
+        339
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Grasp",
+        "Hold"
+      ]
+    },
+    {
+      "arguments": {
+        "arm": "right",
+        "object": {
+          "instance_id": "visual-cycle:right:1",
+          "referring_expression": "the upper-right pen"
+        },
+        "target": {
+          "category": "holder",
+          "instance_id": "semantic-reference:pen_holder",
+          "referring_expression": "the pen holder"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "single_arm",
+      "position_goal": "reach the placement position",
+      "primitive_id": "collect_pens/released/12",
+      "released_step": {
+        "dependency": "none",
+        "left": null,
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the pen holder",
+            "target": "the upper-right pen",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the pen holder",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the upper-right pen"
+          },
+          "destination": {
+            "category": "holder",
+            "instance_id": "semantic-reference:pen_holder",
+            "referring_expression": "the pen holder"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 286,
+                "kind": "close",
+                "start": 273
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 286,
+                  "kind": "close",
+                  "start": 273
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 273,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:right:1",
+            "pixel_xy": [
+              248.12,
+              87.96
+            ],
+            "referring_expression": "the upper-right pen",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__collect_pens__clean__10/native-stage-4",
+        "step_id": "84e434335a93b9b6c32a9fcac3838462dd501fe3431d65537936ba8c3bfde981"
+      },
+      "released_wam_condition": "Place the pen you are holding into the pen holder with the right arm.",
+      "skill_id": "bicoord__collect_pens__clean__10/native-stage-4",
+      "skill_instruction": "Place the fourth pen into the pen holder.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        340,
+        391
+      ],
+      "type": "hold",
+      "v4_primitive": "Hold"
+    },
+    {
+      "arguments": {
+        "arm": "right",
+        "object": {
+          "instance_id": "visual-cycle:right:1",
+          "referring_expression": "the upper-right pen"
+        },
+        "target": {
+          "category": "holder",
+          "instance_id": "semantic-reference:pen_holder",
+          "referring_expression": "the pen holder"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "single_arm",
+      "placement_relation": "inside the pen holder",
+      "primitive_id": "collect_pens/released/13",
+      "released_step": {
+        "dependency": "none",
+        "left": null,
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "inside the pen holder",
+            "reference": "the pen holder",
+            "target": "the upper-right pen",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the pen holder",
+            "effect_description": "inside the pen holder",
+            "placement_relation": "inside the pen holder",
+            "target": "the upper-right pen"
+          },
+          "destination": {
+            "category": "holder",
+            "instance_id": "semantic-reference:pen_holder",
+            "referring_expression": "the pen holder"
+          },
+          "effect_description": "inside the pen holder",
+          "placement_relation": "inside the pen holder",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 286,
+                "kind": "close",
+                "start": 273
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 286,
+                  "kind": "close",
+                  "start": 273
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 273,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:right:1",
+            "pixel_xy": [
+              248.12,
+              87.96
+            ],
+            "referring_expression": "the upper-right pen",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__collect_pens__clean__10/native-stage-4",
+        "step_id": "a698ef55ed328b8efa7ff1f1813600899d7d5c75d4dc73a52489b7f369a1b580"
+      },
+      "released_wam_condition": "Place the pen you are holding into the pen holder with the right arm.",
+      "skill_id": "bicoord__collect_pens__clean__10/native-stage-4",
+      "skill_instruction": "Place the fourth pen into the pen holder.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        392,
+        416
+      ],
+      "type": "hold",
+      "v4_primitive": "Hold"
+    }
+  ],
+  "object_registry": [
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 61,
+          "kind": "close",
+          "start": 48
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 61,
+            "kind": "close",
+            "start": 48
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 48,
+      "instance_id": "visual-cycle:left:0",
+      "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:left:0",
+      "pixel_xy": [
+        27.93,
+        150.1
+      ],
+      "referring_expression": "the lower-left pen",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 61,
+          "kind": "close",
+          "start": 48
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 61,
+            "kind": "close",
+            "start": 48
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 48,
+      "instance_id": "visual-cycle:right:0",
+      "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:right:0",
+      "pixel_xy": [
+        263.96,
+        153.86
+      ],
+      "referring_expression": "the lower-right pen",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "category": "holder",
+      "instance_id": "semantic-reference:pen_holder",
+      "referring_expression": "the pen holder"
+    },
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 232,
+          "kind": "close",
+          "start": 219
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 232,
+            "kind": "close",
+            "start": 219
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 219,
+      "instance_id": "visual-cycle:left:1",
+      "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:left:1",
+      "pixel_xy": [
+        58.57,
+        92.08
+      ],
+      "referring_expression": "the upper-left pen",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 286,
+          "kind": "close",
+          "start": 273
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 286,
+            "kind": "close",
+            "start": 273
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 273,
+      "instance_id": "visual-cycle:right:1",
+      "instance_uid": "bicoord__collect_pens__clean__10::visual-cycle:right:1",
+      "pixel_xy": [
+        248.12,
+        87.96
+      ],
+      "referring_expression": "the upper-right pen",
+      "visibility_gate": "REVIEW_REQUIRED"
+    }
+  ],
+  "source_episode": "data/datasets/bicoord_source/collect_pens/demo_clean/data/episode10.hdf5",
+  "instruction": "Pick up the first pen and the second pen Then Place the first pen into the pen holder Then Place the second pen into the pen holder and pick up the third pen Then Place the third pen into the pen holder and pick up the fourth pen Then Place the fourth pen into the pen holder.",
+  "actor_attributes": {},
+  "sources": [
+    {
+      "path": "data/datasets/bicoord_source/collect_pens/demo_clean/data/episode10.hdf5",
+      "sha256": "5e1b17f7fbf91e7bd121cbd65eb89ec9bd8c2c41900ae858d753df3f0bb8ffcf"
+    }
+  ]
+}

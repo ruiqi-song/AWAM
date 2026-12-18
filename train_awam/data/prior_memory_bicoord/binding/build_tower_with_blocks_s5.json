@@ -1,0 +1,1144 @@
+{
+  "records": [
+    {
+      "arguments": {
+        "arm": "left",
+        "object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the upper-left block"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "single_arm",
+      "primitive_id": "build_tower_with_blocks/released/0",
+      "released_step": {
+        "dependency": "none",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the upper-left block",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the upper-left block"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 79,
+                "kind": "close",
+                "start": 66
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 79,
+                  "kind": "close",
+                  "start": 66
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "9b6575464b1749ac46e8418fd85aa713a615e6dd9f596cc09e0304d478af2d19"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 66,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__build_tower_with_blocks__clean__28::visual-cycle:left:0",
+            "pixel_xy": [
+              59.02,
+              70.55
+            ],
+            "referring_expression": "the upper-left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": null,
+        "schema_version": "4.0",
+        "skill_id": "bicoord__build_tower_with_blocks__clean__28/native-stage-0",
+        "step_id": "1dc9c8c2b62248a5e6264459f9905e45e0f0c1444dd0d364d63894f648cc5e3c"
+      },
+      "released_wam_condition": "Pick up the large block on the left with the left arm.",
+      "skill_id": "bicoord__build_tower_with_blocks__clean__28/native-stage-0",
+      "skill_instruction": "Pick up the large block.",
+      "skill_name": "acquire_objects",
+      "source_interval": [
+        0,
+        79
+      ],
+      "type": "grasp",
+      "v4_primitive": "Grasp"
+    },
+    {
+      "arguments": {
+        "arm": "left",
+        "object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the upper-left block"
+        },
+        "target": {
+          "category": "area",
+          "instance_id": "semantic-reference:middle_table_area",
+          "referring_expression": "the middle table area"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "single_arm",
+      "position_goal": "reach the placement position",
+      "primitive_id": "build_tower_with_blocks/released/1",
+      "released_step": {
+        "dependency": "none",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the middle table area",
+            "target": "the upper-left block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the middle table area",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the upper-left block"
+          },
+          "destination": {
+            "category": "area",
+            "instance_id": "semantic-reference:middle_table_area",
+            "referring_expression": "the middle table area"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 79,
+                "kind": "close",
+                "start": 66
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 79,
+                  "kind": "close",
+                  "start": 66
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "9b6575464b1749ac46e8418fd85aa713a615e6dd9f596cc09e0304d478af2d19"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 66,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__build_tower_with_blocks__clean__28::visual-cycle:left:0",
+            "pixel_xy": [
+              59.02,
+              70.55
+            ],
+            "referring_expression": "the upper-left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": null,
+        "schema_version": "4.0",
+        "skill_id": "bicoord__build_tower_with_blocks__clean__28/native-stage-1",
+        "step_id": "318fef534ac0fb8213183e26006cf3d1cf7b8a6aa26201bf6707d9c96cc0566e"
+      },
+      "released_wam_condition": "Place the large block with the left arm.",
+      "skill_id": "bicoord__build_tower_with_blocks__clean__28/native-stage-1",
+      "skill_instruction": "Place the large block.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        80,
+        126
+      ],
+      "type": "move",
+      "v4_primitive": "Carry"
+    },
+    {
+      "arguments": {
+        "arm": "left",
+        "object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the upper-left block"
+        },
+        "target": {
+          "category": "area",
+          "instance_id": "semantic-reference:middle_table_area",
+          "referring_expression": "the middle table area"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "single_arm",
+      "placement_relation": "on the middle table area",
+      "primitive_id": "build_tower_with_blocks/released/2",
+      "released_step": {
+        "dependency": "none",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "on the middle table area",
+            "reference": "the middle table area",
+            "target": "the upper-left block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the middle table area",
+            "effect_description": "on the middle table area",
+            "placement_relation": "on the middle table area",
+            "target": "the upper-left block"
+          },
+          "destination": {
+            "category": "area",
+            "instance_id": "semantic-reference:middle_table_area",
+            "referring_expression": "the middle table area"
+          },
+          "effect_description": "on the middle table area",
+          "placement_relation": "on the middle table area",
+          "primitive": "Place",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 79,
+                "kind": "close",
+                "start": 66
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 79,
+                  "kind": "close",
+                  "start": 66
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "9b6575464b1749ac46e8418fd85aa713a615e6dd9f596cc09e0304d478af2d19"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 66,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__build_tower_with_blocks__clean__28::visual-cycle:left:0",
+            "pixel_xy": [
+              59.02,
+              70.55
+            ],
+            "referring_expression": "the upper-left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": null,
+        "schema_version": "4.0",
+        "skill_id": "bicoord__build_tower_with_blocks__clean__28/native-stage-1",
+        "step_id": "27b068f8e567f95bbb9bb896e45f47d3ab56946c2d96cec3490443bcc1dad4db"
+      },
+      "released_wam_condition": "Place the large block with the left arm.",
+      "skill_id": "bicoord__build_tower_with_blocks__clean__28/native-stage-1",
+      "skill_instruction": "Place the large block.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        127,
+        143
+      ],
+      "type": "place",
+      "v4_primitive": "Place"
+    },
+    {
+      "arguments": {
+        "arm": "left",
+        "object": {
+          "instance_id": "visual-cycle:left:1",
+          "referring_expression": "the lower-left block"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "single_arm",
+      "primitive_id": "build_tower_with_blocks/released/3",
+      "released_step": {
+        "dependency": "none",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the lower-left block",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the lower-left block"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 228,
+                "kind": "close",
+                "start": 215
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 228,
+                  "kind": "close",
+                  "start": 215
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "9b6575464b1749ac46e8418fd85aa713a615e6dd9f596cc09e0304d478af2d19"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 215,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__build_tower_with_blocks__clean__28::visual-cycle:left:1",
+            "pixel_xy": [
+              104.97,
+              140.41
+            ],
+            "referring_expression": "the lower-left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": null,
+        "schema_version": "4.0",
+        "skill_id": "bicoord__build_tower_with_blocks__clean__28/native-stage-2",
+        "step_id": "023db39bdabcc40ae2de059329433aaef55ecd8abeb7c8ffec271cb06042ada2"
+      },
+      "released_wam_condition": "Pick up the middle block on the left with the left arm.",
+      "skill_id": "bicoord__build_tower_with_blocks__clean__28/native-stage-2",
+      "skill_instruction": "Pick up the middle block and the small block.",
+      "skill_name": "acquire_objects",
+      "source_interval": [
+        144,
+        164
+      ],
+      "type": "grasp",
+      "v4_primitive": "Grasp"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:1",
+          "referring_expression": "the lower-left block"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the right block"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "primitive_id": "build_tower_with_blocks/released/4",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the lower-left block",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the lower-left block"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 228,
+                "kind": "close",
+                "start": 215
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 228,
+                  "kind": "close",
+                  "start": 215
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "9b6575464b1749ac46e8418fd85aa713a615e6dd9f596cc09e0304d478af2d19"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 215,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__build_tower_with_blocks__clean__28::visual-cycle:left:1",
+            "pixel_xy": [
+              104.97,
+              140.41
+            ],
+            "referring_expression": "the lower-left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the right block",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the right block"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 228,
+                "kind": "close",
+                "start": 215
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 228,
+                  "kind": "close",
+                  "start": 215
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "9b6575464b1749ac46e8418fd85aa713a615e6dd9f596cc09e0304d478af2d19"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 215,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__build_tower_with_blocks__clean__28::visual-cycle:right:0",
+            "pixel_xy": [
+              231.38,
+              131.79
+            ],
+            "referring_expression": "the right block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__build_tower_with_blocks__clean__28/native-stage-2",
+        "step_id": "bd658c47660a496db508ea2f47eedd7e24b6273f8d4dfca4bfe9aaee6a0cbc8a"
+      },
+      "released_wam_condition": "Pick up the middle block on the left with the left arm, and pick up the small block on the right with the right arm.",
+      "skill_id": "bicoord__build_tower_with_blocks__clean__28/native-stage-2",
+      "skill_instruction": "Pick up the middle block and the small block.",
+      "skill_name": "acquire_objects",
+      "source_interval": [
+        165,
+        228
+      ],
+      "type": "grasp",
+      "v4_primitive": "Grasp"
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "build_tower_with_blocks/released/mixed/5",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the large block",
+            "target": "the lower-left block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the large block",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the lower-left block"
+          },
+          "destination": {
+            "category": "block",
+            "instance_id": "semantic-reference:large_block",
+            "referring_expression": "the large block"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 228,
+                "kind": "close",
+                "start": 215
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 228,
+                  "kind": "close",
+                  "start": 215
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "9b6575464b1749ac46e8418fd85aa713a615e6dd9f596cc09e0304d478af2d19"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 215,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__build_tower_with_blocks__clean__28::visual-cycle:left:1",
+            "pixel_xy": [
+              104.97,
+              140.41
+            ],
+            "referring_expression": "the lower-left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the right block",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the right block"
+          },
+          "controller": "right",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 228,
+                "kind": "close",
+                "start": 215
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 228,
+                  "kind": "close",
+                  "start": 215
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "9b6575464b1749ac46e8418fd85aa713a615e6dd9f596cc09e0304d478af2d19"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 215,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__build_tower_with_blocks__clean__28::visual-cycle:right:0",
+            "pixel_xy": [
+              231.38,
+              131.79
+            ],
+            "referring_expression": "the right block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__build_tower_with_blocks__clean__28/native-stage-3",
+        "step_id": "26191dff83f6cdc1e7e68611d9bd5b0ea6586dcc50467994048941427e991a50"
+      },
+      "released_wam_condition": "Place the middle block on the large block with the left arm, and keep still with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__build_tower_with_blocks__clean__28/native-stage-3",
+      "skill_instruction": "Place the middle block on the large block.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        229,
+        274
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Carry",
+        "Hold"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "build_tower_with_blocks/released/mixed/6",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "on the large block",
+            "reference": "the large block",
+            "target": "the lower-left block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the large block",
+            "effect_description": "on the large block",
+            "placement_relation": "on the large block",
+            "target": "the lower-left block"
+          },
+          "destination": {
+            "category": "block",
+            "instance_id": "semantic-reference:large_block",
+            "referring_expression": "the large block"
+          },
+          "effect_description": "on the large block",
+          "placement_relation": "on the large block",
+          "primitive": "Place",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 228,
+                "kind": "close",
+                "start": 215
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 228,
+                  "kind": "close",
+                  "start": 215
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "9b6575464b1749ac46e8418fd85aa713a615e6dd9f596cc09e0304d478af2d19"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 215,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__build_tower_with_blocks__clean__28::visual-cycle:left:1",
+            "pixel_xy": [
+              104.97,
+              140.41
+            ],
+            "referring_expression": "the lower-left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the right block",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the right block"
+          },
+          "controller": "right",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 228,
+                "kind": "close",
+                "start": 215
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 228,
+                  "kind": "close",
+                  "start": 215
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "9b6575464b1749ac46e8418fd85aa713a615e6dd9f596cc09e0304d478af2d19"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 215,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__build_tower_with_blocks__clean__28::visual-cycle:right:0",
+            "pixel_xy": [
+              231.38,
+              131.79
+            ],
+            "referring_expression": "the right block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__build_tower_with_blocks__clean__28/native-stage-3",
+        "step_id": "0d8d858cefbc8d7674e439908dbaeebf64ac3e5da08ed71409329b1af7224d47"
+      },
+      "released_wam_condition": "Place the middle block on the large block with the left arm, and keep still with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__build_tower_with_blocks__clean__28/native-stage-3",
+      "skill_instruction": "Place the middle block on the large block.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        275,
+        291
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Hold",
+        "Place"
+      ]
+    },
+    {
+      "arguments": {
+        "arm": "right",
+        "object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the right block"
+        },
+        "target": {
+          "category": "block",
+          "instance_id": "semantic-reference:middle_block",
+          "referring_expression": "the middle block"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "single_arm",
+      "position_goal": "reach the placement position",
+      "primitive_id": "build_tower_with_blocks/released/7",
+      "released_step": {
+        "dependency": "none",
+        "left": null,
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the middle block",
+            "target": "the right block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the middle block",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the right block"
+          },
+          "destination": {
+            "category": "block",
+            "instance_id": "semantic-reference:middle_block",
+            "referring_expression": "the middle block"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 228,
+                "kind": "close",
+                "start": 215
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 228,
+                  "kind": "close",
+                  "start": 215
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "9b6575464b1749ac46e8418fd85aa713a615e6dd9f596cc09e0304d478af2d19"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 215,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__build_tower_with_blocks__clean__28::visual-cycle:right:0",
+            "pixel_xy": [
+              231.38,
+              131.79
+            ],
+            "referring_expression": "the right block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__build_tower_with_blocks__clean__28/native-stage-4",
+        "step_id": "e942d6865e391aca38076044f5c999eeefab6327b5af4bf7ef7fa5ea90d3204b"
+      },
+      "released_wam_condition": "Place the small block on the middle block with the right arm.",
+      "skill_id": "bicoord__build_tower_with_blocks__clean__28/native-stage-4",
+      "skill_instruction": "Place the small block on the middle block.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        292,
+        311
+      ],
+      "type": "move",
+      "v4_primitive": "Carry"
+    },
+    {
+      "arguments": {
+        "arm": "right",
+        "object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the right block"
+        },
+        "target": {
+          "category": "block",
+          "instance_id": "semantic-reference:middle_block",
+          "referring_expression": "the middle block"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "single_arm",
+      "position_goal": "reach the placement position",
+      "primitive_id": "build_tower_with_blocks/released/8",
+      "released_step": {
+        "dependency": "none",
+        "left": null,
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the middle block",
+            "target": "the right block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the middle block",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the right block"
+          },
+          "destination": {
+            "category": "block",
+            "instance_id": "semantic-reference:middle_block",
+            "referring_expression": "the middle block"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 228,
+                "kind": "close",
+                "start": 215
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 228,
+                  "kind": "close",
+                  "start": 215
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "9b6575464b1749ac46e8418fd85aa713a615e6dd9f596cc09e0304d478af2d19"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 215,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__build_tower_with_blocks__clean__28::visual-cycle:right:0",
+            "pixel_xy": [
+              231.38,
+              131.79
+            ],
+            "referring_expression": "the right block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__build_tower_with_blocks__clean__28/native-stage-4",
+        "step_id": "e942d6865e391aca38076044f5c999eeefab6327b5af4bf7ef7fa5ea90d3204b"
+      },
+      "released_wam_condition": "Place the small block on the middle block with the right arm.",
+      "skill_id": "bicoord__build_tower_with_blocks__clean__28/native-stage-4",
+      "skill_instruction": "Place the small block on the middle block.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        312,
+        357
+      ],
+      "type": "move",
+      "v4_primitive": "Carry"
+    },
+    {
+      "arguments": {
+        "arm": "right",
+        "object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the right block"
+        },
+        "target": {
+          "category": "block",
+          "instance_id": "semantic-reference:middle_block",
+          "referring_expression": "the middle block"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "single_arm",
+      "placement_relation": "on the middle block",
+      "primitive_id": "build_tower_with_blocks/released/9",
+      "released_step": {
+        "dependency": "none",
+        "left": null,
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "on the middle block",
+            "reference": "the middle block",
+            "target": "the right block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the middle block",
+            "effect_description": "on the middle block",
+            "placement_relation": "on the middle block",
+            "target": "the right block"
+          },
+          "destination": {
+            "category": "block",
+            "instance_id": "semantic-reference:middle_block",
+            "referring_expression": "the middle block"
+          },
+          "effect_description": "on the middle block",
+          "placement_relation": "on the middle block",
+          "primitive": "Place",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 228,
+                "kind": "close",
+                "start": 215
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 228,
+                  "kind": "close",
+                  "start": 215
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "9b6575464b1749ac46e8418fd85aa713a615e6dd9f596cc09e0304d478af2d19"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 215,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__build_tower_with_blocks__clean__28::visual-cycle:right:0",
+            "pixel_xy": [
+              231.38,
+              131.79
+            ],
+            "referring_expression": "the right block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__build_tower_with_blocks__clean__28/native-stage-4",
+        "step_id": "6208c0d9617e07a2d28e6996cf2f10c929b90c843d75201de81eb839665042a8"
+      },
+      "released_wam_condition": "Place the small block on the middle block with the right arm.",
+      "skill_id": "bicoord__build_tower_with_blocks__clean__28/native-stage-4",
+      "skill_instruction": "Place the small block on the middle block.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        358,
+        380
+      ],
+      "type": "place",
+      "v4_primitive": "Place"
+    }
+  ],
+  "object_registry": [
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 79,
+          "kind": "close",
+          "start": 66
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 79,
+            "kind": "close",
+            "start": 66
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "9b6575464b1749ac46e8418fd85aa713a615e6dd9f596cc09e0304d478af2d19"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 66,
+      "instance_id": "visual-cycle:left:0",
+      "instance_uid": "bicoord__build_tower_with_blocks__clean__28::visual-cycle:left:0",
+      "pixel_xy": [
+        59.02,
+        70.55
+      ],
+      "referring_expression": "the upper-left block",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "category": "area",
+      "instance_id": "semantic-reference:middle_table_area",
+      "referring_expression": "the middle table area"
+    },
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 228,
+          "kind": "close",
+          "start": 215
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 228,
+            "kind": "close",
+            "start": 215
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "9b6575464b1749ac46e8418fd85aa713a615e6dd9f596cc09e0304d478af2d19"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 215,
+      "instance_id": "visual-cycle:left:1",
+      "instance_uid": "bicoord__build_tower_with_blocks__clean__28::visual-cycle:left:1",
+      "pixel_xy": [
+        104.97,
+        140.41
+      ],
+      "referring_expression": "the lower-left block",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 228,
+          "kind": "close",
+          "start": 215
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 228,
+            "kind": "close",
+            "start": 215
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "9b6575464b1749ac46e8418fd85aa713a615e6dd9f596cc09e0304d478af2d19"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 215,
+      "instance_id": "visual-cycle:right:0",
+      "instance_uid": "bicoord__build_tower_with_blocks__clean__28::visual-cycle:right:0",
+      "pixel_xy": [
+        231.38,
+        131.79
+      ],
+      "referring_expression": "the right block",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "category": "block",
+      "instance_id": "semantic-reference:large_block",
+      "referring_expression": "the large block"
+    },
+    {
+      "category": "block",
+      "instance_id": "semantic-reference:middle_block",
+      "referring_expression": "the middle block"
+    }
+  ],
+  "source_episode": "data/datasets/bicoord_source/build_tower_with_blocks/demo_clean/data/episode28.hdf5",
+  "instruction": "Pick up the large block Then Place the large block Then Pick up the middle block and the small block Then Place the middle block on the large block Then Place the small block on the middle block.",
+  "actor_attributes": {},
+  "sources": [
+    {
+      "path": "data/datasets/bicoord_source/build_tower_with_blocks/demo_clean/data/episode28.hdf5",
+      "sha256": "9b6575464b1749ac46e8418fd85aa713a615e6dd9f596cc09e0304d478af2d19"
+    }
+  ]
+}

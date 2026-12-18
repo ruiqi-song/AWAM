@@ -1,0 +1,34 @@
+{
+  "basis": "Explicit user instruction: confidence/status verified",
+  "previous": {
+    "handover_block_with_bowls": {
+      "confidence": "probable",
+      "status": "corrected_source_bound_effectiveness_unvalidated"
+    },
+    "cook": {
+      "confidence": "probable",
+      "status": "source_bound_task_guidance_effectiveness_unvalidated"
+    },
+    "put_objects_cabinet": {
+      "confidence": "probable",
+      "status": "source_bound_task_guidance_effectiveness_unvalidated"
+    },
+    "exchange_pots": {
+      "confidence": "probable",
+      "status": "corrected_source_bound_effectiveness_unvalidated"
+    },
+    "divide_block_tower": {
+      "confidence": "probable",
+      "status": "corrected_source_bound_effectiveness_unvalidated"
+    },
+    "match_blocks_with_signs": {
+      "confidence": "probable",
+      "status": "corrected_source_bound_effectiveness_unvalidated"
+    },
+    "extract_bottom_block_to_top": {
+      "confidence": "probable",
+      "status": "corrected_source_bound_effectiveness_unvalidated"
+    }
+  },
+  "online_effectiveness": "NOT_RUN; metadata override does not add measured results"
+}

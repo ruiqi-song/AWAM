@@ -1,0 +1,559 @@
+{
+  "task": "make_toast",
+  "source_episode": 1,
+  "split": "train",
+  "instruction": "Pick up two slices of bread, place them into the toaster, and press the lever down.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__make_toast__arx_x5__1.annotation.json",
+  "source_annotation_sha256": "a9670f65b20f4046ba04c8c9131e4625e3c24b4f0a37e086bc1b9e3786fcb8e0",
+  "skills": [
+    {
+      "skill_name": "place_objects",
+      "start_frame": 0,
+      "end_frame": 431,
+      "arguments": {
+        "constraint": "one slice in each slot",
+        "destination": "into the toaster",
+        "objects": "the two slices of bread"
+      },
+      "instruction": "Place the two slices of bread into the toaster one slice in each slot."
+    },
+    {
+      "skill_name": "press_object",
+      "start_frame": 432,
+      "end_frame": 500,
+      "arguments": {
+        "target_part": "the lever of the toaster",
+        "effector": "right"
+      },
+      "instruction": "Press the lever of the toaster with the right arm."
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "make_toast",
+      "episode": 1,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        39
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          39
+        ],
+        "right": [
+          0,
+          39
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 39,
+          "arguments": {
+            "target": "a slice of bread",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 39,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a slice of bread"
+        }
+      },
+      "instruction": "Grasp a slice of bread with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a slice of bread"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__make_toast__arx_x5__1.annotation.json",
+      "annotation_sha256": "a9670f65b20f4046ba04c8c9131e4625e3c24b4f0a37e086bc1b9e3786fcb8e0",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__make_toast__arx_x5__1.annotation.json",
+      "source_annotation_sha256": "a9670f65b20f4046ba04c8c9131e4625e3c24b4f0a37e086bc1b9e3786fcb8e0",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "a slice of bread"
+        }
+      }
+    },
+    {
+      "task": "make_toast",
+      "episode": 1,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        40,
+        132
+      ],
+      "source_segments": {
+        "left": [
+          40,
+          132
+        ],
+        "right": [
+          40,
+          132
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Handover",
+          "start_frame": 40,
+          "end_frame": 132,
+          "arguments": {
+            "target": "the bread",
+            "giver_arm": "left",
+            "receiver_arm": "right",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Handover",
+          "start_frame": 40,
+          "end_frame": 132,
+          "arguments": {
+            "target": "the bread",
+            "giver_arm": "left",
+            "receiver_arm": "right",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the bread",
+          "giver_arm": "left",
+          "receiver_arm": "right"
+        }
+      },
+      "instruction": "Pass the bread from the left arm to the right arm, releasing it only after the receiving arm holds it.",
+      "mode": "handover",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the bread",
+          "giver_arm": "left",
+          "receiver_arm": "right"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__make_toast__arx_x5__1.annotation.json",
+      "annotation_sha256": "a9670f65b20f4046ba04c8c9131e4625e3c24b4f0a37e086bc1b9e3786fcb8e0",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__make_toast__arx_x5__1.annotation.json",
+      "source_annotation_sha256": "a9670f65b20f4046ba04c8c9131e4625e3c24b4f0a37e086bc1b9e3786fcb8e0",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the bread",
+          "giver_arm": "left",
+          "receiver_arm": "right"
+        }
+      }
+    },
+    {
+      "task": "make_toast",
+      "episode": 1,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        133,
+        218
+      ],
+      "source_segments": {
+        "left": [
+          133,
+          218
+        ],
+        "right": [
+          133,
+          218
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 133,
+          "end_frame": 218,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 133,
+          "end_frame": 218,
+          "arguments": {
+            "placement_relation": "into the first slot in the toaster",
+            "target": "the bread",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the bread",
+          "reference": "into the first slot in the toaster"
+        }
+      },
+      "instruction": "Precisely place the bread into the first slot in the toaster with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the bread",
+          "reference": "into the first slot in the toaster"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__make_toast__arx_x5__1.annotation.json",
+      "annotation_sha256": "a9670f65b20f4046ba04c8c9131e4625e3c24b4f0a37e086bc1b9e3786fcb8e0",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__make_toast__arx_x5__1.annotation.json",
+      "source_annotation_sha256": "a9670f65b20f4046ba04c8c9131e4625e3c24b4f0a37e086bc1b9e3786fcb8e0",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the bread",
+          "reference": "into the first slot in the toaster"
+        }
+      }
+    },
+    {
+      "task": "make_toast",
+      "episode": 1,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        219,
+        277
+      ],
+      "source_segments": {
+        "left": [
+          219,
+          277
+        ],
+        "right": [
+          219,
+          277
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 219,
+          "end_frame": 277,
+          "arguments": {
+            "target": "another slice of bread",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 219,
+          "end_frame": 277,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "another slice of bread"
+        }
+      },
+      "instruction": "Grasp another slice of bread with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "another slice of bread"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__make_toast__arx_x5__1.annotation.json",
+      "annotation_sha256": "a9670f65b20f4046ba04c8c9131e4625e3c24b4f0a37e086bc1b9e3786fcb8e0",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__make_toast__arx_x5__1.annotation.json",
+      "source_annotation_sha256": "a9670f65b20f4046ba04c8c9131e4625e3c24b4f0a37e086bc1b9e3786fcb8e0",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "another slice of bread"
+        }
+      }
+    },
+    {
+      "task": "make_toast",
+      "episode": 1,
+      "split": "train",
+      "card": 5,
+      "interval": [
+        278,
+        359
+      ],
+      "source_segments": {
+        "left": [
+          278,
+          359
+        ],
+        "right": [
+          278,
+          359
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Handover",
+          "start_frame": 278,
+          "end_frame": 359,
+          "arguments": {
+            "target": "the bread",
+            "giver_arm": "left",
+            "receiver_arm": "right",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Handover",
+          "start_frame": 278,
+          "end_frame": 359,
+          "arguments": {
+            "target": "the bread",
+            "giver_arm": "left",
+            "receiver_arm": "right",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the bread",
+          "giver_arm": "left",
+          "receiver_arm": "right"
+        }
+      },
+      "instruction": "Pass the bread from the left arm to the right arm, releasing it only after the receiving arm holds it.",
+      "mode": "handover",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the bread",
+          "giver_arm": "left",
+          "receiver_arm": "right"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__make_toast__arx_x5__1.annotation.json",
+      "annotation_sha256": "a9670f65b20f4046ba04c8c9131e4625e3c24b4f0a37e086bc1b9e3786fcb8e0",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__make_toast__arx_x5__1.annotation.json",
+      "source_annotation_sha256": "a9670f65b20f4046ba04c8c9131e4625e3c24b4f0a37e086bc1b9e3786fcb8e0",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the bread",
+          "giver_arm": "left",
+          "receiver_arm": "right"
+        }
+      }
+    },
+    {
+      "task": "make_toast",
+      "episode": 1,
+      "split": "train",
+      "card": 6,
+      "interval": [
+        360,
+        431
+      ],
+      "source_segments": {
+        "left": [
+          360,
+          431
+        ],
+        "right": [
+          360,
+          431
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 360,
+          "end_frame": 431,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 360,
+          "end_frame": 431,
+          "arguments": {
+            "placement_relation": "into the second slot in the toaster",
+            "target": "the bread",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the bread",
+          "reference": "into the second slot in the toaster"
+        }
+      },
+      "instruction": "Precisely place the bread into the second slot in the toaster with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the bread",
+          "reference": "into the second slot in the toaster"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__make_toast__arx_x5__1.annotation.json",
+      "annotation_sha256": "a9670f65b20f4046ba04c8c9131e4625e3c24b4f0a37e086bc1b9e3786fcb8e0",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__make_toast__arx_x5__1.annotation.json",
+      "source_annotation_sha256": "a9670f65b20f4046ba04c8c9131e4625e3c24b4f0a37e086bc1b9e3786fcb8e0",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the bread",
+          "reference": "into the second slot in the toaster"
+        }
+      }
+    },
+    {
+      "task": "make_toast",
+      "episode": 1,
+      "split": "train",
+      "card": 7,
+      "interval": [
+        432,
+        500
+      ],
+      "source_segments": {
+        "left": [
+          432,
+          500
+        ],
+        "right": [
+          432,
+          500
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 432,
+          "end_frame": 500,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "operate_device",
+          "start_frame": 432,
+          "end_frame": 500,
+          "arguments": {
+            "control_action": "pressing the lever",
+            "device": "the toaster",
+            "device_goal_state": "the lever reaches the bottom",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "operate_device",
+          "object": "the toaster",
+          "reference": "pressing the lever",
+          "device_goal_state": "the lever reaches the bottom"
+        }
+      },
+      "instruction": "Operate the toaster with the right arm by pressing the lever until the lever reaches the bottom.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "operate_device",
+          "object": "the toaster",
+          "reference": "pressing the lever",
+          "device_goal_state": "the lever reaches the bottom"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__make_toast__arx_x5__1.annotation.json",
+      "annotation_sha256": "a9670f65b20f4046ba04c8c9131e4625e3c24b4f0a37e086bc1b9e3786fcb8e0",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__make_toast__arx_x5__1.annotation.json",
+      "source_annotation_sha256": "a9670f65b20f4046ba04c8c9131e4625e3c24b4f0a37e086bc1b9e3786fcb8e0",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "operate_device",
+          "object": "the toaster",
+          "reference": "pressing the lever",
+          "device_goal_state": "the lever reaches the bottom"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "a slice of bread",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "another slice of bread",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_2",
+      "referring_expression": "the bread",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_3",
+      "referring_expression": "the toaster",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

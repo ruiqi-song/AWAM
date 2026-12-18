@@ -1,0 +1,128 @@
+{
+  "arrange_numbers": {
+    "instruction": "Arrange the numbers from left to right to form the smallest possible number.",
+    "source_tasks": [
+      "number_sort_without_box_real",
+      "number_sort_without_box_1113"
+    ],
+    "status": "ready",
+    "primitive_instructions": [
+      "Grasp the square 1 with the right arm.",
+      "Place the square 1 in the middle of the table with the right arm.",
+      "Grasp the square 2 with the right arm.",
+      "Place the square 2 on the right side of the square 1 with the right arm.",
+      "Grasp the square 3 with the right arm.",
+      "Place the square 3 on the right side of the square 2 with the right arm.",
+      "Grasp the number block with the right arm.",
+      "Place the number block in position 1 from the left in ascending order with the right arm.",
+      "Place the number block in position 2 from the left in ascending order with the right arm.",
+      "Place the number block in position 3 from the left in ascending order with the right arm.",
+      "Place the number block in position 4 from the left in ascending order with the right arm.",
+      "Place the square 1 on the left side of the table with the right arm.",
+      "Place the square 2 in the middle of the table with the right arm.",
+      "Place the square 3 on the right side of the table with the right arm."
+    ]
+  },
+  "complete_equation": {
+    "instruction": "Complete the equation by selecting the correct missing number from the given options.",
+    "source_tasks": [
+      "digital_calculation_real",
+      "digital_calculation_nov10_real"
+    ],
+    "status": "ready",
+    "primitive_instructions": [
+      "Grasp the incorrect number 3 from the right of the equals sign with the right arm.",
+      "Grasp the incorrect number 3 with the right arm.",
+      "Grasp the incorrect number 5 from the right of the equals sign with the right arm.",
+      "Grasp the incorrect number 5 with the right arm.",
+      "Grasp the incorrect number 6 from the right of the equals sign with the right arm.",
+      "Grasp the incorrect number 6 with the right arm.",
+      "Grasp the incorrect number 8 from the right of the equals sign with the right arm.",
+      "Grasp the incorrect number 8 with the right arm.",
+      "Grasp the number 5 with the right arm.",
+      "Grasp the number 6 with the right arm.",
+      "Grasp the number 8 with the right arm.",
+      "Place the incorrect number 3 back in the options area with the right arm.",
+      "Place the incorrect number 5 back in the options area with the right arm.",
+      "Place the incorrect number 6 back in the options area with the right arm.",
+      "Place the incorrect number 8 back in the options area with the right arm.",
+      "Place the number 5 to the right of the equals sign with the right arm.",
+      "Place the number 6 to the right of the equals sign with the right arm.",
+      "Place the number 8 to the right of the equals sign with the right arm."
+    ],
+    "continuous": true
+  },
+  "arrange_chess": {
+    "instruction": "Arrange the given chess pieces on the board to match the standard starting position.",
+    "source_tasks": [
+      "chinese_chess_real",
+      "chinese_chess_nov10_real"
+    ],
+    "status": "ready",
+    "primitive_instructions": [
+      "Grasp a guard with the right arm.",
+      "Grasp another guard with the right arm.",
+      "Grasp the king with the right arm.",
+      "Place a guard at the bottom-left of the rice grid with the right arm.",
+      "Place a guard at the bottom-right of the rice grid with the right arm.",
+      "Place another guard at the bottom-left of the rice grid with the right arm.",
+      "Place another guard at the bottom-right of the rice grid with the right arm.",
+      "Place another guard to the right of the king with the right arm.",
+      "Place the king at the middle of the bottom of the rice grid with the right arm."
+    ]
+  },
+  "complete_openspace": {
+    "instruction": "Complete the word \"openspace lab\" by selecting the correct missing letters from the given options.",
+    "source_tasks": [
+      "fill_in_letters_real"
+    ],
+    "status": "ready",
+    "primitive_instructions": [
+      "Grasp the letter A from the given options with the right arm.",
+      "Grasp the letter A with the right arm.",
+      "Grasp the letter C from the given options with the right arm.",
+      "Grasp the letter C with the right arm.",
+      "Grasp the letter E from the given options with the right arm.",
+      "Grasp the letter E with the right arm.",
+      "Grasp the letter N from the given options with the right arm.",
+      "Grasp the letter N with the right arm.",
+      "Grasp the letter O from the given options with the right arm.",
+      "Grasp the letter O with the right arm.",
+      "Grasp the letter P from the given options with the right arm.",
+      "Grasp the letter P with the right arm.",
+      "Grasp the letter S from the given options with the right arm.",
+      "Grasp the letter S with the right arm.",
+      "Place the letter A in position 7 of the word OPENSPACE with the right arm.",
+      "Place the letter C between A and the last E with the right arm.",
+      "Place the letter C in position 8 of the word OPENSPACE with the right arm.",
+      "Place the letter E in position 3 of the word OPENSPACE with the right arm.",
+      "Place the letter E in position 9 of the word OPENSPACE with the right arm.",
+      "Place the letter N between the first E and S with the right arm.",
+      "Place the letter N in position 4 of the word OPENSPACE with the right arm.",
+      "Place the letter O in position 1 of the word OPENSPACE with the right arm.",
+      "Place the letter O to the left of P with the right arm.",
+      "Place the letter P in position 2 of the word OPENSPACE with the right arm.",
+      "Place the letter P in position 6 of the word OPENSPACE with the right arm.",
+      "Place the letter S in position 5 of the word OPENSPACE with the right arm."
+    ],
+    "continuous": true
+  },
+  "spell_robotics": {
+    "instruction": "Arrange the letters to spell \"robotics\" in a row.",
+    "source_tasks": [
+      "alphabet_spell_real"
+    ],
+    "status": "ready",
+    "primitive_instructions": [],
+    "primitive_instruction_source": "source_annotations"
+  },
+  "stack_block": {
+    "instruction": "Stack the red block directly on top of the yellow block and keep the stack stable.",
+    "source_tasks": [
+      "stack_block_1113"
+    ],
+    "status": "ready",
+    "primitive_instructions": [],
+    "primitive_instruction_source": "source_annotations"
+  }
+}

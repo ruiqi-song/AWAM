@@ -1,0 +1,14 @@
+{
+  "parent_manifest_sha256": "87510170f4617aa956fc9e634034d0137510de0c0428e33ce638c519bbe43c76",
+  "producer": "train_awam/memory/bicoord_task_guidance.py",
+  "producer_sha256": "1d8834b66a5c1302820d3337f4cbbe853978962858c6a65f42a9b40df41d5f3a",
+  "changed_files": {
+    "task-family/task-family_bicoord_prior_tcook.md": "b4930251ca582f08afdd00862521bb179956c6f28dd143247de51bd28fb55579",
+    "task-family/task-family_bicoord_prior_texchange_pots.md": "8fbe649a01879dfec51dbfcdc9389fdd838a79abf4c92b2dc06e1966b21db3f6",
+    "task-family/task-family_bicoord_prior_tput_objects_cabinet.md": "8a61d51c0ab7cea618952c3a7d1833e19204686f265e856e5489048c9b5380b2",
+    "task-family/task-family_bicoord_prior_thandover_block_with_bowls.md": "c74b2ead7ecbcfd7f9fc7fc307485717ab133b2e67fed83b337a34467fd342be",
+    "task-family/task-family_bicoord_prior_tmatch_blocks_with_signs.md": "6fad436a9868742b3e1eb1dcbf6e28ff3d10b6a292b8894ff1d151f5c91a92db"
+  },
+  "boundary": "Authored task use of existing Primitive definitions, source roles and exact capabilities; static closure passed, source visual review and behavioral improvement not established",
+  "old_evaluation": "outputs/bicoord_v12_five_tasks_50_20261116"
+}

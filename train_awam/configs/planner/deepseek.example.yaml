@@ -1,0 +1,28 @@
+schema: awam-api-planner-config-v1
+planner:
+  backend: api
+  # Configure a multimodal model exposed by your compatible API provider.
+  # Keep the openai-chat prefix: this endpoint exposes /chat/completions rather
+  # than the OpenAI Responses API used by the DeepSeek configuration.
+  model:
+    path: openai-chat:deepseek-v4.1-flash-1017
+
+  # Set OPENAI_API_KEY in the environment; do not store it here.
+
+  # Replace with your provider-compatible endpoint.
+  base_url: https://api.example.com/v1
+
+  # Preserve RPent's native assistant tool calls and tool results. The endpoint
+  # receives the synchronized Head/Left Wrist/Right Wrist image blocks through
+  # the same provider-neutral multimodal message path as the other API planners.
+  legacy_max_tokens: true
+
+  # Retry only transient pre-response transport/provider failures; every retry
+  # replays the exact same RPent request.
+  request_retries: 2
+  request_interval_seconds: 1
+  omit_parallel_tool_calls: false
+
+  enable_thinking: true
+  reasoning_effort: low
+  max_output_tokens: 8192

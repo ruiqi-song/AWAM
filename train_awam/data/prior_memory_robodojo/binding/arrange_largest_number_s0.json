@@ -1,0 +1,862 @@
+{
+  "task": "arrange_largest_number",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Arrange the numbers from left to right to form the largest possible number, and place them on the pad.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__arrange_largest_number__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "ea286b086275ba3065a318186a3be4f59c6fd953153244e2c0816bf79d216b9a",
+  "skills": [
+    {
+      "skill_name": "arrange_objects",
+      "start_frame": 0,
+      "end_frame": 544,
+      "arguments": {
+        "objects": "the numbers",
+        "relation": "from left to right in descending order on the pads"
+      },
+      "instruction": "Arrange the numbers from left to right in descending order on the pads."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 545,
+      "end_frame": 577,
+      "arguments": {},
+      "instruction": ""
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "arrange_largest_number",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        44
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          44
+        ],
+        "right": [
+          0,
+          89
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 44,
+          "arguments": {
+            "target": "the number 6",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 89,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the number 6"
+        }
+      },
+      "instruction": "Grasp the number 6 with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the number 6"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__arrange_largest_number__arx_x5__0.annotation.json",
+      "annotation_sha256": "ea286b086275ba3065a318186a3be4f59c6fd953153244e2c0816bf79d216b9a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__arrange_largest_number__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "ea286b086275ba3065a318186a3be4f59c6fd953153244e2c0816bf79d216b9a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the number 6"
+        }
+      }
+    },
+    {
+      "task": "arrange_largest_number",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        45,
+        89
+      ],
+      "source_segments": {
+        "left": [
+          45,
+          89
+        ],
+        "right": [
+          0,
+          89
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 45,
+          "end_frame": 89,
+          "arguments": {
+            "placement_relation": "on the first pad",
+            "target": "the number 6",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 89,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the number 6",
+          "reference": "on the first pad"
+        }
+      },
+      "instruction": "Precisely place the number 6 on the first pad with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the number 6",
+          "reference": "on the first pad"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__arrange_largest_number__arx_x5__0.annotation.json",
+      "annotation_sha256": "ea286b086275ba3065a318186a3be4f59c6fd953153244e2c0816bf79d216b9a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__arrange_largest_number__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "ea286b086275ba3065a318186a3be4f59c6fd953153244e2c0816bf79d216b9a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the number 6",
+          "reference": "on the first pad"
+        }
+      }
+    },
+    {
+      "task": "arrange_largest_number",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        90,
+        142
+      ],
+      "source_segments": {
+        "left": [
+          90,
+          142
+        ],
+        "right": [
+          90,
+          142
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 90,
+          "end_frame": 142,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 90,
+          "end_frame": 142,
+          "arguments": {
+            "target": "the number 5",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the number 5"
+        }
+      },
+      "instruction": "Grasp the number 5 with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the number 5"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__arrange_largest_number__arx_x5__0.annotation.json",
+      "annotation_sha256": "ea286b086275ba3065a318186a3be4f59c6fd953153244e2c0816bf79d216b9a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__arrange_largest_number__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "ea286b086275ba3065a318186a3be4f59c6fd953153244e2c0816bf79d216b9a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the number 5"
+        }
+      }
+    },
+    {
+      "task": "arrange_largest_number",
+      "episode": 0,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        143,
+        184
+      ],
+      "source_segments": {
+        "left": [
+          143,
+          184
+        ],
+        "right": [
+          143,
+          184
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 143,
+          "end_frame": 184,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 143,
+          "end_frame": 184,
+          "arguments": {
+            "placement_relation": "in the middle of the table",
+            "target": "the number 5",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Place",
+          "object": "the number 5",
+          "reference": "in the middle of the table"
+        }
+      },
+      "instruction": "Place the number 5 in the middle of the table with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Place",
+          "object": "the number 5",
+          "reference": "in the middle of the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__arrange_largest_number__arx_x5__0.annotation.json",
+      "annotation_sha256": "ea286b086275ba3065a318186a3be4f59c6fd953153244e2c0816bf79d216b9a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__arrange_largest_number__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "ea286b086275ba3065a318186a3be4f59c6fd953153244e2c0816bf79d216b9a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Place",
+          "object": "the number 5",
+          "reference": "in the middle of the table"
+        }
+      }
+    },
+    {
+      "task": "arrange_largest_number",
+      "episode": 0,
+      "split": "train",
+      "card": 5,
+      "interval": [
+        185,
+        228
+      ],
+      "source_segments": {
+        "left": [
+          185,
+          228
+        ],
+        "right": [
+          185,
+          228
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 185,
+          "end_frame": 228,
+          "arguments": {
+            "target": "the number 5",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 185,
+          "end_frame": 228,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the number 5"
+        }
+      },
+      "instruction": "Grasp the number 5 with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the number 5"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__arrange_largest_number__arx_x5__0.annotation.json",
+      "annotation_sha256": "ea286b086275ba3065a318186a3be4f59c6fd953153244e2c0816bf79d216b9a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__arrange_largest_number__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "ea286b086275ba3065a318186a3be4f59c6fd953153244e2c0816bf79d216b9a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the number 5"
+        }
+      }
+    },
+    {
+      "task": "arrange_largest_number",
+      "episode": 0,
+      "split": "train",
+      "card": 6,
+      "interval": [
+        229,
+        263
+      ],
+      "source_segments": {
+        "left": [
+          229,
+          263
+        ],
+        "right": [
+          229,
+          263
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 229,
+          "end_frame": 263,
+          "arguments": {
+            "placement_relation": "on the second pad",
+            "target": "the number 5",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 229,
+          "end_frame": 263,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the number 5",
+          "reference": "on the second pad"
+        }
+      },
+      "instruction": "Precisely place the number 5 on the second pad with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the number 5",
+          "reference": "on the second pad"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__arrange_largest_number__arx_x5__0.annotation.json",
+      "annotation_sha256": "ea286b086275ba3065a318186a3be4f59c6fd953153244e2c0816bf79d216b9a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__arrange_largest_number__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "ea286b086275ba3065a318186a3be4f59c6fd953153244e2c0816bf79d216b9a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the number 5",
+          "reference": "on the second pad"
+        }
+      }
+    },
+    {
+      "task": "arrange_largest_number",
+      "episode": 0,
+      "split": "train",
+      "card": 7,
+      "interval": [
+        264,
+        318
+      ],
+      "source_segments": {
+        "left": [
+          264,
+          318
+        ],
+        "right": [
+          264,
+          318
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 264,
+          "end_frame": 318,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 264,
+          "end_frame": 318,
+          "arguments": {
+            "target": "the number 2",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the number 2"
+        }
+      },
+      "instruction": "Grasp the number 2 with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the number 2"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__arrange_largest_number__arx_x5__0.annotation.json",
+      "annotation_sha256": "ea286b086275ba3065a318186a3be4f59c6fd953153244e2c0816bf79d216b9a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__arrange_largest_number__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "ea286b086275ba3065a318186a3be4f59c6fd953153244e2c0816bf79d216b9a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the number 2"
+        }
+      }
+    },
+    {
+      "task": "arrange_largest_number",
+      "episode": 0,
+      "split": "train",
+      "card": 8,
+      "interval": [
+        319,
+        361
+      ],
+      "source_segments": {
+        "left": [
+          319,
+          361
+        ],
+        "right": [
+          319,
+          361
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 319,
+          "end_frame": 361,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 319,
+          "end_frame": 361,
+          "arguments": {
+            "placement_relation": "on the third pad",
+            "target": "the number 2",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the number 2",
+          "reference": "on the third pad"
+        }
+      },
+      "instruction": "Precisely place the number 2 on the third pad with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the number 2",
+          "reference": "on the third pad"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__arrange_largest_number__arx_x5__0.annotation.json",
+      "annotation_sha256": "ea286b086275ba3065a318186a3be4f59c6fd953153244e2c0816bf79d216b9a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__arrange_largest_number__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "ea286b086275ba3065a318186a3be4f59c6fd953153244e2c0816bf79d216b9a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the number 2",
+          "reference": "on the third pad"
+        }
+      }
+    },
+    {
+      "task": "arrange_largest_number",
+      "episode": 0,
+      "split": "train",
+      "card": 9,
+      "interval": [
+        362,
+        416
+      ],
+      "source_segments": {
+        "left": [
+          362,
+          416
+        ],
+        "right": [
+          362,
+          416
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 362,
+          "end_frame": 416,
+          "arguments": {
+            "target": "the number 0",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 362,
+          "end_frame": 416,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the number 0"
+        }
+      },
+      "instruction": "Grasp the number 0 with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the number 0"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__arrange_largest_number__arx_x5__0.annotation.json",
+      "annotation_sha256": "ea286b086275ba3065a318186a3be4f59c6fd953153244e2c0816bf79d216b9a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__arrange_largest_number__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "ea286b086275ba3065a318186a3be4f59c6fd953153244e2c0816bf79d216b9a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the number 0"
+        }
+      }
+    },
+    {
+      "task": "arrange_largest_number",
+      "episode": 0,
+      "split": "train",
+      "card": 10,
+      "interval": [
+        417,
+        464
+      ],
+      "source_segments": {
+        "left": [
+          417,
+          464
+        ],
+        "right": [
+          417,
+          464
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 417,
+          "end_frame": 464,
+          "arguments": {
+            "placement_relation": "in the middle of the table",
+            "target": "the number 0",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 417,
+          "end_frame": 464,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Place",
+          "object": "the number 0",
+          "reference": "in the middle of the table"
+        }
+      },
+      "instruction": "Place the number 0 in the middle of the table with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Place",
+          "object": "the number 0",
+          "reference": "in the middle of the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__arrange_largest_number__arx_x5__0.annotation.json",
+      "annotation_sha256": "ea286b086275ba3065a318186a3be4f59c6fd953153244e2c0816bf79d216b9a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__arrange_largest_number__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "ea286b086275ba3065a318186a3be4f59c6fd953153244e2c0816bf79d216b9a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Place",
+          "object": "the number 0",
+          "reference": "in the middle of the table"
+        }
+      }
+    },
+    {
+      "task": "arrange_largest_number",
+      "episode": 0,
+      "split": "train",
+      "card": 11,
+      "interval": [
+        465,
+        508
+      ],
+      "source_segments": {
+        "left": [
+          465,
+          508
+        ],
+        "right": [
+          465,
+          508
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 465,
+          "end_frame": 508,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 465,
+          "end_frame": 508,
+          "arguments": {
+            "target": "the number 0",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the number 0"
+        }
+      },
+      "instruction": "Grasp the number 0 with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the number 0"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__arrange_largest_number__arx_x5__0.annotation.json",
+      "annotation_sha256": "ea286b086275ba3065a318186a3be4f59c6fd953153244e2c0816bf79d216b9a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__arrange_largest_number__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "ea286b086275ba3065a318186a3be4f59c6fd953153244e2c0816bf79d216b9a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the number 0"
+        }
+      }
+    },
+    {
+      "task": "arrange_largest_number",
+      "episode": 0,
+      "split": "train",
+      "card": 12,
+      "interval": [
+        509,
+        544
+      ],
+      "source_segments": {
+        "left": [
+          509,
+          577
+        ],
+        "right": [
+          509,
+          544
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 509,
+          "end_frame": 577,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 509,
+          "end_frame": 544,
+          "arguments": {
+            "placement_relation": "on the fourth pad",
+            "target": "the number 0",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the number 0",
+          "reference": "on the fourth pad"
+        }
+      },
+      "instruction": "Precisely place the number 0 on the fourth pad with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the number 0",
+          "reference": "on the fourth pad"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__arrange_largest_number__arx_x5__0.annotation.json",
+      "annotation_sha256": "ea286b086275ba3065a318186a3be4f59c6fd953153244e2c0816bf79d216b9a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__arrange_largest_number__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "ea286b086275ba3065a318186a3be4f59c6fd953153244e2c0816bf79d216b9a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the number 0",
+          "reference": "on the fourth pad"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "the number 0",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "the number 2",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_2",
+      "referring_expression": "the number 5",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_3",
+      "referring_expression": "the number 6",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

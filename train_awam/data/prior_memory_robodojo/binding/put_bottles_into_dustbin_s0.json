@@ -1,0 +1,585 @@
+{
+  "task": "put_bottles_into_dustbin",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Pick up the bottles and throw them into the dustbin, using handover when needed.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__put_bottles_into_dustbin__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "a1f67a5bf9ccfca421a30ad467132a95c01966cc43377f22ee9282910f7c89b6",
+  "skills": [
+    {
+      "skill_name": "place_objects",
+      "start_frame": 0,
+      "end_frame": 338,
+      "arguments": {
+        "constraint": "until the table is clear",
+        "destination": "into the dustbin",
+        "objects": "all bottles on the table"
+      },
+      "instruction": "Place all bottles on the table into the dustbin until the table is clear."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 339,
+      "end_frame": 361,
+      "arguments": {},
+      "instruction": ""
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "put_bottles_into_dustbin",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        18
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          18
+        ],
+        "right": [
+          0,
+          361
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 18,
+          "arguments": {
+            "target": "a bottle on the table",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 361,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a bottle on the table"
+        }
+      },
+      "instruction": "Grasp a bottle on the table with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a bottle on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__put_bottles_into_dustbin__arx_x5__0.annotation.json",
+      "annotation_sha256": "a1f67a5bf9ccfca421a30ad467132a95c01966cc43377f22ee9282910f7c89b6",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__put_bottles_into_dustbin__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a1f67a5bf9ccfca421a30ad467132a95c01966cc43377f22ee9282910f7c89b6",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "a bottle on the table"
+        }
+      }
+    },
+    {
+      "task": "put_bottles_into_dustbin",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        19,
+        37
+      ],
+      "source_segments": {
+        "left": [
+          19,
+          37
+        ],
+        "right": [
+          0,
+          361
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 19,
+          "end_frame": 37,
+          "arguments": {
+            "placement_relation": "into the dustbin",
+            "target": "the bottle",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 361,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Place",
+          "object": "the bottle",
+          "reference": "into the dustbin"
+        }
+      },
+      "instruction": "Place the bottle into the dustbin with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Place",
+          "object": "the bottle",
+          "reference": "into the dustbin"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__put_bottles_into_dustbin__arx_x5__0.annotation.json",
+      "annotation_sha256": "a1f67a5bf9ccfca421a30ad467132a95c01966cc43377f22ee9282910f7c89b6",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__put_bottles_into_dustbin__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a1f67a5bf9ccfca421a30ad467132a95c01966cc43377f22ee9282910f7c89b6",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Place",
+          "object": "the bottle",
+          "reference": "into the dustbin"
+        }
+      }
+    },
+    {
+      "task": "put_bottles_into_dustbin",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        38,
+        81
+      ],
+      "source_segments": {
+        "left": [
+          38,
+          81
+        ],
+        "right": [
+          0,
+          361
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 38,
+          "end_frame": 81,
+          "arguments": {
+            "target": "a bottle on the table",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 361,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a bottle on the table"
+        }
+      },
+      "instruction": "Grasp a bottle on the table with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a bottle on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__put_bottles_into_dustbin__arx_x5__0.annotation.json",
+      "annotation_sha256": "a1f67a5bf9ccfca421a30ad467132a95c01966cc43377f22ee9282910f7c89b6",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__put_bottles_into_dustbin__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a1f67a5bf9ccfca421a30ad467132a95c01966cc43377f22ee9282910f7c89b6",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "a bottle on the table"
+        }
+      }
+    },
+    {
+      "task": "put_bottles_into_dustbin",
+      "episode": 0,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        82,
+        104
+      ],
+      "source_segments": {
+        "left": [
+          82,
+          104
+        ],
+        "right": [
+          0,
+          361
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 82,
+          "end_frame": 104,
+          "arguments": {
+            "placement_relation": "into the dustbin",
+            "target": "the bottle",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 361,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Place",
+          "object": "the bottle",
+          "reference": "into the dustbin"
+        }
+      },
+      "instruction": "Place the bottle into the dustbin with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Place",
+          "object": "the bottle",
+          "reference": "into the dustbin"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__put_bottles_into_dustbin__arx_x5__0.annotation.json",
+      "annotation_sha256": "a1f67a5bf9ccfca421a30ad467132a95c01966cc43377f22ee9282910f7c89b6",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__put_bottles_into_dustbin__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a1f67a5bf9ccfca421a30ad467132a95c01966cc43377f22ee9282910f7c89b6",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Place",
+          "object": "the bottle",
+          "reference": "into the dustbin"
+        }
+      }
+    },
+    {
+      "task": "put_bottles_into_dustbin",
+      "episode": 0,
+      "split": "train",
+      "card": 5,
+      "interval": [
+        105,
+        150
+      ],
+      "source_segments": {
+        "left": [
+          105,
+          150
+        ],
+        "right": [
+          0,
+          361
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 105,
+          "end_frame": 150,
+          "arguments": {
+            "target": "a bottle on the table",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 361,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a bottle on the table"
+        }
+      },
+      "instruction": "Grasp a bottle on the table with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a bottle on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__put_bottles_into_dustbin__arx_x5__0.annotation.json",
+      "annotation_sha256": "a1f67a5bf9ccfca421a30ad467132a95c01966cc43377f22ee9282910f7c89b6",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__put_bottles_into_dustbin__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a1f67a5bf9ccfca421a30ad467132a95c01966cc43377f22ee9282910f7c89b6",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "a bottle on the table"
+        }
+      }
+    },
+    {
+      "task": "put_bottles_into_dustbin",
+      "episode": 0,
+      "split": "train",
+      "card": 6,
+      "interval": [
+        151,
+        181
+      ],
+      "source_segments": {
+        "left": [
+          151,
+          181
+        ],
+        "right": [
+          0,
+          361
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 151,
+          "end_frame": 181,
+          "arguments": {
+            "placement_relation": "into the dustbin",
+            "target": "the bottle",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 361,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Place",
+          "object": "the bottle",
+          "reference": "into the dustbin"
+        }
+      },
+      "instruction": "Place the bottle into the dustbin with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Place",
+          "object": "the bottle",
+          "reference": "into the dustbin"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__put_bottles_into_dustbin__arx_x5__0.annotation.json",
+      "annotation_sha256": "a1f67a5bf9ccfca421a30ad467132a95c01966cc43377f22ee9282910f7c89b6",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__put_bottles_into_dustbin__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a1f67a5bf9ccfca421a30ad467132a95c01966cc43377f22ee9282910f7c89b6",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Place",
+          "object": "the bottle",
+          "reference": "into the dustbin"
+        }
+      }
+    },
+    {
+      "task": "put_bottles_into_dustbin",
+      "episode": 0,
+      "split": "train",
+      "card": 7,
+      "interval": [
+        182,
+        301
+      ],
+      "source_segments": {
+        "left": [
+          182,
+          301
+        ],
+        "right": [
+          0,
+          361
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 182,
+          "end_frame": 301,
+          "arguments": {
+            "target": "a bottle on the table",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 361,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a bottle on the table"
+        }
+      },
+      "instruction": "Grasp a bottle on the table with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a bottle on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__put_bottles_into_dustbin__arx_x5__0.annotation.json",
+      "annotation_sha256": "a1f67a5bf9ccfca421a30ad467132a95c01966cc43377f22ee9282910f7c89b6",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__put_bottles_into_dustbin__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a1f67a5bf9ccfca421a30ad467132a95c01966cc43377f22ee9282910f7c89b6",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "a bottle on the table"
+        }
+      }
+    },
+    {
+      "task": "put_bottles_into_dustbin",
+      "episode": 0,
+      "split": "train",
+      "card": 8,
+      "interval": [
+        302,
+        338
+      ],
+      "source_segments": {
+        "left": [
+          302,
+          338
+        ],
+        "right": [
+          0,
+          361
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 302,
+          "end_frame": 338,
+          "arguments": {
+            "placement_relation": "into the dustbin",
+            "target": "the bottle",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 361,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Place",
+          "object": "the bottle",
+          "reference": "into the dustbin"
+        }
+      },
+      "instruction": "Place the bottle into the dustbin with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Place",
+          "object": "the bottle",
+          "reference": "into the dustbin"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__put_bottles_into_dustbin__arx_x5__0.annotation.json",
+      "annotation_sha256": "a1f67a5bf9ccfca421a30ad467132a95c01966cc43377f22ee9282910f7c89b6",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__put_bottles_into_dustbin__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a1f67a5bf9ccfca421a30ad467132a95c01966cc43377f22ee9282910f7c89b6",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Place",
+          "object": "the bottle",
+          "reference": "into the dustbin"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "a bottle on the table",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "the bottle",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

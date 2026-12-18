@@ -1,0 +1,1452 @@
+{
+  "task": "play_stacking_toy",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Place all stacking toy pieces onto the correct pegs.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+  "skills": [
+    {
+      "skill_name": "place_objects",
+      "start_frame": 0,
+      "end_frame": 324,
+      "arguments": {
+        "constraint": "with each hole fitted over the peg",
+        "destination": "onto the first peg",
+        "objects": "all 4 orange toys"
+      },
+      "instruction": "Place all 4 orange toys onto the first peg with each hole fitted over the peg."
+    },
+    {
+      "skill_name": "place_objects",
+      "start_frame": 325,
+      "end_frame": 585,
+      "arguments": {
+        "constraint": "with each hole fitted over the peg",
+        "destination": "onto the second peg",
+        "objects": "all 3 yellow toys"
+      },
+      "instruction": "Place all 3 yellow toys onto the second peg with each hole fitted over the peg."
+    },
+    {
+      "skill_name": "place_objects",
+      "start_frame": 586,
+      "end_frame": 759,
+      "arguments": {
+        "constraint": "with each hole fitted over the peg",
+        "destination": "onto the third peg",
+        "objects": "all 2 purple toys"
+      },
+      "instruction": "Place all 2 purple toys onto the third peg with each hole fitted over the peg."
+    },
+    {
+      "skill_name": "place_objects",
+      "start_frame": 760,
+      "end_frame": 841,
+      "arguments": {
+        "constraint": "with each hole fitted over the peg",
+        "destination": "onto the fourth peg",
+        "objects": "all 1 blue toys"
+      },
+      "instruction": "Place all 1 blue toys onto the fourth peg with each hole fitted over the peg."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 842,
+      "end_frame": 886,
+      "arguments": {},
+      "instruction": ""
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "play_stacking_toy",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        31
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          31
+        ],
+        "right": [
+          0,
+          230
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 31,
+          "arguments": {
+            "target": "an orange toy",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 230,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "an orange toy"
+        }
+      },
+      "instruction": "Grasp an orange toy with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "an orange toy"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "an orange toy"
+        }
+      }
+    },
+    {
+      "task": "play_stacking_toy",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        32,
+        82
+      ],
+      "source_segments": {
+        "left": [
+          32,
+          82
+        ],
+        "right": [
+          0,
+          230
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 32,
+          "end_frame": 82,
+          "arguments": {
+            "placement_relation": "onto the first peg",
+            "target": "the orange toy",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 230,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the orange toy",
+          "reference": "onto the first peg"
+        }
+      },
+      "instruction": "Precisely place the orange toy onto the first peg with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the orange toy",
+          "reference": "onto the first peg"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the orange toy",
+          "reference": "onto the first peg"
+        }
+      }
+    },
+    {
+      "task": "play_stacking_toy",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        83,
+        112
+      ],
+      "source_segments": {
+        "left": [
+          83,
+          112
+        ],
+        "right": [
+          0,
+          230
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 83,
+          "end_frame": 112,
+          "arguments": {
+            "target": "an orange toy",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 230,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "an orange toy"
+        }
+      },
+      "instruction": "Grasp an orange toy with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "an orange toy"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "an orange toy"
+        }
+      }
+    },
+    {
+      "task": "play_stacking_toy",
+      "episode": 0,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        113,
+        159
+      ],
+      "source_segments": {
+        "left": [
+          113,
+          159
+        ],
+        "right": [
+          0,
+          230
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 113,
+          "end_frame": 159,
+          "arguments": {
+            "placement_relation": "onto the first peg",
+            "target": "the orange toy",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 230,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the orange toy",
+          "reference": "onto the first peg"
+        }
+      },
+      "instruction": "Precisely place the orange toy onto the first peg with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the orange toy",
+          "reference": "onto the first peg"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the orange toy",
+          "reference": "onto the first peg"
+        }
+      }
+    },
+    {
+      "task": "play_stacking_toy",
+      "episode": 0,
+      "split": "train",
+      "card": 5,
+      "interval": [
+        160,
+        187
+      ],
+      "source_segments": {
+        "left": [
+          160,
+          187
+        ],
+        "right": [
+          0,
+          230
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 160,
+          "end_frame": 187,
+          "arguments": {
+            "target": "an orange toy",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 230,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "an orange toy"
+        }
+      },
+      "instruction": "Grasp an orange toy with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "an orange toy"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "an orange toy"
+        }
+      }
+    },
+    {
+      "task": "play_stacking_toy",
+      "episode": 0,
+      "split": "train",
+      "card": 6,
+      "interval": [
+        188,
+        230
+      ],
+      "source_segments": {
+        "left": [
+          188,
+          230
+        ],
+        "right": [
+          0,
+          230
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 188,
+          "end_frame": 230,
+          "arguments": {
+            "placement_relation": "onto the first peg",
+            "target": "the orange toy",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 230,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the orange toy",
+          "reference": "onto the first peg"
+        }
+      },
+      "instruction": "Precisely place the orange toy onto the first peg with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the orange toy",
+          "reference": "onto the first peg"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the orange toy",
+          "reference": "onto the first peg"
+        }
+      }
+    },
+    {
+      "task": "play_stacking_toy",
+      "episode": 0,
+      "split": "train",
+      "card": 7,
+      "interval": [
+        231,
+        270
+      ],
+      "source_segments": {
+        "left": [
+          231,
+          270
+        ],
+        "right": [
+          231,
+          270
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 231,
+          "end_frame": 270,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 231,
+          "end_frame": 270,
+          "arguments": {
+            "target": "an orange toy",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "an orange toy"
+        }
+      },
+      "instruction": "Grasp an orange toy with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "an orange toy"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "an orange toy"
+        }
+      }
+    },
+    {
+      "task": "play_stacking_toy",
+      "episode": 0,
+      "split": "train",
+      "card": 8,
+      "interval": [
+        271,
+        324
+      ],
+      "source_segments": {
+        "left": [
+          271,
+          759
+        ],
+        "right": [
+          271,
+          324
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 271,
+          "end_frame": 759,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 271,
+          "end_frame": 324,
+          "arguments": {
+            "placement_relation": "onto the first peg",
+            "target": "the orange toy",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the orange toy",
+          "reference": "onto the first peg"
+        }
+      },
+      "instruction": "Precisely place the orange toy onto the first peg with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the orange toy",
+          "reference": "onto the first peg"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the orange toy",
+          "reference": "onto the first peg"
+        }
+      }
+    },
+    {
+      "task": "play_stacking_toy",
+      "episode": 0,
+      "split": "train",
+      "card": 9,
+      "interval": [
+        325,
+        352
+      ],
+      "source_segments": {
+        "left": [
+          271,
+          759
+        ],
+        "right": [
+          325,
+          352
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 271,
+          "end_frame": 759,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 325,
+          "end_frame": 352,
+          "arguments": {
+            "target": "a yellow toy",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a yellow toy"
+        }
+      },
+      "instruction": "Grasp a yellow toy with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a yellow toy"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "a yellow toy"
+        }
+      }
+    },
+    {
+      "task": "play_stacking_toy",
+      "episode": 0,
+      "split": "train",
+      "card": 10,
+      "interval": [
+        353,
+        397
+      ],
+      "source_segments": {
+        "left": [
+          271,
+          759
+        ],
+        "right": [
+          353,
+          397
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 271,
+          "end_frame": 759,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 353,
+          "end_frame": 397,
+          "arguments": {
+            "placement_relation": "onto the second peg",
+            "target": "the yellow toy",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the yellow toy",
+          "reference": "onto the second peg"
+        }
+      },
+      "instruction": "Precisely place the yellow toy onto the second peg with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the yellow toy",
+          "reference": "onto the second peg"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the yellow toy",
+          "reference": "onto the second peg"
+        }
+      }
+    },
+    {
+      "task": "play_stacking_toy",
+      "episode": 0,
+      "split": "train",
+      "card": 11,
+      "interval": [
+        398,
+        436
+      ],
+      "source_segments": {
+        "left": [
+          271,
+          759
+        ],
+        "right": [
+          398,
+          436
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 271,
+          "end_frame": 759,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 398,
+          "end_frame": 436,
+          "arguments": {
+            "target": "a yellow toy",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a yellow toy"
+        }
+      },
+      "instruction": "Grasp a yellow toy with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a yellow toy"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "a yellow toy"
+        }
+      }
+    },
+    {
+      "task": "play_stacking_toy",
+      "episode": 0,
+      "split": "train",
+      "card": 12,
+      "interval": [
+        437,
+        495
+      ],
+      "source_segments": {
+        "left": [
+          271,
+          759
+        ],
+        "right": [
+          437,
+          495
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 271,
+          "end_frame": 759,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 437,
+          "end_frame": 495,
+          "arguments": {
+            "placement_relation": "onto the second peg",
+            "target": "the yellow toy",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the yellow toy",
+          "reference": "onto the second peg"
+        }
+      },
+      "instruction": "Precisely place the yellow toy onto the second peg with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the yellow toy",
+          "reference": "onto the second peg"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the yellow toy",
+          "reference": "onto the second peg"
+        }
+      }
+    },
+    {
+      "task": "play_stacking_toy",
+      "episode": 0,
+      "split": "train",
+      "card": 13,
+      "interval": [
+        496,
+        530
+      ],
+      "source_segments": {
+        "left": [
+          271,
+          759
+        ],
+        "right": [
+          496,
+          530
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 271,
+          "end_frame": 759,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 496,
+          "end_frame": 530,
+          "arguments": {
+            "target": "a yellow toy",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a yellow toy"
+        }
+      },
+      "instruction": "Grasp a yellow toy with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a yellow toy"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "a yellow toy"
+        }
+      }
+    },
+    {
+      "task": "play_stacking_toy",
+      "episode": 0,
+      "split": "train",
+      "card": 14,
+      "interval": [
+        531,
+        585
+      ],
+      "source_segments": {
+        "left": [
+          271,
+          759
+        ],
+        "right": [
+          531,
+          585
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 271,
+          "end_frame": 759,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 531,
+          "end_frame": 585,
+          "arguments": {
+            "placement_relation": "onto the second peg",
+            "target": "the yellow toy",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the yellow toy",
+          "reference": "onto the second peg"
+        }
+      },
+      "instruction": "Precisely place the yellow toy onto the second peg with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the yellow toy",
+          "reference": "onto the second peg"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the yellow toy",
+          "reference": "onto the second peg"
+        }
+      }
+    },
+    {
+      "task": "play_stacking_toy",
+      "episode": 0,
+      "split": "train",
+      "card": 15,
+      "interval": [
+        586,
+        620
+      ],
+      "source_segments": {
+        "left": [
+          271,
+          759
+        ],
+        "right": [
+          586,
+          620
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 271,
+          "end_frame": 759,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 586,
+          "end_frame": 620,
+          "arguments": {
+            "target": "a purple toy",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a purple toy"
+        }
+      },
+      "instruction": "Grasp a purple toy with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a purple toy"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "a purple toy"
+        }
+      }
+    },
+    {
+      "task": "play_stacking_toy",
+      "episode": 0,
+      "split": "train",
+      "card": 16,
+      "interval": [
+        621,
+        667
+      ],
+      "source_segments": {
+        "left": [
+          271,
+          759
+        ],
+        "right": [
+          621,
+          667
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 271,
+          "end_frame": 759,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 621,
+          "end_frame": 667,
+          "arguments": {
+            "placement_relation": "onto the third peg",
+            "target": "the purple toy",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the purple toy",
+          "reference": "onto the third peg"
+        }
+      },
+      "instruction": "Precisely place the purple toy onto the third peg with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the purple toy",
+          "reference": "onto the third peg"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the purple toy",
+          "reference": "onto the third peg"
+        }
+      }
+    },
+    {
+      "task": "play_stacking_toy",
+      "episode": 0,
+      "split": "train",
+      "card": 17,
+      "interval": [
+        668,
+        704
+      ],
+      "source_segments": {
+        "left": [
+          271,
+          759
+        ],
+        "right": [
+          668,
+          704
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 271,
+          "end_frame": 759,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 668,
+          "end_frame": 704,
+          "arguments": {
+            "target": "a purple toy",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a purple toy"
+        }
+      },
+      "instruction": "Grasp a purple toy with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a purple toy"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "a purple toy"
+        }
+      }
+    },
+    {
+      "task": "play_stacking_toy",
+      "episode": 0,
+      "split": "train",
+      "card": 18,
+      "interval": [
+        705,
+        759
+      ],
+      "source_segments": {
+        "left": [
+          271,
+          759
+        ],
+        "right": [
+          705,
+          759
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 271,
+          "end_frame": 759,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 705,
+          "end_frame": 759,
+          "arguments": {
+            "placement_relation": "onto the third peg",
+            "target": "the purple toy",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the purple toy",
+          "reference": "onto the third peg"
+        }
+      },
+      "instruction": "Precisely place the purple toy onto the third peg with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the purple toy",
+          "reference": "onto the third peg"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the purple toy",
+          "reference": "onto the third peg"
+        }
+      }
+    },
+    {
+      "task": "play_stacking_toy",
+      "episode": 0,
+      "split": "train",
+      "card": 19,
+      "interval": [
+        760,
+        804
+      ],
+      "source_segments": {
+        "left": [
+          760,
+          804
+        ],
+        "right": [
+          760,
+          804
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 760,
+          "end_frame": 804,
+          "arguments": {
+            "target": "a blue toy",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 760,
+          "end_frame": 804,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a blue toy"
+        }
+      },
+      "instruction": "Grasp a blue toy with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a blue toy"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "a blue toy"
+        }
+      }
+    },
+    {
+      "task": "play_stacking_toy",
+      "episode": 0,
+      "split": "train",
+      "card": 20,
+      "interval": [
+        805,
+        841
+      ],
+      "source_segments": {
+        "left": [
+          805,
+          841
+        ],
+        "right": [
+          805,
+          886
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 805,
+          "end_frame": 841,
+          "arguments": {
+            "placement_relation": "onto the fourth peg",
+            "target": "the blue toy",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 805,
+          "end_frame": 886,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the blue toy",
+          "reference": "onto the fourth peg"
+        }
+      },
+      "instruction": "Precisely place the blue toy onto the fourth peg with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the blue toy",
+          "reference": "onto the fourth peg"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_stacking_toy__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "434e05b657917d5f9799fa27deb710f7ae9e0b90b84427c41938c3c4da5d599a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the blue toy",
+          "reference": "onto the fourth peg"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "a blue toy",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "a purple toy",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_2",
+      "referring_expression": "a yellow toy",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_3",
+      "referring_expression": "an orange toy",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_4",
+      "referring_expression": "the blue toy",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_5",
+      "referring_expression": "the orange toy",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_6",
+      "referring_expression": "the purple toy",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_7",
+      "referring_expression": "the yellow toy",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

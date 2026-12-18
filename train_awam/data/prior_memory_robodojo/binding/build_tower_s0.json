@@ -1,0 +1,1154 @@
+{
+  "task": "build_tower",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Build a tower using the wooden blocks and wooden boards.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__build_tower__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+  "skills": [
+    {
+      "skill_name": "arrange_objects",
+      "start_frame": 0,
+      "end_frame": 692,
+      "arguments": {
+        "objects": "the wooden blocks and wooden boards",
+        "relation": "into a tower"
+      },
+      "instruction": "Arrange the wooden blocks and wooden boards into a tower."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 693,
+      "end_frame": 722,
+      "arguments": {},
+      "instruction": ""
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "build_tower",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        33
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          33
+        ],
+        "right": [
+          0,
+          72
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 33,
+          "arguments": {
+            "target": "a white block",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 72,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a white block"
+        }
+      },
+      "instruction": "Grasp a white block with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a white block"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__build_tower__arx_x5__0.annotation.json",
+      "annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__build_tower__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "a white block"
+        }
+      }
+    },
+    {
+      "task": "build_tower",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        34,
+        72
+      ],
+      "source_segments": {
+        "left": [
+          34,
+          72
+        ],
+        "right": [
+          0,
+          72
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 34,
+          "end_frame": 72,
+          "arguments": {
+            "placement_relation": "in the middle left of the table",
+            "target": "the white block",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 72,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Place",
+          "object": "the white block",
+          "reference": "in the middle left of the table"
+        }
+      },
+      "instruction": "Place the white block in the middle left of the table with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Place",
+          "object": "the white block",
+          "reference": "in the middle left of the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__build_tower__arx_x5__0.annotation.json",
+      "annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__build_tower__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Place",
+          "object": "the white block",
+          "reference": "in the middle left of the table"
+        }
+      }
+    },
+    {
+      "task": "build_tower",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        73,
+        118
+      ],
+      "source_segments": {
+        "left": [
+          73,
+          118
+        ],
+        "right": [
+          73,
+          118
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 73,
+          "end_frame": 118,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 73,
+          "end_frame": 118,
+          "arguments": {
+            "target": "a white block",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a white block"
+        }
+      },
+      "instruction": "Grasp a white block with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a white block"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__build_tower__arx_x5__0.annotation.json",
+      "annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__build_tower__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "a white block"
+        }
+      }
+    },
+    {
+      "task": "build_tower",
+      "episode": 0,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        119,
+        160
+      ],
+      "source_segments": {
+        "left": [
+          119,
+          160
+        ],
+        "right": [
+          119,
+          160
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 119,
+          "end_frame": 160,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 119,
+          "end_frame": 160,
+          "arguments": {
+            "placement_relation": "in the middle right of the table",
+            "target": "the white block",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Place",
+          "object": "the white block",
+          "reference": "in the middle right of the table"
+        }
+      },
+      "instruction": "Place the white block in the middle right of the table with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Place",
+          "object": "the white block",
+          "reference": "in the middle right of the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__build_tower__arx_x5__0.annotation.json",
+      "annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__build_tower__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Place",
+          "object": "the white block",
+          "reference": "in the middle right of the table"
+        }
+      }
+    },
+    {
+      "task": "build_tower",
+      "episode": 0,
+      "split": "train",
+      "card": 5,
+      "interval": [
+        161,
+        208
+      ],
+      "source_segments": {
+        "left": [
+          161,
+          208
+        ],
+        "right": [
+          161,
+          208
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 161,
+          "end_frame": 208,
+          "arguments": {
+            "target": "the long wooden board",
+            "arm": "both"
+          }
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 161,
+          "end_frame": 208,
+          "arguments": {
+            "target": "the long wooden board",
+            "arm": "both"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "dual_arm": {
+          "primitive": "Grasp",
+          "object": "the long wooden board"
+        }
+      },
+      "instruction": "Use both arms to grasp the long wooden board.",
+      "mode": "annotation_shared_action",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "dual_arm": {
+          "primitive": "Grasp",
+          "object": "the long wooden board"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__build_tower__arx_x5__0.annotation.json",
+      "annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__build_tower__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "dual_arm": {
+          "primitive": "Grasp",
+          "object": "the long wooden board"
+        }
+      }
+    },
+    {
+      "task": "build_tower",
+      "episode": 0,
+      "split": "train",
+      "card": 6,
+      "interval": [
+        209,
+        248
+      ],
+      "source_segments": {
+        "left": [
+          209,
+          248
+        ],
+        "right": [
+          209,
+          248
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 209,
+          "end_frame": 248,
+          "arguments": {
+            "placement_relation": "on top of the two white blocks",
+            "target": "the long wooden board",
+            "arm": "both"
+          }
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 209,
+          "end_frame": 248,
+          "arguments": {
+            "placement_relation": "on top of the two white blocks",
+            "target": "the long wooden board",
+            "arm": "both"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "dual_arm": {
+          "primitive": "place_precise",
+          "object": "the long wooden board",
+          "reference": "on top of the two white blocks"
+        }
+      },
+      "instruction": "Use both arms to precisely place the long wooden board on top of the two white blocks.",
+      "mode": "annotation_shared_action",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "dual_arm": {
+          "primitive": "place_precise",
+          "object": "the long wooden board",
+          "reference": "on top of the two white blocks"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__build_tower__arx_x5__0.annotation.json",
+      "annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__build_tower__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "dual_arm": {
+          "primitive": "place_precise",
+          "object": "the long wooden board",
+          "reference": "on top of the two white blocks"
+        }
+      }
+    },
+    {
+      "task": "build_tower",
+      "episode": 0,
+      "split": "train",
+      "card": 7,
+      "interval": [
+        249,
+        295
+      ],
+      "source_segments": {
+        "left": [
+          249,
+          295
+        ],
+        "right": [
+          249,
+          295
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 249,
+          "end_frame": 295,
+          "arguments": {
+            "target": "a white block",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 249,
+          "end_frame": 295,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a white block"
+        }
+      },
+      "instruction": "Grasp a white block with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a white block"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__build_tower__arx_x5__0.annotation.json",
+      "annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__build_tower__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "a white block"
+        }
+      }
+    },
+    {
+      "task": "build_tower",
+      "episode": 0,
+      "split": "train",
+      "card": 8,
+      "interval": [
+        296,
+        341
+      ],
+      "source_segments": {
+        "left": [
+          296,
+          341
+        ],
+        "right": [
+          296,
+          341
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 296,
+          "end_frame": 341,
+          "arguments": {
+            "placement_relation": "on top of the long wooden board left of the middle",
+            "target": "the white block",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 296,
+          "end_frame": 341,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the white block",
+          "reference": "on top of the long wooden board left of the middle"
+        }
+      },
+      "instruction": "Precisely place the white block on top of the long wooden board left of the middle with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the white block",
+          "reference": "on top of the long wooden board left of the middle"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__build_tower__arx_x5__0.annotation.json",
+      "annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__build_tower__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the white block",
+          "reference": "on top of the long wooden board left of the middle"
+        }
+      }
+    },
+    {
+      "task": "build_tower",
+      "episode": 0,
+      "split": "train",
+      "card": 9,
+      "interval": [
+        342,
+        382
+      ],
+      "source_segments": {
+        "left": [
+          342,
+          382
+        ],
+        "right": [
+          342,
+          382
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 342,
+          "end_frame": 382,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 342,
+          "end_frame": 382,
+          "arguments": {
+            "target": "a white block",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a white block"
+        }
+      },
+      "instruction": "Grasp a white block with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a white block"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__build_tower__arx_x5__0.annotation.json",
+      "annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__build_tower__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "a white block"
+        }
+      }
+    },
+    {
+      "task": "build_tower",
+      "episode": 0,
+      "split": "train",
+      "card": 10,
+      "interval": [
+        383,
+        427
+      ],
+      "source_segments": {
+        "left": [
+          383,
+          427
+        ],
+        "right": [
+          383,
+          427
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 383,
+          "end_frame": 427,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 383,
+          "end_frame": 427,
+          "arguments": {
+            "placement_relation": "on top of the long wooden board right of the middle",
+            "target": "the white block",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the white block",
+          "reference": "on top of the long wooden board right of the middle"
+        }
+      },
+      "instruction": "Precisely place the white block on top of the long wooden board right of the middle with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the white block",
+          "reference": "on top of the long wooden board right of the middle"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__build_tower__arx_x5__0.annotation.json",
+      "annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__build_tower__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the white block",
+          "reference": "on top of the long wooden board right of the middle"
+        }
+      }
+    },
+    {
+      "task": "build_tower",
+      "episode": 0,
+      "split": "train",
+      "card": 11,
+      "interval": [
+        428,
+        469
+      ],
+      "source_segments": {
+        "left": [
+          428,
+          469
+        ],
+        "right": [
+          428,
+          469
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 428,
+          "end_frame": 469,
+          "arguments": {
+            "target": "the short wooden board",
+            "arm": "both"
+          }
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 428,
+          "end_frame": 469,
+          "arguments": {
+            "target": "the short wooden board",
+            "arm": "both"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "dual_arm": {
+          "primitive": "Grasp",
+          "object": "the short wooden board"
+        }
+      },
+      "instruction": "Use both arms to grasp the short wooden board.",
+      "mode": "annotation_shared_action",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "dual_arm": {
+          "primitive": "Grasp",
+          "object": "the short wooden board"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__build_tower__arx_x5__0.annotation.json",
+      "annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__build_tower__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "dual_arm": {
+          "primitive": "Grasp",
+          "object": "the short wooden board"
+        }
+      }
+    },
+    {
+      "task": "build_tower",
+      "episode": 0,
+      "split": "train",
+      "card": 12,
+      "interval": [
+        470,
+        517
+      ],
+      "source_segments": {
+        "left": [
+          470,
+          517
+        ],
+        "right": [
+          470,
+          517
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 470,
+          "end_frame": 517,
+          "arguments": {
+            "placement_relation": "on top of the two white blocks",
+            "target": "the short wooden board",
+            "arm": "both"
+          }
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 470,
+          "end_frame": 517,
+          "arguments": {
+            "placement_relation": "on top of the two white blocks",
+            "target": "the short wooden board",
+            "arm": "both"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "dual_arm": {
+          "primitive": "place_precise",
+          "object": "the short wooden board",
+          "reference": "on top of the two white blocks"
+        }
+      },
+      "instruction": "Use both arms to precisely place the short wooden board on top of the two white blocks.",
+      "mode": "annotation_shared_action",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "dual_arm": {
+          "primitive": "place_precise",
+          "object": "the short wooden board",
+          "reference": "on top of the two white blocks"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__build_tower__arx_x5__0.annotation.json",
+      "annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__build_tower__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "dual_arm": {
+          "primitive": "place_precise",
+          "object": "the short wooden board",
+          "reference": "on top of the two white blocks"
+        }
+      }
+    },
+    {
+      "task": "build_tower",
+      "episode": 0,
+      "split": "train",
+      "card": 13,
+      "interval": [
+        518,
+        560
+      ],
+      "source_segments": {
+        "left": [
+          518,
+          560
+        ],
+        "right": [
+          518,
+          560
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 518,
+          "end_frame": 560,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 518,
+          "end_frame": 560,
+          "arguments": {
+            "target": "the brown block",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the brown block"
+        }
+      },
+      "instruction": "Grasp the brown block with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the brown block"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__build_tower__arx_x5__0.annotation.json",
+      "annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__build_tower__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the brown block"
+        }
+      }
+    },
+    {
+      "task": "build_tower",
+      "episode": 0,
+      "split": "train",
+      "card": 14,
+      "interval": [
+        561,
+        605
+      ],
+      "source_segments": {
+        "left": [
+          561,
+          605
+        ],
+        "right": [
+          561,
+          605
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 561,
+          "end_frame": 605,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 561,
+          "end_frame": 605,
+          "arguments": {
+            "placement_relation": "on top of the short wooden board",
+            "target": "the brown block",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the brown block",
+          "reference": "on top of the short wooden board"
+        }
+      },
+      "instruction": "Precisely place the brown block on top of the short wooden board with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the brown block",
+          "reference": "on top of the short wooden board"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__build_tower__arx_x5__0.annotation.json",
+      "annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__build_tower__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the brown block",
+          "reference": "on top of the short wooden board"
+        }
+      }
+    },
+    {
+      "task": "build_tower",
+      "episode": 0,
+      "split": "train",
+      "card": 15,
+      "interval": [
+        606,
+        647
+      ],
+      "source_segments": {
+        "left": [
+          606,
+          647
+        ],
+        "right": [
+          606,
+          647
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 606,
+          "end_frame": 647,
+          "arguments": {
+            "target": "the green triangular prism",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 606,
+          "end_frame": 647,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the green triangular prism"
+        }
+      },
+      "instruction": "Grasp the green triangular prism with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the green triangular prism"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__build_tower__arx_x5__0.annotation.json",
+      "annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__build_tower__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the green triangular prism"
+        }
+      }
+    },
+    {
+      "task": "build_tower",
+      "episode": 0,
+      "split": "train",
+      "card": 16,
+      "interval": [
+        648,
+        692
+      ],
+      "source_segments": {
+        "left": [
+          648,
+          692
+        ],
+        "right": [
+          648,
+          722
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 648,
+          "end_frame": 692,
+          "arguments": {
+            "placement_relation": "on top of the brown block",
+            "target": "the green triangular prism",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 648,
+          "end_frame": 722,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the green triangular prism",
+          "reference": "on top of the brown block"
+        }
+      },
+      "instruction": "Precisely place the green triangular prism on top of the brown block with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the green triangular prism",
+          "reference": "on top of the brown block"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__build_tower__arx_x5__0.annotation.json",
+      "annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__build_tower__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3c656f5f812901bf082f38ab62dbe21420afa934cda21fbf179711ef5ee358c8",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the green triangular prism",
+          "reference": "on top of the brown block"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "a white block",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "the brown block",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_2",
+      "referring_expression": "the green triangular prism",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_3",
+      "referring_expression": "the long wooden board",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_4",
+      "referring_expression": "the short wooden board",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_5",
+      "referring_expression": "the white block",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

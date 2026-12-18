@@ -1,0 +1,218 @@
+{
+  "actor_attributes": {},
+  "instruction": "Relocate the lowest block to the uppermost position on the black stand, ensuring that the relative arrangement of the other two blocks remains consistent.",
+  "object_registry": [
+    {
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+      "instance_id": "semantic-role:026676e23f5bd46ffb16",
+      "referring_expression": "the bottom block"
+    },
+    {
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+      "instance_id": "semantic-role:732f984c4096ec731c75",
+      "referring_expression": "the middle block"
+    },
+    {
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+      "instance_id": "semantic-role:89eb7fd164c018a1c236",
+      "referring_expression": "the upper block"
+    },
+    {
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+      "instance_id": "semantic-role:a9c04e7fa72063653004",
+      "referring_expression": "the black platform"
+    }
+  ],
+  "records": [
+    {
+      "arguments": {
+        "left_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:026676e23f5bd46ffb16",
+          "referring_expression": "the bottom block"
+        },
+        "right_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:732f984c4096ec731c75",
+          "referring_expression": "the middle block"
+        }
+      },
+      "binding_provider": "corrected_train_source_semantic_role",
+      "primitive_id": "extract_bottom_block_to_top/corrected/0",
+      "released_step": {
+        "dependency": "parallel",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "controller": "left",
+          "instruction_template": "grasp.pick_up/v1",
+          "primitive": "Grasp",
+          "target": "the bottom block",
+          "termination_contract": {
+            "end": "stable control established",
+            "excludes": [
+              "destination transport"
+            ],
+            "goal": "establish stable control",
+            "start": "goal-directed acquisition approach"
+          }
+        },
+        "local_execution_goal": "Pick up the bottom block with the left arm and pick up the middle block with the right arm.",
+        "ontology": "primitivewam-v11-control-goal-ontology/v3",
+        "right": {
+          "controller": "right",
+          "instruction_template": "grasp.pick_up/v1",
+          "primitive": "Grasp",
+          "target": "the middle block",
+          "termination_contract": {
+            "end": "stable control established",
+            "excludes": [
+              "destination transport"
+            ],
+            "goal": "establish stable control",
+            "start": "goal-directed acquisition approach"
+          }
+        },
+        "schema_version": "11.0",
+        "step_id": "4dac686ff06db28b4d6cf58c38989550f421a1408e11eb20caa05f771c60ba5a"
+      },
+      "released_wam_condition": "Pick up the bottom block with the left arm and pick up the middle block with the right arm.",
+      "source_interval": [
+        0,
+        106
+      ],
+      "type": "Grasp+Grasp"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:026676e23f5bd46ffb16",
+          "referring_expression": "the bottom block"
+        },
+        "left_reference": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:89eb7fd164c018a1c236",
+          "referring_expression": "the upper block"
+        },
+        "right_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:732f984c4096ec731c75",
+          "referring_expression": "the middle block"
+        },
+        "right_reference": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:a9c04e7fa72063653004",
+          "referring_expression": "the black platform"
+        }
+      },
+      "binding_provider": "corrected_train_source_semantic_role",
+      "primitive_id": "extract_bottom_block_to_top/corrected/1",
+      "released_step": {
+        "dependency": "parallel",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "destination": "the upper block",
+          "instruction_template": "place.target_relation/v2",
+          "placement_relation": {
+            "instruction": "on top of the upper block"
+          },
+          "primitive": "Place",
+          "reference_relation": "on top of",
+          "target": "the bottom block",
+          "termination_contract": {
+            "end": "final relation, release, and stabilization established",
+            "excludes": [
+              "independent intermediate transport"
+            ],
+            "goal": "establish the final relation, release, and stabilize",
+            "start": "final-destination transport after stable control"
+          }
+        },
+        "local_execution_goal": "Place the bottom block on top of the upper block with the left arm and place the middle block on top of the black platform with the right arm.",
+        "ontology": "primitivewam-v11-control-goal-ontology/v3",
+        "right": {
+          "destination": "the black platform",
+          "instruction_template": "place.target_relation/v2",
+          "placement_relation": {
+            "instruction": "on top of the black platform"
+          },
+          "primitive": "Place",
+          "reference_relation": "on top of",
+          "target": "the middle block",
+          "termination_contract": {
+            "end": "final relation, release, and stabilization established",
+            "excludes": [
+              "independent intermediate transport"
+            ],
+            "goal": "establish the final relation, release, and stabilize",
+            "start": "final-destination transport after stable control"
+          }
+        },
+        "schema_version": "11.0",
+        "step_id": "d88dbcd5e4c29f556bb1af5b01be36c07b180dd0d5467e5afe1ee4bd9885ddbb"
+      },
+      "released_wam_condition": "Place the bottom block on top of the upper block with the left arm and place the middle block on top of the black platform with the right arm.",
+      "source_interval": [
+        115,
+        139
+      ],
+      "type": "Place+Place"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:026676e23f5bd46ffb16",
+          "referring_expression": "the bottom block"
+        },
+        "left_reference": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:89eb7fd164c018a1c236",
+          "referring_expression": "the upper block"
+        }
+      },
+      "binding_provider": "corrected_train_source_semantic_role",
+      "primitive_id": "extract_bottom_block_to_top/corrected/2",
+      "released_step": {
+        "dependency": "none",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "destination": "the upper block",
+          "instruction_template": "place.target_relation/v2",
+          "placement_relation": {
+            "instruction": "on top of the upper block"
+          },
+          "primitive": "Place",
+          "reference_relation": "on top of",
+          "target": "the bottom block",
+          "termination_contract": {
+            "end": "final relation, release, and stabilization established",
+            "excludes": [
+              "independent intermediate transport"
+            ],
+            "goal": "establish the final relation, release, and stabilize",
+            "start": "final-destination transport after stable control"
+          }
+        },
+        "local_execution_goal": "Place the bottom block on top of the upper block with the left arm.",
+        "ontology": "primitivewam-v11-control-goal-ontology/v3",
+        "right": null,
+        "schema_version": "11.0",
+        "step_id": "0211b6af7d8d70baa83a00d06f3ace7ceeb314dc0515d791cc2163c95ffe643c"
+      },
+      "released_wam_condition": "Place the bottom block on top of the upper block with the left arm.",
+      "source_interval": [
+        140,
+        176
+      ],
+      "type": "Place"
+    }
+  ],
+  "source_episode": 1,
+  "sources": [
+    {
+      "path": "data/datasets/primitivewam_13/samples.jsonl",
+      "sha256": "15211a596108aa4f6c670837eddc2b8ef697f856725c3553e25234c34e6b56a7"
+    }
+  ]
+}

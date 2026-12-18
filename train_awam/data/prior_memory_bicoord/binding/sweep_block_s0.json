@@ -1,0 +1,776 @@
+{
+  "records": [
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the shovel"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the brush"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "primitive_id": "sweep_block/released/0",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the shovel",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the shovel"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 62,
+                "kind": "close",
+                "start": 49
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 62,
+                  "kind": "close",
+                  "start": 49
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b4039bd96453990412dd066c00e4826dbbf02c76b1716e1c686334a5a85bc6ab"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 49,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__sweep_block__clean__1::visual-cycle:left:0",
+            "pixel_xy": [
+              -20.07,
+              140.35
+            ],
+            "referring_expression": "the shovel",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the brush",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the brush"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 84,
+                "kind": "close",
+                "start": 71
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 84,
+                  "kind": "close",
+                  "start": 71
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b4039bd96453990412dd066c00e4826dbbf02c76b1716e1c686334a5a85bc6ab"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 71,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__sweep_block__clean__1::visual-cycle:right:0",
+            "pixel_xy": [
+              236.46,
+              163.9
+            ],
+            "referring_expression": "the brush",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__sweep_block__clean__1/native-stage-0",
+        "step_id": "0539d3a49fbc67c3295bc64865e73ca499dc60bb156d0f5d08b01d99a0c95974"
+      },
+      "released_wam_condition": "Pick up the shovel with the left arm, and pick up the brush with the right arm.",
+      "skill_id": "bicoord__sweep_block__clean__1/native-stage-0",
+      "skill_instruction": "Pick up the shovel and the brush.",
+      "skill_name": "acquire_objects",
+      "source_interval": [
+        0,
+        62
+      ],
+      "type": "grasp",
+      "v4_primitive": "Grasp"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the shovel"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the brush"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "primitive_id": "sweep_block/released/1",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the shovel",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the shovel"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 62,
+                "kind": "close",
+                "start": 49
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 62,
+                  "kind": "close",
+                  "start": 49
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b4039bd96453990412dd066c00e4826dbbf02c76b1716e1c686334a5a85bc6ab"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 49,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__sweep_block__clean__1::visual-cycle:left:0",
+            "pixel_xy": [
+              -20.07,
+              140.35
+            ],
+            "referring_expression": "the shovel",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the brush",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the brush"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 84,
+                "kind": "close",
+                "start": 71
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 84,
+                  "kind": "close",
+                  "start": 71
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b4039bd96453990412dd066c00e4826dbbf02c76b1716e1c686334a5a85bc6ab"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 71,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__sweep_block__clean__1::visual-cycle:right:0",
+            "pixel_xy": [
+              236.46,
+              163.9
+            ],
+            "referring_expression": "the brush",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__sweep_block__clean__1/native-stage-0",
+        "step_id": "0539d3a49fbc67c3295bc64865e73ca499dc60bb156d0f5d08b01d99a0c95974"
+      },
+      "released_wam_condition": "Pick up the shovel with the left arm, and pick up the brush with the right arm.",
+      "skill_id": "bicoord__sweep_block__clean__1/native-stage-0",
+      "skill_instruction": "Pick up the shovel and the brush.",
+      "skill_name": "acquire_objects",
+      "source_interval": [
+        63,
+        84
+      ],
+      "type": "grasp",
+      "v4_primitive": "Grasp"
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "sweep_block/released/mixed/2",
+      "released_step": {
+        "dependency": "asymmetric",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the red block",
+            "target": "the shovel",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the red block",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the shovel"
+          },
+          "destination": {
+            "category": "block",
+            "instance_id": "semantic-reference:red_block",
+            "referring_expression": "the red block"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 62,
+                "kind": "close",
+                "start": 49
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 62,
+                  "kind": "close",
+                  "start": 49
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b4039bd96453990412dd066c00e4826dbbf02c76b1716e1c686334a5a85bc6ab"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 49,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__sweep_block__clean__1::visual-cycle:left:0",
+            "pixel_xy": [
+              -20.07,
+              140.35
+            ],
+            "referring_expression": "the shovel",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "the shovel",
+            "reference": null,
+            "target": "the red block",
+            "tool": "the brush"
+          },
+          "arguments": {
+            "effect_description": "the shovel",
+            "effector": "right",
+            "push_goal": "reach the closed state",
+            "target": "the red block",
+            "tool": "the brush"
+          },
+          "effect_description": "the shovel",
+          "effector": "right",
+          "primitive": "Push",
+          "push_goal": "reach the closed state",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 84,
+                "kind": "close",
+                "start": 71
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 84,
+                  "kind": "close",
+                  "start": 71
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b4039bd96453990412dd066c00e4826dbbf02c76b1716e1c686334a5a85bc6ab"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 71,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__sweep_block__clean__1::visual-cycle:right:0",
+            "pixel_xy": [
+              236.46,
+              163.9
+            ],
+            "referring_expression": "the red block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          },
+          "tool": {
+            "category": "brush",
+            "instance_id": "semantic-reference:brush",
+            "referring_expression": "the brush"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__sweep_block__clean__1/native-stage-1",
+        "step_id": "8ee3dd11b8bf80f3b2acb2ca80bab50fb0b1d1d33869bf363e320f2dd0fed38c"
+      },
+      "released_wam_condition": "Move to the left side of the block with the left arm, and use the brush to sweep the red block into the shovel with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__sweep_block__clean__1/native-stage-1",
+      "skill_instruction": "Use the brush to sweep the red block into the shovel.",
+      "skill_name": "arrange_objects",
+      "source_interval": [
+        85,
+        107
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Carry",
+        "Push"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "sweep_block/released/mixed/3",
+      "released_step": {
+        "dependency": "asymmetric",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "maintain control of the object",
+            "reference": null,
+            "target": "the shovel",
+            "tool": null
+          },
+          "arguments": {
+            "effect_description": "maintain control of the object",
+            "hold_interval": "throughout the accompanying manipulation",
+            "hold_relation": "maintain control of the object",
+            "target": "the shovel"
+          },
+          "effect_description": "maintain control of the object",
+          "hold_interval": "throughout the accompanying manipulation",
+          "hold_relation": "maintain control of the object",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 62,
+                "kind": "close",
+                "start": 49
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 62,
+                  "kind": "close",
+                  "start": 49
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b4039bd96453990412dd066c00e4826dbbf02c76b1716e1c686334a5a85bc6ab"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 49,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__sweep_block__clean__1::visual-cycle:left:0",
+            "pixel_xy": [
+              -20.07,
+              140.35
+            ],
+            "referring_expression": "the shovel",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "the shovel",
+            "reference": null,
+            "target": "the red block",
+            "tool": "the brush"
+          },
+          "arguments": {
+            "effect_description": "the shovel",
+            "effector": "right",
+            "push_goal": "reach the closed state",
+            "target": "the red block",
+            "tool": "the brush"
+          },
+          "effect_description": "the shovel",
+          "effector": "right",
+          "primitive": "Push",
+          "push_goal": "reach the closed state",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 84,
+                "kind": "close",
+                "start": 71
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 84,
+                  "kind": "close",
+                  "start": 71
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b4039bd96453990412dd066c00e4826dbbf02c76b1716e1c686334a5a85bc6ab"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 71,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__sweep_block__clean__1::visual-cycle:right:0",
+            "pixel_xy": [
+              236.46,
+              163.9
+            ],
+            "referring_expression": "the red block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          },
+          "tool": {
+            "category": "brush",
+            "instance_id": "semantic-reference:brush",
+            "referring_expression": "the brush"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__sweep_block__clean__1/native-stage-1",
+        "step_id": "a1b8a13ebb949d9d5b0d617161bcad8ee7e712e0cfa880226da4eb7f67e59f54"
+      },
+      "released_wam_condition": "Move to the left side of the block with the left arm, and use the brush to sweep the red block into the shovel with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__sweep_block__clean__1/native-stage-1",
+      "skill_instruction": "Use the brush to sweep the red block into the shovel.",
+      "skill_name": "arrange_objects",
+      "source_interval": [
+        108,
+        178
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Hold",
+        "Push"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "sweep_block/released/mixed/4",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "the garbage bin",
+            "reference": "the garbage bin",
+            "target": "the shovel",
+            "tool": null
+          },
+          "arguments": {
+            "contents": "the red block",
+            "effect_description": "transfer the stated contents to the receiver",
+            "receiver_container": "the garbage bin",
+            "source": "the shovel",
+            "transfer_goal": "transfer the stated contents to the receiver"
+          },
+          "contents": "the red block",
+          "effect_description": "transfer the stated contents to the receiver",
+          "primitive": "Pour",
+          "receiver_container": {
+            "category": "bin",
+            "instance_id": "semantic-reference:garbage_bin",
+            "referring_expression": "the garbage bin"
+          },
+          "source": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 62,
+                "kind": "close",
+                "start": 49
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 62,
+                  "kind": "close",
+                  "start": 49
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b4039bd96453990412dd066c00e4826dbbf02c76b1716e1c686334a5a85bc6ab"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 49,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__sweep_block__clean__1::visual-cycle:left:0",
+            "pixel_xy": [
+              -20.07,
+              140.35
+            ],
+            "referring_expression": "the shovel",
+            "visibility_gate": "REVIEW_REQUIRED"
+          },
+          "transfer_goal": "transfer the stated contents to the receiver"
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "maintain control of the object",
+            "reference": null,
+            "target": "the brush",
+            "tool": null
+          },
+          "arguments": {
+            "effect_description": "maintain control of the object",
+            "hold_interval": "throughout the accompanying manipulation",
+            "hold_relation": "maintain control of the object",
+            "target": "the brush"
+          },
+          "effect_description": "maintain control of the object",
+          "hold_interval": "throughout the accompanying manipulation",
+          "hold_relation": "maintain control of the object",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 84,
+                "kind": "close",
+                "start": 71
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 84,
+                  "kind": "close",
+                  "start": 71
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b4039bd96453990412dd066c00e4826dbbf02c76b1716e1c686334a5a85bc6ab"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 71,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__sweep_block__clean__1::visual-cycle:right:0",
+            "pixel_xy": [
+              236.46,
+              163.9
+            ],
+            "referring_expression": "the brush",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__sweep_block__clean__1/native-stage-2",
+        "step_id": "f787427a0795eddc5d04de2e2235ff7e9dbf4d7d3f963d0b15f8707a6eb9d7b5"
+      },
+      "released_wam_condition": "Pour the red block from the shovel into the garbage bin with the left arm, and keep still with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__sweep_block__clean__1/native-stage-2",
+      "skill_instruction": "Pour the red block from the shovel into the garbage bin.",
+      "skill_name": "pour_contents",
+      "source_interval": [
+        179,
+        233
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Hold",
+        "Pour"
+      ]
+    }
+  ],
+  "object_registry": [
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 62,
+          "kind": "close",
+          "start": 49
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 62,
+            "kind": "close",
+            "start": 49
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "b4039bd96453990412dd066c00e4826dbbf02c76b1716e1c686334a5a85bc6ab"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 49,
+      "instance_id": "visual-cycle:left:0",
+      "instance_uid": "bicoord__sweep_block__clean__1::visual-cycle:left:0",
+      "pixel_xy": [
+        -20.07,
+        140.35
+      ],
+      "referring_expression": "the shovel",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 84,
+          "kind": "close",
+          "start": 71
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 84,
+            "kind": "close",
+            "start": 71
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "b4039bd96453990412dd066c00e4826dbbf02c76b1716e1c686334a5a85bc6ab"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 71,
+      "instance_id": "visual-cycle:right:0",
+      "instance_uid": "bicoord__sweep_block__clean__1::visual-cycle:right:0",
+      "pixel_xy": [
+        236.46,
+        163.9
+      ],
+      "referring_expression": "the brush",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "category": "block",
+      "instance_id": "semantic-reference:red_block",
+      "referring_expression": "the red block"
+    },
+    {
+      "category": "brush",
+      "instance_id": "semantic-reference:brush",
+      "referring_expression": "the brush"
+    },
+    {
+      "category": "bin",
+      "instance_id": "semantic-reference:garbage_bin",
+      "referring_expression": "the garbage bin"
+    }
+  ],
+  "source_episode": "data/datasets/bicoord_source/sweep_block/demo_clean/data/episode1.hdf5",
+  "instruction": "Pick up the shovel and the brush Then Use the brush to sweep the red block into the shovel Then Pour the red block from the shovel into the garbage bin.",
+  "actor_attributes": {},
+  "sources": [
+    {
+      "path": "data/datasets/bicoord_source/sweep_block/demo_clean/data/episode1.hdf5",
+      "sha256": "b4039bd96453990412dd066c00e4826dbbf02c76b1716e1c686334a5a85bc6ab"
+    }
+  ]
+}

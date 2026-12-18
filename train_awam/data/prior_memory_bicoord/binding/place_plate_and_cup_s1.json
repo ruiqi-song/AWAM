@@ -1,0 +1,720 @@
+{
+  "records": [
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the lower-left plate"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the lower-right cup"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "primitive_id": "place_plate_and_cup/released/0",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the lower-left plate",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the lower-left plate"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 62,
+                "kind": "close",
+                "start": 49
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 62,
+                  "kind": "close",
+                  "start": 49
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "57df7ca64911e47ff4681355845179ab0141aae0da4e0208b4250907dafe70de"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 49,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__place_plate_and_cup__clean__13::visual-cycle:left:0",
+            "pixel_xy": [
+              2.76,
+              129.98
+            ],
+            "referring_expression": "the lower-left plate",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the lower-right cup",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the lower-right cup"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 62,
+                "kind": "close",
+                "start": 49
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 62,
+                  "kind": "close",
+                  "start": 49
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "57df7ca64911e47ff4681355845179ab0141aae0da4e0208b4250907dafe70de"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 49,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__place_plate_and_cup__clean__13::visual-cycle:right:0",
+            "pixel_xy": [
+              293.82,
+              118.48
+            ],
+            "referring_expression": "the lower-right cup",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__place_plate_and_cup__clean__13/native-stage-0",
+        "step_id": "62d6e94f0f06e0e73e8d89d70d6c3bef9cfb0d946c10c808878d4103338ce5f8"
+      },
+      "released_wam_condition": "Pick up a plate with the left arm, and pick up a cup with the right arm.",
+      "skill_id": "bicoord__place_plate_and_cup__clean__13/native-stage-0",
+      "skill_instruction": "Pick up a plate and a cup.",
+      "skill_name": "acquire_objects",
+      "source_interval": [
+        0,
+        62
+      ],
+      "type": "grasp",
+      "v4_primitive": "Grasp"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the lower-left plate"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the lower-right cup"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "position_goal": "reach the placement position",
+      "primitive_id": "place_plate_and_cup/released/3",
+      "released_step": {
+        "dependency": "asymmetric",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the gray area",
+            "target": "the lower-left plate",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the gray area",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the lower-left plate"
+          },
+          "destination": {
+            "category": "area",
+            "instance_id": "semantic-reference:gray_area",
+            "referring_expression": "the gray area"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 62,
+                "kind": "close",
+                "start": 49
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 62,
+                  "kind": "close",
+                  "start": 49
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "57df7ca64911e47ff4681355845179ab0141aae0da4e0208b4250907dafe70de"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 49,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__place_plate_and_cup__clean__13::visual-cycle:left:0",
+            "pixel_xy": [
+              2.76,
+              129.98
+            ],
+            "referring_expression": "the lower-left plate",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the lower-left plate",
+            "target": "the lower-right cup",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the lower-left plate",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the lower-right cup"
+          },
+          "destination": {
+            "category": "plate",
+            "instance_id": "semantic-reference:lower_left_plate",
+            "referring_expression": "the lower-left plate"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 62,
+                "kind": "close",
+                "start": 49
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 62,
+                  "kind": "close",
+                  "start": 49
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "57df7ca64911e47ff4681355845179ab0141aae0da4e0208b4250907dafe70de"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 49,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__place_plate_and_cup__clean__13::visual-cycle:right:0",
+            "pixel_xy": [
+              293.82,
+              118.48
+            ],
+            "referring_expression": "the lower-right cup",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__place_plate_and_cup__clean__13/native-stage-1",
+        "step_id": "8f5548020b81e60e05ba4e8f231bbc4273a990c88aea331c6453086a98148077"
+      },
+      "released_wam_condition": "Move the plate to the gray area with the left arm, and move the cup to the top of the plate with the right arm.",
+      "skill_id": "bicoord__place_plate_and_cup__clean__13/native-stage-1",
+      "skill_instruction": "Move the plate to the gray area, with the cup placed on top of the plate.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        120,
+        136
+      ],
+      "type": "move",
+      "v4_primitive": "Carry"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:1",
+          "referring_expression": "the upper-left plate"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:1",
+          "referring_expression": "the upper-right cup"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "primitive_id": "place_plate_and_cup/released/4",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the upper-left plate",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the upper-left plate"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 217,
+                "kind": "close",
+                "start": 204
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 217,
+                  "kind": "close",
+                  "start": 204
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "57df7ca64911e47ff4681355845179ab0141aae0da4e0208b4250907dafe70de"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 204,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__place_plate_and_cup__clean__13::visual-cycle:left:1",
+            "pixel_xy": [
+              98.15,
+              64.73
+            ],
+            "referring_expression": "the upper-left plate",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the upper-right cup",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the upper-right cup"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 217,
+                "kind": "close",
+                "start": 204
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 217,
+                  "kind": "close",
+                  "start": 204
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "57df7ca64911e47ff4681355845179ab0141aae0da4e0208b4250907dafe70de"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 204,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__place_plate_and_cup__clean__13::visual-cycle:right:1",
+            "pixel_xy": [
+              261.7,
+              56.7
+            ],
+            "referring_expression": "the upper-right cup",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__place_plate_and_cup__clean__13/native-stage-2",
+        "step_id": "e3e435a0cf5b8bf5f059e9039fa6331ad7e78b00b93fff591ec40e416d35d6e0"
+      },
+      "released_wam_condition": "Pick up the other plate with the left arm, and pick up the other cup with the right arm.",
+      "skill_id": "bicoord__place_plate_and_cup__clean__13/native-stage-2",
+      "skill_instruction": "Pick up the other plate and the other cup.",
+      "skill_name": "acquire_objects",
+      "source_interval": [
+        137,
+        217
+      ],
+      "type": "grasp",
+      "v4_primitive": "Grasp"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:1",
+          "referring_expression": "the upper-left plate"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:1",
+          "referring_expression": "the upper-right cup"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "position_goal": "reach the placement position",
+      "primitive_id": "place_plate_and_cup/released/7",
+      "released_step": {
+        "dependency": "asymmetric",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the gray area",
+            "target": "the upper-left plate",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the gray area",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the upper-left plate"
+          },
+          "destination": {
+            "category": "area",
+            "instance_id": "semantic-reference:gray_area",
+            "referring_expression": "the gray area"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 217,
+                "kind": "close",
+                "start": 204
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 217,
+                  "kind": "close",
+                  "start": 204
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "57df7ca64911e47ff4681355845179ab0141aae0da4e0208b4250907dafe70de"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 204,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__place_plate_and_cup__clean__13::visual-cycle:left:1",
+            "pixel_xy": [
+              98.15,
+              64.73
+            ],
+            "referring_expression": "the upper-left plate",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the upper-left plate",
+            "target": "the upper-right cup",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the upper-left plate",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the upper-right cup"
+          },
+          "destination": {
+            "category": "plate",
+            "instance_id": "semantic-reference:upper_left_plate",
+            "referring_expression": "the upper-left plate"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 217,
+                "kind": "close",
+                "start": 204
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 217,
+                  "kind": "close",
+                  "start": 204
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "57df7ca64911e47ff4681355845179ab0141aae0da4e0208b4250907dafe70de"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 204,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__place_plate_and_cup__clean__13::visual-cycle:right:1",
+            "pixel_xy": [
+              261.7,
+              56.7
+            ],
+            "referring_expression": "the upper-right cup",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__place_plate_and_cup__clean__13/native-stage-3",
+        "step_id": "212e367a1eacdba7f53b038a078e7b17492ca7de540d827df9ecb89a8fec064f"
+      },
+      "released_wam_condition": "Move the plate to the gray area with the left arm, and move the cup to the top of the plate with the right arm.",
+      "skill_id": "bicoord__place_plate_and_cup__clean__13/native-stage-3",
+      "skill_instruction": "Move the plate to the gray area, with the cup placed on top of the plate.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        293,
+        331
+      ],
+      "type": "move",
+      "v4_primitive": "Carry"
+    }
+  ],
+  "object_registry": [
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 62,
+          "kind": "close",
+          "start": 49
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 62,
+            "kind": "close",
+            "start": 49
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "57df7ca64911e47ff4681355845179ab0141aae0da4e0208b4250907dafe70de"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 49,
+      "instance_id": "visual-cycle:left:0",
+      "instance_uid": "bicoord__place_plate_and_cup__clean__13::visual-cycle:left:0",
+      "pixel_xy": [
+        2.76,
+        129.98
+      ],
+      "referring_expression": "the lower-left plate",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 62,
+          "kind": "close",
+          "start": 49
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 62,
+            "kind": "close",
+            "start": 49
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "57df7ca64911e47ff4681355845179ab0141aae0da4e0208b4250907dafe70de"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 49,
+      "instance_id": "visual-cycle:right:0",
+      "instance_uid": "bicoord__place_plate_and_cup__clean__13::visual-cycle:right:0",
+      "pixel_xy": [
+        293.82,
+        118.48
+      ],
+      "referring_expression": "the lower-right cup",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "category": "area",
+      "instance_id": "semantic-reference:gray_area",
+      "referring_expression": "the gray area"
+    },
+    {
+      "category": "plate",
+      "instance_id": "semantic-reference:lower_left_plate",
+      "referring_expression": "the lower-left plate"
+    },
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 217,
+          "kind": "close",
+          "start": 204
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 217,
+            "kind": "close",
+            "start": 204
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "57df7ca64911e47ff4681355845179ab0141aae0da4e0208b4250907dafe70de"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 204,
+      "instance_id": "visual-cycle:left:1",
+      "instance_uid": "bicoord__place_plate_and_cup__clean__13::visual-cycle:left:1",
+      "pixel_xy": [
+        98.15,
+        64.73
+      ],
+      "referring_expression": "the upper-left plate",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 217,
+          "kind": "close",
+          "start": 204
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 217,
+            "kind": "close",
+            "start": 204
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "57df7ca64911e47ff4681355845179ab0141aae0da4e0208b4250907dafe70de"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 204,
+      "instance_id": "visual-cycle:right:1",
+      "instance_uid": "bicoord__place_plate_and_cup__clean__13::visual-cycle:right:1",
+      "pixel_xy": [
+        261.7,
+        56.7
+      ],
+      "referring_expression": "the upper-right cup",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "category": "plate",
+      "instance_id": "semantic-reference:upper_left_plate",
+      "referring_expression": "the upper-left plate"
+    }
+  ],
+  "source_episode": "data/datasets/bicoord_source/place_plate_and_cup/demo_clean/data/episode13.hdf5",
+  "instruction": "Pick up a plate and a cup Then Move the plate to the gray area, with the cup placed on top of the plate Then Pick up the other plate and the other cup.",
+  "actor_attributes": {},
+  "sources": [
+    {
+      "path": "data/datasets/bicoord_source/place_plate_and_cup/demo_clean/data/episode13.hdf5",
+      "sha256": "57df7ca64911e47ff4681355845179ab0141aae0da4e0208b4250907dafe70de"
+    }
+  ]
+}

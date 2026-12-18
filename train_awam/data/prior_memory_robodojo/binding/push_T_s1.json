@@ -1,0 +1,181 @@
+{
+  "task": "push_T",
+  "source_episode": 1,
+  "split": "train",
+  "instruction": "Push the T-shaped block to align it precisely with the gray T-shaped pad.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__push_T__arx_x5__1.annotation.json",
+  "source_annotation_sha256": "a80f7ba84c5b4cad3595e2fa80eabba45322a7acf6b6adee6410ba6b6367021c",
+  "skills": [
+    {
+      "skill_name": "push_objects",
+      "start_frame": 0,
+      "end_frame": 489,
+      "arguments": {
+        "destination": "to align it precisely with the gray T-shaped pad",
+        "objects": "the T-shaped block"
+      },
+      "instruction": "Push the T-shaped block to align it precisely with the gray T-shaped pad."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 490,
+      "end_frame": 511,
+      "arguments": {},
+      "instruction": ""
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "push_T",
+      "episode": 1,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        119
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          119
+        ],
+        "right": [
+          0,
+          119
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Push",
+          "start_frame": 0,
+          "end_frame": 119,
+          "arguments": {
+            "push_goal": "closer to the gray T-shaped pad",
+            "target": "the T-shaped block",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 119,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Push",
+          "object": "the T-shaped block",
+          "reference": "closer to the gray T-shaped pad"
+        }
+      },
+      "instruction": "Push the T-shaped block closer to the gray T-shaped pad with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Push",
+          "object": "the T-shaped block",
+          "reference": "closer to the gray T-shaped pad"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__push_T__arx_x5__1.annotation.json",
+      "annotation_sha256": "a80f7ba84c5b4cad3595e2fa80eabba45322a7acf6b6adee6410ba6b6367021c",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__push_T__arx_x5__1.annotation.json",
+      "source_annotation_sha256": "a80f7ba84c5b4cad3595e2fa80eabba45322a7acf6b6adee6410ba6b6367021c",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Push",
+          "object": "the T-shaped block",
+          "reference": "closer to the gray T-shaped pad"
+        }
+      }
+    },
+    {
+      "task": "push_T",
+      "episode": 1,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        120,
+        489
+      ],
+      "source_segments": {
+        "left": [
+          120,
+          489
+        ],
+        "right": [
+          120,
+          489
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 120,
+          "end_frame": 489,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Push",
+          "start_frame": 120,
+          "end_frame": 489,
+          "arguments": {
+            "push_goal": "to align it precisely with the gray T-shaped pad",
+            "target": "the T-shaped block",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Push",
+          "object": "the T-shaped block",
+          "reference": "to align it precisely with the gray T-shaped pad"
+        }
+      },
+      "instruction": "Push the T-shaped block to align it precisely with the gray T-shaped pad with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Push",
+          "object": "the T-shaped block",
+          "reference": "to align it precisely with the gray T-shaped pad"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__push_T__arx_x5__1.annotation.json",
+      "annotation_sha256": "a80f7ba84c5b4cad3595e2fa80eabba45322a7acf6b6adee6410ba6b6367021c",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__push_T__arx_x5__1.annotation.json",
+      "source_annotation_sha256": "a80f7ba84c5b4cad3595e2fa80eabba45322a7acf6b6adee6410ba6b6367021c",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Push",
+          "object": "the T-shaped block",
+          "reference": "to align it precisely with the gray T-shaped pad"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "the T-shaped block",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

@@ -1,0 +1,796 @@
+{
+  "task": "play_Xylophone",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Pick up the mallet and strike all xylophone keys from left to right.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__play_Xylophone__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "a233293c236514b201f927fe751d3206d96fc88a6649c834759818ddf6bbc504",
+  "skills": [
+    {
+      "skill_name": "use_tool",
+      "start_frame": 0,
+      "end_frame": 131,
+      "arguments": {
+        "effect": "strike",
+        "goal": "from left to right",
+        "target": "the left four xylophone keys",
+        "tool": "mallet"
+      },
+      "instruction": "Use the mallet to strike the left four xylophone keys from left to right."
+    },
+    {
+      "skill_name": "handover",
+      "start_frame": 132,
+      "end_frame": 215,
+      "arguments": {
+        "target": "the mallet",
+        "giver_arm": "left",
+        "receiver_arm": "right"
+      },
+      "instruction": "Pass the mallet from the left arm to the right arm, releasing it only after the receiving arm holds it."
+    },
+    {
+      "skill_name": "use_tool",
+      "start_frame": 216,
+      "end_frame": 309,
+      "arguments": {
+        "effect": "strike",
+        "goal": "from left to right",
+        "target": "the right four xylophone keys",
+        "tool": "mallet"
+      },
+      "instruction": "Use the mallet to strike the right four xylophone keys from left to right."
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "play_Xylophone",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        38
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          38
+        ],
+        "right": [
+          0,
+          131
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 38,
+          "arguments": {
+            "target": "the mallet",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 131,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the mallet"
+        }
+      },
+      "instruction": "Grasp the mallet with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the mallet"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_Xylophone__arx_x5__0.annotation.json",
+      "annotation_sha256": "a233293c236514b201f927fe751d3206d96fc88a6649c834759818ddf6bbc504",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_Xylophone__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "4c3e1d4817f13f304233e08c2dcfc2c9fbd68e109abd14a502063cc0feb3d04a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the mallet"
+        }
+      }
+    },
+    {
+      "task": "play_Xylophone",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        39,
+        78
+      ],
+      "source_segments": {
+        "left": [
+          39,
+          78
+        ],
+        "right": [
+          0,
+          131
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Strike",
+          "start_frame": 39,
+          "end_frame": 78,
+          "arguments": {
+            "target": "the first xylophone key",
+            "tool": "the mallet",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 131,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Strike",
+          "object": "the first xylophone key",
+          "tool": "the mallet"
+        }
+      },
+      "instruction": "Use the left arm to strike the first xylophone key with the mallet.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Strike",
+          "object": "the first xylophone key",
+          "tool": "the mallet"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_Xylophone__arx_x5__0.annotation.json",
+      "annotation_sha256": "a233293c236514b201f927fe751d3206d96fc88a6649c834759818ddf6bbc504",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_Xylophone__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "4c3e1d4817f13f304233e08c2dcfc2c9fbd68e109abd14a502063cc0feb3d04a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Strike",
+          "object": "the first xylophone key",
+          "tool": "the mallet"
+        }
+      }
+    },
+    {
+      "task": "play_Xylophone",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        79,
+        96
+      ],
+      "source_segments": {
+        "left": [
+          79,
+          96
+        ],
+        "right": [
+          0,
+          131
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Strike",
+          "start_frame": 79,
+          "end_frame": 96,
+          "arguments": {
+            "target": "the second xylophone key",
+            "tool": "the mallet",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 131,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Strike",
+          "object": "the second xylophone key",
+          "tool": "the mallet"
+        }
+      },
+      "instruction": "Use the left arm to strike the second xylophone key with the mallet.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Strike",
+          "object": "the second xylophone key",
+          "tool": "the mallet"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_Xylophone__arx_x5__0.annotation.json",
+      "annotation_sha256": "a233293c236514b201f927fe751d3206d96fc88a6649c834759818ddf6bbc504",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_Xylophone__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "4c3e1d4817f13f304233e08c2dcfc2c9fbd68e109abd14a502063cc0feb3d04a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Strike",
+          "object": "the second xylophone key",
+          "tool": "the mallet"
+        }
+      }
+    },
+    {
+      "task": "play_Xylophone",
+      "episode": 0,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        97,
+        113
+      ],
+      "source_segments": {
+        "left": [
+          97,
+          113
+        ],
+        "right": [
+          0,
+          131
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Strike",
+          "start_frame": 97,
+          "end_frame": 113,
+          "arguments": {
+            "target": "the third xylophone key",
+            "tool": "the mallet",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 131,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Strike",
+          "object": "the third xylophone key",
+          "tool": "the mallet"
+        }
+      },
+      "instruction": "Use the left arm to strike the third xylophone key with the mallet.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Strike",
+          "object": "the third xylophone key",
+          "tool": "the mallet"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_Xylophone__arx_x5__0.annotation.json",
+      "annotation_sha256": "a233293c236514b201f927fe751d3206d96fc88a6649c834759818ddf6bbc504",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_Xylophone__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "4c3e1d4817f13f304233e08c2dcfc2c9fbd68e109abd14a502063cc0feb3d04a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Strike",
+          "object": "the third xylophone key",
+          "tool": "the mallet"
+        }
+      }
+    },
+    {
+      "task": "play_Xylophone",
+      "episode": 0,
+      "split": "train",
+      "card": 5,
+      "interval": [
+        114,
+        131
+      ],
+      "source_segments": {
+        "left": [
+          114,
+          131
+        ],
+        "right": [
+          0,
+          131
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Strike",
+          "start_frame": 114,
+          "end_frame": 131,
+          "arguments": {
+            "target": "the fourth xylophone key",
+            "tool": "the mallet",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 131,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Strike",
+          "object": "the fourth xylophone key",
+          "tool": "the mallet"
+        }
+      },
+      "instruction": "Use the left arm to strike the fourth xylophone key with the mallet.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Strike",
+          "object": "the fourth xylophone key",
+          "tool": "the mallet"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_Xylophone__arx_x5__0.annotation.json",
+      "annotation_sha256": "a233293c236514b201f927fe751d3206d96fc88a6649c834759818ddf6bbc504",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_Xylophone__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "4c3e1d4817f13f304233e08c2dcfc2c9fbd68e109abd14a502063cc0feb3d04a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Strike",
+          "object": "the fourth xylophone key",
+          "tool": "the mallet"
+        }
+      }
+    },
+    {
+      "task": "play_Xylophone",
+      "episode": 0,
+      "split": "train",
+      "card": 6,
+      "interval": [
+        132,
+        215
+      ],
+      "source_segments": {
+        "left": [
+          132,
+          215
+        ],
+        "right": [
+          132,
+          215
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Handover",
+          "start_frame": 132,
+          "end_frame": 215,
+          "arguments": {
+            "target": "the mallet",
+            "giver_arm": "left",
+            "receiver_arm": "right",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Handover",
+          "start_frame": 132,
+          "end_frame": 215,
+          "arguments": {
+            "target": "the mallet",
+            "giver_arm": "left",
+            "receiver_arm": "right",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the mallet",
+          "giver_arm": "left",
+          "receiver_arm": "right"
+        }
+      },
+      "instruction": "Pass the mallet from the left arm to the right arm, releasing it only after the receiving arm holds it.",
+      "mode": "handover",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the mallet",
+          "giver_arm": "left",
+          "receiver_arm": "right"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_Xylophone__arx_x5__0.annotation.json",
+      "annotation_sha256": "a233293c236514b201f927fe751d3206d96fc88a6649c834759818ddf6bbc504",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_Xylophone__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "4c3e1d4817f13f304233e08c2dcfc2c9fbd68e109abd14a502063cc0feb3d04a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the mallet",
+          "giver_arm": "left",
+          "receiver_arm": "right"
+        }
+      }
+    },
+    {
+      "task": "play_Xylophone",
+      "episode": 0,
+      "split": "train",
+      "card": 7,
+      "interval": [
+        216,
+        254
+      ],
+      "source_segments": {
+        "left": [
+          216,
+          309
+        ],
+        "right": [
+          216,
+          254
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 216,
+          "end_frame": 309,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Strike",
+          "start_frame": 216,
+          "end_frame": 254,
+          "arguments": {
+            "target": "the fifth xylophone key",
+            "tool": "the mallet",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Strike",
+          "object": "the fifth xylophone key",
+          "tool": "the mallet"
+        }
+      },
+      "instruction": "Use the right arm to strike the fifth xylophone key with the mallet.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Strike",
+          "object": "the fifth xylophone key",
+          "tool": "the mallet"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_Xylophone__arx_x5__0.annotation.json",
+      "annotation_sha256": "a233293c236514b201f927fe751d3206d96fc88a6649c834759818ddf6bbc504",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_Xylophone__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "4c3e1d4817f13f304233e08c2dcfc2c9fbd68e109abd14a502063cc0feb3d04a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Strike",
+          "object": "the fifth xylophone key",
+          "tool": "the mallet"
+        }
+      }
+    },
+    {
+      "task": "play_Xylophone",
+      "episode": 0,
+      "split": "train",
+      "card": 8,
+      "interval": [
+        255,
+        271
+      ],
+      "source_segments": {
+        "left": [
+          216,
+          309
+        ],
+        "right": [
+          255,
+          271
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 216,
+          "end_frame": 309,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Strike",
+          "start_frame": 255,
+          "end_frame": 271,
+          "arguments": {
+            "target": "the sixth xylophone key",
+            "tool": "the mallet",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Strike",
+          "object": "the sixth xylophone key",
+          "tool": "the mallet"
+        }
+      },
+      "instruction": "Use the right arm to strike the sixth xylophone key with the mallet.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Strike",
+          "object": "the sixth xylophone key",
+          "tool": "the mallet"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_Xylophone__arx_x5__0.annotation.json",
+      "annotation_sha256": "a233293c236514b201f927fe751d3206d96fc88a6649c834759818ddf6bbc504",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_Xylophone__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "4c3e1d4817f13f304233e08c2dcfc2c9fbd68e109abd14a502063cc0feb3d04a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Strike",
+          "object": "the sixth xylophone key",
+          "tool": "the mallet"
+        }
+      }
+    },
+    {
+      "task": "play_Xylophone",
+      "episode": 0,
+      "split": "train",
+      "card": 9,
+      "interval": [
+        272,
+        288
+      ],
+      "source_segments": {
+        "left": [
+          216,
+          309
+        ],
+        "right": [
+          272,
+          288
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 216,
+          "end_frame": 309,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Strike",
+          "start_frame": 272,
+          "end_frame": 288,
+          "arguments": {
+            "target": "the seventh xylophone key",
+            "tool": "the mallet",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Strike",
+          "object": "the seventh xylophone key",
+          "tool": "the mallet"
+        }
+      },
+      "instruction": "Use the right arm to strike the seventh xylophone key with the mallet.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Strike",
+          "object": "the seventh xylophone key",
+          "tool": "the mallet"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_Xylophone__arx_x5__0.annotation.json",
+      "annotation_sha256": "a233293c236514b201f927fe751d3206d96fc88a6649c834759818ddf6bbc504",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_Xylophone__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "4c3e1d4817f13f304233e08c2dcfc2c9fbd68e109abd14a502063cc0feb3d04a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Strike",
+          "object": "the seventh xylophone key",
+          "tool": "the mallet"
+        }
+      }
+    },
+    {
+      "task": "play_Xylophone",
+      "episode": 0,
+      "split": "train",
+      "card": 10,
+      "interval": [
+        289,
+        309
+      ],
+      "source_segments": {
+        "left": [
+          216,
+          309
+        ],
+        "right": [
+          289,
+          309
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 216,
+          "end_frame": 309,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Strike",
+          "start_frame": 289,
+          "end_frame": 309,
+          "arguments": {
+            "target": "the eighth xylophone key",
+            "tool": "the mallet",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Strike",
+          "object": "the eighth xylophone key",
+          "tool": "the mallet"
+        }
+      },
+      "instruction": "Use the right arm to strike the eighth xylophone key with the mallet.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Strike",
+          "object": "the eighth xylophone key",
+          "tool": "the mallet"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_Xylophone__arx_x5__0.annotation.json",
+      "annotation_sha256": "a233293c236514b201f927fe751d3206d96fc88a6649c834759818ddf6bbc504",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_Xylophone__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "4c3e1d4817f13f304233e08c2dcfc2c9fbd68e109abd14a502063cc0feb3d04a",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Strike",
+          "object": "the eighth xylophone key",
+          "tool": "the mallet"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "the eighth xylophone key",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "the fifth xylophone key",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_2",
+      "referring_expression": "the first xylophone key",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_3",
+      "referring_expression": "the fourth xylophone key",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_4",
+      "referring_expression": "the mallet",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_5",
+      "referring_expression": "the second xylophone key",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_6",
+      "referring_expression": "the seventh xylophone key",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_7",
+      "referring_expression": "the sixth xylophone key",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_8",
+      "referring_expression": "the third xylophone key",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

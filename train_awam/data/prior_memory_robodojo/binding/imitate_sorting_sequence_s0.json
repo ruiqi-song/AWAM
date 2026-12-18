@@ -1,0 +1,1168 @@
+{
+  "task": "imitate_sorting_sequence",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Observe the object placement order, remember it, then place the corresponding objects into the basket in the same order.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+  "skills": [
+    {
+      "skill_name": "observe",
+      "start_frame": 0,
+      "end_frame": 476,
+      "arguments": {},
+      "instruction": "Observe."
+    },
+    {
+      "skill_name": "place_objects",
+      "start_frame": 477,
+      "end_frame": 1158,
+      "arguments": {
+        "constraint": "in the observed order",
+        "destination": "into the box",
+        "objects": "the observed objects"
+      },
+      "instruction": "Place the observed objects into the box in the observed order."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 1159,
+      "end_frame": 1186,
+      "arguments": {},
+      "instruction": ""
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "imitate_sorting_sequence",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        477,
+        511
+      ],
+      "source_segments": {
+        "left": [
+          477,
+          553
+        ],
+        "right": [
+          477,
+          511
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 477,
+          "end_frame": 553,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 477,
+          "end_frame": 511,
+          "arguments": {
+            "target": "the doll on the table",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the doll on the table"
+        }
+      },
+      "instruction": "Grasp the doll on the table with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the doll on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the doll on the table"
+        }
+      }
+    },
+    {
+      "task": "imitate_sorting_sequence",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        512,
+        553
+      ],
+      "source_segments": {
+        "left": [
+          477,
+          553
+        ],
+        "right": [
+          512,
+          553
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 477,
+          "end_frame": 553,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 512,
+          "end_frame": 553,
+          "arguments": {
+            "placement_relation": "in the middle of the table",
+            "target": "the doll",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Place",
+          "object": "the doll",
+          "reference": "in the middle of the table"
+        }
+      },
+      "instruction": "Place the doll in the middle of the table with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Place",
+          "object": "the doll",
+          "reference": "in the middle of the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Place",
+          "object": "the doll",
+          "reference": "in the middle of the table"
+        }
+      }
+    },
+    {
+      "task": "imitate_sorting_sequence",
+      "episode": 0,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        554,
+        595
+      ],
+      "source_segments": {
+        "left": [
+          554,
+          595
+        ],
+        "right": [
+          554,
+          595
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 554,
+          "end_frame": 595,
+          "arguments": {
+            "target": "the doll on the table",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 554,
+          "end_frame": 595,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the doll on the table"
+        }
+      },
+      "instruction": "Grasp the doll on the table with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the doll on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the doll on the table"
+        }
+      }
+    },
+    {
+      "task": "imitate_sorting_sequence",
+      "episode": 0,
+      "split": "train",
+      "card": 5,
+      "interval": [
+        596,
+        642
+      ],
+      "source_segments": {
+        "left": [
+          596,
+          642
+        ],
+        "right": [
+          596,
+          719
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 596,
+          "end_frame": 642,
+          "arguments": {
+            "placement_relation": "the box",
+            "target": "the doll",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 596,
+          "end_frame": 719,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Place",
+          "object": "the doll",
+          "reference": "the box"
+        }
+      },
+      "instruction": "Place the doll the box with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Place",
+          "object": "the doll",
+          "reference": "the box"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Place",
+          "object": "the doll",
+          "reference": "the box"
+        }
+      }
+    },
+    {
+      "task": "imitate_sorting_sequence",
+      "episode": 0,
+      "split": "train",
+      "card": 6,
+      "interval": [
+        643,
+        679
+      ],
+      "source_segments": {
+        "left": [
+          643,
+          679
+        ],
+        "right": [
+          596,
+          719
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 643,
+          "end_frame": 679,
+          "arguments": {
+            "target": "the camera on the table",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 596,
+          "end_frame": 719,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the camera on the table"
+        }
+      },
+      "instruction": "Grasp the camera on the table with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the camera on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the camera on the table"
+        }
+      }
+    },
+    {
+      "task": "imitate_sorting_sequence",
+      "episode": 0,
+      "split": "train",
+      "card": 7,
+      "interval": [
+        680,
+        719
+      ],
+      "source_segments": {
+        "left": [
+          680,
+          719
+        ],
+        "right": [
+          596,
+          719
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 680,
+          "end_frame": 719,
+          "arguments": {
+            "placement_relation": "the box",
+            "target": "the camera",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 596,
+          "end_frame": 719,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Place",
+          "object": "the camera",
+          "reference": "the box"
+        }
+      },
+      "instruction": "Place the camera the box with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Place",
+          "object": "the camera",
+          "reference": "the box"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Place",
+          "object": "the camera",
+          "reference": "the box"
+        }
+      }
+    },
+    {
+      "task": "imitate_sorting_sequence",
+      "episode": 0,
+      "split": "train",
+      "card": 8,
+      "interval": [
+        720,
+        762
+      ],
+      "source_segments": {
+        "left": [
+          720,
+          762
+        ],
+        "right": [
+          720,
+          762
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 720,
+          "end_frame": 762,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 720,
+          "end_frame": 762,
+          "arguments": {
+            "target": "the watch on the table",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the watch on the table"
+        }
+      },
+      "instruction": "Grasp the watch on the table with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the watch on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the watch on the table"
+        }
+      }
+    },
+    {
+      "task": "imitate_sorting_sequence",
+      "episode": 0,
+      "split": "train",
+      "card": 9,
+      "interval": [
+        763,
+        805
+      ],
+      "source_segments": {
+        "left": [
+          763,
+          805
+        ],
+        "right": [
+          763,
+          805
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 763,
+          "end_frame": 805,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 763,
+          "end_frame": 805,
+          "arguments": {
+            "placement_relation": "in the middle of the table",
+            "target": "the watch",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Place",
+          "object": "the watch",
+          "reference": "in the middle of the table"
+        }
+      },
+      "instruction": "Place the watch in the middle of the table with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Place",
+          "object": "the watch",
+          "reference": "in the middle of the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Place",
+          "object": "the watch",
+          "reference": "in the middle of the table"
+        }
+      }
+    },
+    {
+      "task": "imitate_sorting_sequence",
+      "episode": 0,
+      "split": "train",
+      "card": 10,
+      "interval": [
+        806,
+        857
+      ],
+      "source_segments": {
+        "left": [
+          806,
+          857
+        ],
+        "right": [
+          806,
+          857
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 806,
+          "end_frame": 857,
+          "arguments": {
+            "target": "the watch on the table",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 806,
+          "end_frame": 857,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the watch on the table"
+        }
+      },
+      "instruction": "Grasp the watch on the table with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the watch on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the watch on the table"
+        }
+      }
+    },
+    {
+      "task": "imitate_sorting_sequence",
+      "episode": 0,
+      "split": "train",
+      "card": 11,
+      "interval": [
+        858,
+        902
+      ],
+      "source_segments": {
+        "left": [
+          858,
+          902
+        ],
+        "right": [
+          858,
+          977
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 858,
+          "end_frame": 902,
+          "arguments": {
+            "placement_relation": "the box",
+            "target": "the watch",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 858,
+          "end_frame": 977,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Place",
+          "object": "the watch",
+          "reference": "the box"
+        }
+      },
+      "instruction": "Place the watch the box with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Place",
+          "object": "the watch",
+          "reference": "the box"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Place",
+          "object": "the watch",
+          "reference": "the box"
+        }
+      }
+    },
+    {
+      "task": "imitate_sorting_sequence",
+      "episode": 0,
+      "split": "train",
+      "card": 12,
+      "interval": [
+        903,
+        939
+      ],
+      "source_segments": {
+        "left": [
+          903,
+          939
+        ],
+        "right": [
+          858,
+          977
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 903,
+          "end_frame": 939,
+          "arguments": {
+            "target": "the car on the table",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 858,
+          "end_frame": 977,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the car on the table"
+        }
+      },
+      "instruction": "Grasp the car on the table with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the car on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the car on the table"
+        }
+      }
+    },
+    {
+      "task": "imitate_sorting_sequence",
+      "episode": 0,
+      "split": "train",
+      "card": 13,
+      "interval": [
+        940,
+        977
+      ],
+      "source_segments": {
+        "left": [
+          940,
+          977
+        ],
+        "right": [
+          858,
+          977
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 940,
+          "end_frame": 977,
+          "arguments": {
+            "placement_relation": "the box",
+            "target": "the car",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 858,
+          "end_frame": 977,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Place",
+          "object": "the car",
+          "reference": "the box"
+        }
+      },
+      "instruction": "Place the car the box with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Place",
+          "object": "the car",
+          "reference": "the box"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Place",
+          "object": "the car",
+          "reference": "the box"
+        }
+      }
+    },
+    {
+      "task": "imitate_sorting_sequence",
+      "episode": 0,
+      "split": "train",
+      "card": 14,
+      "interval": [
+        978,
+        1023
+      ],
+      "source_segments": {
+        "left": [
+          978,
+          1023
+        ],
+        "right": [
+          978,
+          1023
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 978,
+          "end_frame": 1023,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 978,
+          "end_frame": 1023,
+          "arguments": {
+            "target": "the phone on the table",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the phone on the table"
+        }
+      },
+      "instruction": "Grasp the phone on the table with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the phone on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the phone on the table"
+        }
+      }
+    },
+    {
+      "task": "imitate_sorting_sequence",
+      "episode": 0,
+      "split": "train",
+      "card": 15,
+      "interval": [
+        1024,
+        1061
+      ],
+      "source_segments": {
+        "left": [
+          1024,
+          1061
+        ],
+        "right": [
+          1024,
+          1061
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 1024,
+          "end_frame": 1061,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 1024,
+          "end_frame": 1061,
+          "arguments": {
+            "placement_relation": "in the middle of the table",
+            "target": "the phone",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Place",
+          "object": "the phone",
+          "reference": "in the middle of the table"
+        }
+      },
+      "instruction": "Place the phone in the middle of the table with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Place",
+          "object": "the phone",
+          "reference": "in the middle of the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Place",
+          "object": "the phone",
+          "reference": "in the middle of the table"
+        }
+      }
+    },
+    {
+      "task": "imitate_sorting_sequence",
+      "episode": 0,
+      "split": "train",
+      "card": 16,
+      "interval": [
+        1062,
+        1106
+      ],
+      "source_segments": {
+        "left": [
+          1062,
+          1106
+        ],
+        "right": [
+          1062,
+          1106
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 1062,
+          "end_frame": 1106,
+          "arguments": {
+            "target": "the phone on the table",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 1062,
+          "end_frame": 1106,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the phone on the table"
+        }
+      },
+      "instruction": "Grasp the phone on the table with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the phone on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the phone on the table"
+        }
+      }
+    },
+    {
+      "task": "imitate_sorting_sequence",
+      "episode": 0,
+      "split": "train",
+      "card": 17,
+      "interval": [
+        1107,
+        1158
+      ],
+      "source_segments": {
+        "left": [
+          1107,
+          1158
+        ],
+        "right": [
+          1107,
+          1186
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 1107,
+          "end_frame": 1158,
+          "arguments": {
+            "placement_relation": "the box",
+            "target": "the phone",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 1107,
+          "end_frame": 1186,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Place",
+          "object": "the phone",
+          "reference": "the box"
+        }
+      },
+      "instruction": "Place the phone the box with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Place",
+          "object": "the phone",
+          "reference": "the box"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__imitate_sorting_sequence__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "0dc3f0711462db8ed5ad47f9af01b19bd98976904034c9e30e959aedfa6535b2",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Place",
+          "object": "the phone",
+          "reference": "the box"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "the camera",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "the camera on the table",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_2",
+      "referring_expression": "the car",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_3",
+      "referring_expression": "the car on the table",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_4",
+      "referring_expression": "the doll",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_5",
+      "referring_expression": "the doll on the table",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_6",
+      "referring_expression": "the phone",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_7",
+      "referring_expression": "the phone on the table",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_8",
+      "referring_expression": "the watch",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_9",
+      "referring_expression": "the watch on the table",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

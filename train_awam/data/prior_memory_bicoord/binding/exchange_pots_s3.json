@@ -1,0 +1,465 @@
+{
+  "records": [
+    {
+      "type": "Grasp+Grasp",
+      "primitive_id": "exchange_pots/v12/0",
+      "arguments": {
+        "left_object": {
+          "instance_id": "semantic-role:5bd081a3d364129234c1",
+          "referring_expression": "the pot on the left",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "right_object": {
+          "instance_id": "semantic-role:5bd081a3d364129234c1",
+          "referring_expression": "the pot on the left",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        }
+      },
+      "released_step": {
+        "dependency": "coupled",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "controller": "left",
+          "instruction_template": "grasp.pick_up/v1",
+          "primitive": "Grasp",
+          "target": "the pot on the left",
+          "termination_contract": {
+            "end": "stable control established",
+            "excludes": [
+              "destination transport"
+            ],
+            "goal": "establish stable control",
+            "start": "goal-directed acquisition approach"
+          }
+        },
+        "local_execution_goal": "Use both arms to pick up the pot on the left.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "controller": "right",
+          "instruction_template": "grasp.pick_up/v1",
+          "primitive": "Grasp",
+          "target": "the pot on the left",
+          "termination_contract": {
+            "end": "stable control established",
+            "excludes": [
+              "destination transport"
+            ],
+            "goal": "establish stable control",
+            "start": "goal-directed acquisition approach"
+          }
+        },
+        "schema_version": "12.0",
+        "step_id": "54531de8fb7c73cff0e0d726708cb5f3f89d7fec58e5feba016efd2a49db1c7c"
+      },
+      "released_wam_condition": "Use both arms to pick up the pot on the left.",
+      "source_interval": [
+        0,
+        85
+      ],
+      "binding_provider": "v12_train_semantic_roles_not_privileged_physics"
+    },
+    {
+      "type": "Place+Place",
+      "primitive_id": "exchange_pots/v12/1",
+      "arguments": {
+        "left_object": {
+          "instance_id": "semantic-role:5bd081a3d364129234c1",
+          "referring_expression": "the pot on the left",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "left_reference": {
+          "instance_id": "semantic-role:129523b5b40db1e91b7f",
+          "referring_expression": "the temporary area on the right",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "right_object": {
+          "instance_id": "semantic-role:5bd081a3d364129234c1",
+          "referring_expression": "the pot on the left",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "right_reference": {
+          "instance_id": "semantic-role:129523b5b40db1e91b7f",
+          "referring_expression": "the temporary area on the right",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        }
+      },
+      "released_step": {
+        "dependency": "coupled",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "destination": "the temporary area on the right",
+          "instruction_template": "place.target_relation/v2",
+          "placement_relation": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "instance_uid": "bicoord__exchange_pots__clean__3/relation/at_the_temporary_area_on_the_right",
+            "referring_expression": "at the temporary area on the right"
+          },
+          "primitive": "Place",
+          "reference_relation": "at",
+          "target": "the pot on the left",
+          "termination_contract": {
+            "end": "final relation, release, and stabilization established",
+            "excludes": [
+              "independent intermediate transport"
+            ],
+            "goal": "establish the final relation, release, and stabilize",
+            "start": "final-destination transport after stable control"
+          }
+        },
+        "local_execution_goal": "Use both arms to place the pot on the left at the temporary area on the right.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "destination": "the temporary area on the right",
+          "instruction_template": "place.target_relation/v2",
+          "placement_relation": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "instance_uid": "bicoord__exchange_pots__clean__3/relation/at_the_temporary_area_on_the_right",
+            "referring_expression": "at the temporary area on the right"
+          },
+          "primitive": "Place",
+          "reference_relation": "at",
+          "target": "the pot on the left",
+          "termination_contract": {
+            "end": "final relation, release, and stabilization established",
+            "excludes": [
+              "independent intermediate transport"
+            ],
+            "goal": "establish the final relation, release, and stabilize",
+            "start": "final-destination transport after stable control"
+          }
+        },
+        "schema_version": "12.0",
+        "step_id": "a858eb818c73c2d8f6612d068a63c84f5fe8f9ddf284d9fe833543e69d0fcd83"
+      },
+      "released_wam_condition": "Use both arms to place the pot on the left at the temporary area on the right.",
+      "source_interval": [
+        86,
+        142
+      ],
+      "binding_provider": "v12_train_semantic_roles_not_privileged_physics"
+    },
+    {
+      "type": "Grasp+Grasp",
+      "primitive_id": "exchange_pots/v12/2",
+      "arguments": {
+        "left_object": {
+          "instance_id": "semantic-role:f6160da46dd57637f96b",
+          "referring_expression": "the pot above",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "right_object": {
+          "instance_id": "semantic-role:f6160da46dd57637f96b",
+          "referring_expression": "the pot above",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        }
+      },
+      "released_step": {
+        "dependency": "coupled",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "controller": "left",
+          "instruction_template": "grasp.pick_up/v1",
+          "primitive": "Grasp",
+          "target": "the pot above",
+          "termination_contract": {
+            "end": "stable control established",
+            "excludes": [
+              "destination transport"
+            ],
+            "goal": "establish stable control",
+            "start": "goal-directed acquisition approach"
+          }
+        },
+        "local_execution_goal": "Use both arms to pick up the pot above.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "controller": "right",
+          "instruction_template": "grasp.pick_up/v1",
+          "primitive": "Grasp",
+          "target": "the pot above",
+          "termination_contract": {
+            "end": "stable control established",
+            "excludes": [
+              "destination transport"
+            ],
+            "goal": "establish stable control",
+            "start": "goal-directed acquisition approach"
+          }
+        },
+        "schema_version": "12.0",
+        "step_id": "3f052519a74263dbffcbbfb7f531b795006972cae7d08864bdce8c8dd81ef7d9"
+      },
+      "released_wam_condition": "Use both arms to pick up the pot above.",
+      "source_interval": [
+        143,
+        205
+      ],
+      "binding_provider": "v12_train_semantic_roles_not_privileged_physics"
+    },
+    {
+      "type": "Place+Place",
+      "primitive_id": "exchange_pots/v12/3",
+      "arguments": {
+        "left_object": {
+          "instance_id": "semantic-role:f6160da46dd57637f96b",
+          "referring_expression": "the pot above",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "left_reference": {
+          "instance_id": "semantic-role:421aff41b0de668ac2f0",
+          "referring_expression": "the initial place of the first pot",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "right_object": {
+          "instance_id": "semantic-role:f6160da46dd57637f96b",
+          "referring_expression": "the pot above",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "right_reference": {
+          "instance_id": "semantic-role:421aff41b0de668ac2f0",
+          "referring_expression": "the initial place of the first pot",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        }
+      },
+      "released_step": {
+        "dependency": "coupled",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "destination": "the initial place of the first pot",
+          "instruction_template": "place.target_relation/v2",
+          "placement_relation": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "instance_uid": "bicoord__exchange_pots__clean__3/relation/at_the_initial_place_of_the_first_pot",
+            "referring_expression": "at the initial place of the first pot"
+          },
+          "primitive": "Place",
+          "reference_relation": "at",
+          "target": "the pot above",
+          "termination_contract": {
+            "end": "final relation, release, and stabilization established",
+            "excludes": [
+              "independent intermediate transport"
+            ],
+            "goal": "establish the final relation, release, and stabilize",
+            "start": "final-destination transport after stable control"
+          }
+        },
+        "local_execution_goal": "Use both arms to place the pot above at the initial place of the first pot.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "destination": "the initial place of the first pot",
+          "instruction_template": "place.target_relation/v2",
+          "placement_relation": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "instance_uid": "bicoord__exchange_pots__clean__3/relation/at_the_initial_place_of_the_first_pot",
+            "referring_expression": "at the initial place of the first pot"
+          },
+          "primitive": "Place",
+          "reference_relation": "at",
+          "target": "the pot above",
+          "termination_contract": {
+            "end": "final relation, release, and stabilization established",
+            "excludes": [
+              "independent intermediate transport"
+            ],
+            "goal": "establish the final relation, release, and stabilize",
+            "start": "final-destination transport after stable control"
+          }
+        },
+        "schema_version": "12.0",
+        "step_id": "dd551d6f9d5950daaecc6bf56b13d169646435d0b64f2369c1408170a44d85df"
+      },
+      "released_wam_condition": "Use both arms to place the pot above at the initial place of the first pot.",
+      "source_interval": [
+        206,
+        279
+      ],
+      "binding_provider": "v12_train_semantic_roles_not_privileged_physics"
+    },
+    {
+      "type": "Grasp+Grasp",
+      "primitive_id": "exchange_pots/v12/4",
+      "arguments": {
+        "left_object": {
+          "instance_id": "semantic-role:319ef04d644964d734f4",
+          "referring_expression": "the pot on the right",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "right_object": {
+          "instance_id": "semantic-role:319ef04d644964d734f4",
+          "referring_expression": "the pot on the right",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        }
+      },
+      "released_step": {
+        "dependency": "coupled",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "controller": "left",
+          "instruction_template": "grasp.pick_up/v1",
+          "primitive": "Grasp",
+          "target": "the pot on the right",
+          "termination_contract": {
+            "end": "stable control established",
+            "excludes": [
+              "destination transport"
+            ],
+            "goal": "establish stable control",
+            "start": "goal-directed acquisition approach"
+          }
+        },
+        "local_execution_goal": "Use both arms to pick up the pot on the right.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "controller": "right",
+          "instruction_template": "grasp.pick_up/v1",
+          "primitive": "Grasp",
+          "target": "the pot on the right",
+          "termination_contract": {
+            "end": "stable control established",
+            "excludes": [
+              "destination transport"
+            ],
+            "goal": "establish stable control",
+            "start": "goal-directed acquisition approach"
+          }
+        },
+        "schema_version": "12.0",
+        "step_id": "d4d6b667c4b9fdeb143034be324b910b4e1791c2fffc486fea8ff12d1f100490"
+      },
+      "released_wam_condition": "Use both arms to pick up the pot on the right.",
+      "source_interval": [
+        280,
+        405
+      ],
+      "binding_provider": "v12_train_semantic_roles_not_privileged_physics"
+    },
+    {
+      "type": "Place+Place",
+      "primitive_id": "exchange_pots/v12/5",
+      "arguments": {
+        "left_object": {
+          "instance_id": "semantic-role:319ef04d644964d734f4",
+          "referring_expression": "the pot on the right",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "left_reference": {
+          "instance_id": "semantic-role:42cbf7e179ff9eec5995",
+          "referring_expression": "the initial place of the other pot",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "right_object": {
+          "instance_id": "semantic-role:319ef04d644964d734f4",
+          "referring_expression": "the pot on the right",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "right_reference": {
+          "instance_id": "semantic-role:42cbf7e179ff9eec5995",
+          "referring_expression": "the initial place of the other pot",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        }
+      },
+      "released_step": {
+        "dependency": "coupled",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "destination": "the initial place of the other pot",
+          "instruction_template": "place.target_relation/v2",
+          "placement_relation": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "instance_uid": "bicoord__exchange_pots__clean__3/relation/at_the_initial_place_of_the_other_pot",
+            "referring_expression": "at the initial place of the other pot"
+          },
+          "primitive": "Place",
+          "reference_relation": "at",
+          "target": "the pot on the right",
+          "termination_contract": {
+            "end": "final relation, release, and stabilization established",
+            "excludes": [
+              "independent intermediate transport"
+            ],
+            "goal": "establish the final relation, release, and stabilize",
+            "start": "final-destination transport after stable control"
+          }
+        },
+        "local_execution_goal": "Use both arms to place the pot on the right at the initial place of the other pot.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "destination": "the initial place of the other pot",
+          "instruction_template": "place.target_relation/v2",
+          "placement_relation": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "instance_uid": "bicoord__exchange_pots__clean__3/relation/at_the_initial_place_of_the_other_pot",
+            "referring_expression": "at the initial place of the other pot"
+          },
+          "primitive": "Place",
+          "reference_relation": "at",
+          "target": "the pot on the right",
+          "termination_contract": {
+            "end": "final relation, release, and stabilization established",
+            "excludes": [
+              "independent intermediate transport"
+            ],
+            "goal": "establish the final relation, release, and stabilize",
+            "start": "final-destination transport after stable control"
+          }
+        },
+        "schema_version": "12.0",
+        "step_id": "a25fefc04cca7c9914ab72f7d965403dbc74f3210b6d291fbe9ec12a7472bc0f"
+      },
+      "released_wam_condition": "Use both arms to place the pot on the right at the initial place of the other pot.",
+      "source_interval": [
+        406,
+        434
+      ],
+      "binding_provider": "v12_train_semantic_roles_not_privileged_physics"
+    }
+  ],
+  "object_registry": [
+    {
+      "instance_id": "semantic-role:5bd081a3d364129234c1",
+      "referring_expression": "the pot on the left",
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+    },
+    {
+      "instance_id": "semantic-role:129523b5b40db1e91b7f",
+      "referring_expression": "the temporary area on the right",
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+    },
+    {
+      "instance_id": "semantic-role:f6160da46dd57637f96b",
+      "referring_expression": "the pot above",
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+    },
+    {
+      "instance_id": "semantic-role:421aff41b0de668ac2f0",
+      "referring_expression": "the initial place of the first pot",
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+    },
+    {
+      "instance_id": "semantic-role:319ef04d644964d734f4",
+      "referring_expression": "the pot on the right",
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+    },
+    {
+      "instance_id": "semantic-role:42cbf7e179ff9eec5995",
+      "referring_expression": "the initial place of the other pot",
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+    }
+  ],
+  "source_episode": 3,
+  "instruction": "Swap the placement locations of the two target pots, making sure each ends up exactly at the other's original position without damage.",
+  "actor_attributes": {},
+  "sources": [
+    {
+      "path": "data/datasets/primitivewam_12/samples.jsonl",
+      "sha256": "266489ae2e17fa2749bc42b347bfc7683f0f6b8e10bc02bce02787aa7f8f6826"
+    }
+  ]
+}

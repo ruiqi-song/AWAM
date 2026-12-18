@@ -1,0 +1,485 @@
+{
+  "task": "store_laptop_and_headphones",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Hang the headphones on the headphone stand, close the laptop, then place it into the vertical laptop stand.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__store_laptop_and_headphones__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "4c19e7d128745ab280d12dd1935f621dd7f6b95759cb157c7b91411143056db1",
+  "skills": [
+    {
+      "skill_name": "place_objects",
+      "start_frame": 0,
+      "end_frame": 88,
+      "arguments": {
+        "constraint": "stably",
+        "destination": "on the headphone stand",
+        "objects": "the headphones"
+      },
+      "instruction": "Place the headphones on the headphone stand stably."
+    },
+    {
+      "skill_name": "close_object",
+      "start_frame": 89,
+      "end_frame": 201,
+      "arguments": {
+        "target": "the laptop"
+      },
+      "instruction": "Close the laptop completely."
+    },
+    {
+      "skill_name": "place_objects",
+      "start_frame": 202,
+      "end_frame": 524,
+      "arguments": {
+        "constraint": "upright and stably",
+        "destination": "into the vertical laptop stand",
+        "objects": "the closed laptop"
+      },
+      "instruction": "Place the closed laptop into the vertical laptop stand upright and stably."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 525,
+      "end_frame": 549,
+      "arguments": {},
+      "instruction": ""
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "store_laptop_and_headphones",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        39
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          39
+        ],
+        "right": [
+          0,
+          88
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 39,
+          "arguments": {
+            "target": "the headphones",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 88,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the headphones"
+        }
+      },
+      "instruction": "Grasp the headphones with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the headphones"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__store_laptop_and_headphones__arx_x5__0.annotation.json",
+      "annotation_sha256": "4c19e7d128745ab280d12dd1935f621dd7f6b95759cb157c7b91411143056db1",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__store_laptop_and_headphones__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "4c19e7d128745ab280d12dd1935f621dd7f6b95759cb157c7b91411143056db1",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the headphones"
+        }
+      }
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        40,
+        88
+      ],
+      "source_segments": {
+        "left": [
+          40,
+          88
+        ],
+        "right": [
+          0,
+          88
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 40,
+          "end_frame": 88,
+          "arguments": {
+            "placement_relation": "on the headphone stand",
+            "target": "the headphones",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 88,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the headphones",
+          "reference": "on the headphone stand"
+        }
+      },
+      "instruction": "Precisely place the headphones on the headphone stand with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the headphones",
+          "reference": "on the headphone stand"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__store_laptop_and_headphones__arx_x5__0.annotation.json",
+      "annotation_sha256": "4c19e7d128745ab280d12dd1935f621dd7f6b95759cb157c7b91411143056db1",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__store_laptop_and_headphones__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "4c19e7d128745ab280d12dd1935f621dd7f6b95759cb157c7b91411143056db1",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the headphones",
+          "reference": "on the headphone stand"
+        }
+      }
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        89,
+        201
+      ],
+      "source_segments": {
+        "left": [
+          89,
+          201
+        ],
+        "right": [
+          89,
+          201
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 89,
+          "end_frame": 201,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Close",
+          "start_frame": 89,
+          "end_frame": 201,
+          "arguments": {
+            "target": "the laptop",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Close",
+          "object": "the laptop"
+        }
+      },
+      "instruction": "Close the laptop completely with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Close",
+          "object": "the laptop"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__store_laptop_and_headphones__arx_x5__0.annotation.json",
+      "annotation_sha256": "4c19e7d128745ab280d12dd1935f621dd7f6b95759cb157c7b91411143056db1",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__store_laptop_and_headphones__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "4c19e7d128745ab280d12dd1935f621dd7f6b95759cb157c7b91411143056db1",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Close",
+          "object": "the laptop"
+        }
+      }
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "episode": 0,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        202,
+        300
+      ],
+      "source_segments": {
+        "left": [
+          202,
+          300
+        ],
+        "right": [
+          202,
+          300
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 202,
+          "end_frame": 300,
+          "arguments": {
+            "target": "the closed laptop",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 202,
+          "end_frame": 300,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the closed laptop"
+        }
+      },
+      "instruction": "Grasp the closed laptop with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the closed laptop"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__store_laptop_and_headphones__arx_x5__0.annotation.json",
+      "annotation_sha256": "4c19e7d128745ab280d12dd1935f621dd7f6b95759cb157c7b91411143056db1",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__store_laptop_and_headphones__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "4c19e7d128745ab280d12dd1935f621dd7f6b95759cb157c7b91411143056db1",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the closed laptop"
+        }
+      }
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "episode": 0,
+      "split": "train",
+      "card": 5,
+      "interval": [
+        301,
+        428
+      ],
+      "source_segments": {
+        "left": [
+          301,
+          428
+        ],
+        "right": [
+          301,
+          428
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Handover",
+          "start_frame": 301,
+          "end_frame": 428,
+          "arguments": {
+            "target": "the closed laptop",
+            "giver_arm": "left",
+            "receiver_arm": "right",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Handover",
+          "start_frame": 301,
+          "end_frame": 428,
+          "arguments": {
+            "target": "the closed laptop",
+            "giver_arm": "left",
+            "receiver_arm": "right",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the closed laptop",
+          "giver_arm": "left",
+          "receiver_arm": "right"
+        }
+      },
+      "instruction": "Pass the closed laptop from the left arm to the right arm, releasing it only after the receiving arm holds it.",
+      "mode": "handover",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the closed laptop",
+          "giver_arm": "left",
+          "receiver_arm": "right"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__store_laptop_and_headphones__arx_x5__0.annotation.json",
+      "annotation_sha256": "4c19e7d128745ab280d12dd1935f621dd7f6b95759cb157c7b91411143056db1",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__store_laptop_and_headphones__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "4c19e7d128745ab280d12dd1935f621dd7f6b95759cb157c7b91411143056db1",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the closed laptop",
+          "giver_arm": "left",
+          "receiver_arm": "right"
+        }
+      }
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "episode": 0,
+      "split": "train",
+      "card": 6,
+      "interval": [
+        429,
+        524
+      ],
+      "source_segments": {
+        "left": [
+          429,
+          524
+        ],
+        "right": [
+          429,
+          524
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 429,
+          "end_frame": 524,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 429,
+          "end_frame": 524,
+          "arguments": {
+            "placement_relation": "into the vertical laptop stand",
+            "target": "the closed laptop",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the closed laptop",
+          "reference": "into the vertical laptop stand"
+        }
+      },
+      "instruction": "Precisely place the closed laptop into the vertical laptop stand with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the closed laptop",
+          "reference": "into the vertical laptop stand"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__store_laptop_and_headphones__arx_x5__0.annotation.json",
+      "annotation_sha256": "4c19e7d128745ab280d12dd1935f621dd7f6b95759cb157c7b91411143056db1",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__store_laptop_and_headphones__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "4c19e7d128745ab280d12dd1935f621dd7f6b95759cb157c7b91411143056db1",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the closed laptop",
+          "reference": "into the vertical laptop stand"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "the closed laptop",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "the headphones",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_2",
+      "referring_expression": "the laptop",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

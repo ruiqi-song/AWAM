@@ -1,0 +1,31 @@
+{
+  "parent_manifest_sha256": "bbb9fb1b6d47cf7c715a7c44a34d63e3c161b4047583dbc24fc4f2484a083b1d",
+  "tasks": [
+    "align_blocks",
+    "classify_objects_by_language",
+    "general_pickup",
+    "pick_from_conveyor_by_image",
+    "pour_by_language",
+    "solve_equation",
+    "stack_blocks_by_language",
+    "store_tools_in_toolbox"
+  ],
+  "files": {
+    "task-family/task-family_robodojo_prior_tpour_by_language.md": "a15b079c05e44eba0b9ba15d0f9684b73f44de041bde5118c075aac2fe38ff29",
+    "lineage/open_task_goals.json": "3f046073742425697fa60ef4ef8e26d07f952960ec6296c8be8a3ba2f9b50886",
+    "lineage/open_video_records.jsonl": "8cefd90de21cbdb21b7b0001d44295bf6beb5af99d7bdb6195625285d93aaa46",
+    "lineage/open_video_sources.json": "f3fb7f1e029ae27bdbb72f43763582bb0c1800caba789589c676ea2fafb63300",
+    "task-family/task-family_robodojo_prior_tpick_from_conveyor_by_image.md": "387018e7056b49076b0f0c5e9b472b87f3af4dce0f8070d98db78f6a8450a3ee",
+    "task-family/task-family_robodojo_prior_tclassify_objects_by_language.md": "5b3ab5787518692666945bc2f52064a98ff104709d73144e389d9a6e6c9cee17",
+    "task-family/task-family_robodojo_prior_tstore_tools_in_toolbox.md": "f6125bd76e89563d1b092841098324b218391324fca74999c5c5f158d6256042",
+    "task-family/task-family_robodojo_prior_tsolve_equation.md": "5e1b3fda6cfba68122fec67ff1551375b34e0ffe0657979f7eefe0d8b8629d94",
+    "task-family/task-family_robodojo_prior_tgeneral_pickup.md": "eb95c56c7f8fcdf4618307d744d544617cfe20af85c54cbd9c15194d9fc1e92a",
+    "task-family/task-family_robodojo_prior_tstack_blocks_by_language.md": "9cd4d12cc60bd521c42cd83bb95bf7df872fdc507ba5519b5643986cc2af9895",
+    "task-family/task-family_robodojo_prior_talign_blocks.md": "dd1e5e4d7de3e55d1f9425d6082e1073868a4076498c9a05528361c317ed801c",
+    "lineage/open_capability_source_records.jsonl": "8cefd90de21cbdb21b7b0001d44295bf6beb5af99d7bdb6195625285d93aaa46"
+  },
+  "status": "HASH_VERIFIED_SOURCE_VIDEO_PRIORS; explicit current strategy override for pick_from_conveyor_by_image; original annotations unavailable",
+  "guidance_overrides": {
+    "pick_from_conveyor_by_image": "Observe returns both arms home and opens grippers; preserve active basket support with Hold; Reset selects arms and opens selected grippers"
+  }
+}

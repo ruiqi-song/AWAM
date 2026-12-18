@@ -1,0 +1,21 @@
+{
+  "repository": "https://github.com/RoboDojo-Benchmark/RoboDojo.git",
+  "commit": "726e9aabfaa642203722eb126f5eaf0f37f3e1ad",
+  "submodules": [
+    {
+      "path": "outputs/robodojo_official/source/XPolicyLab",
+      "commit": "bb9a0b5f5136a74503b679af830bfd0a3a837d5c"
+    },
+    {
+      "path": "outputs/robodojo_official/source/third_party/IsaacLab",
+      "commit": "afca7b09d60d8beb9c1cb28b43066499940b969b"
+    },
+    {
+      "path": "outputs/robodojo_official/source/third_party/curobo",
+      "commit": "d17b54ce32cba095c0b000c4c58777075d11de0e"
+    }
+  ],
+  "compatibility_patch": "third_party/robodojo_compat.patch",
+  "official_evaluation": "git archive pinned HEAD; working-tree compatibility patch excluded",
+  "assets": "Install separately using the upstream README and licenses"
+}

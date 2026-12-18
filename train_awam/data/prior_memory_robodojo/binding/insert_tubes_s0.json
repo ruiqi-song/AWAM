@@ -1,0 +1,451 @@
+{
+  "task": "insert_tubes",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Insert the three tubes into the rack one by one.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__insert_tubes__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "9a3b08d721091726fe8970aa7d7af94f55bce7ae0ad05b546e713572623c5b4f",
+  "skills": [
+    {
+      "skill_name": "place_objects",
+      "start_frame": 0,
+      "end_frame": 285,
+      "arguments": {
+        "constraint": "one tube in each rack hole",
+        "destination": "into the rack",
+        "objects": "the tubes"
+      },
+      "instruction": "Place the tubes into the rack one tube in each rack hole."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 286,
+      "end_frame": 318,
+      "arguments": {},
+      "instruction": ""
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "insert_tubes",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        36
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          36
+        ],
+        "right": [
+          0,
+          86
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 36,
+          "arguments": {
+            "target": "a tube on the table",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 86,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a tube on the table"
+        }
+      },
+      "instruction": "Grasp a tube on the table with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a tube on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__insert_tubes__arx_x5__0.annotation.json",
+      "annotation_sha256": "9a3b08d721091726fe8970aa7d7af94f55bce7ae0ad05b546e713572623c5b4f",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__insert_tubes__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "9a3b08d721091726fe8970aa7d7af94f55bce7ae0ad05b546e713572623c5b4f",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "a tube on the table"
+        }
+      }
+    },
+    {
+      "task": "insert_tubes",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        37,
+        86
+      ],
+      "source_segments": {
+        "left": [
+          37,
+          86
+        ],
+        "right": [
+          0,
+          86
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 37,
+          "end_frame": 86,
+          "arguments": {
+            "placement_relation": "into the rack hole in the middle",
+            "target": "the tube",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 86,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the tube",
+          "reference": "into the rack hole in the middle"
+        }
+      },
+      "instruction": "Precisely place the tube into the rack hole in the middle with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the tube",
+          "reference": "into the rack hole in the middle"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__insert_tubes__arx_x5__0.annotation.json",
+      "annotation_sha256": "9a3b08d721091726fe8970aa7d7af94f55bce7ae0ad05b546e713572623c5b4f",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__insert_tubes__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "9a3b08d721091726fe8970aa7d7af94f55bce7ae0ad05b546e713572623c5b4f",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the tube",
+          "reference": "into the rack hole in the middle"
+        }
+      }
+    },
+    {
+      "task": "insert_tubes",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        87,
+        136
+      ],
+      "source_segments": {
+        "left": [
+          87,
+          136
+        ],
+        "right": [
+          87,
+          136
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 87,
+          "end_frame": 136,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 87,
+          "end_frame": 136,
+          "arguments": {
+            "target": "a tube on the table",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a tube on the table"
+        }
+      },
+      "instruction": "Grasp a tube on the table with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a tube on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__insert_tubes__arx_x5__0.annotation.json",
+      "annotation_sha256": "9a3b08d721091726fe8970aa7d7af94f55bce7ae0ad05b546e713572623c5b4f",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__insert_tubes__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "9a3b08d721091726fe8970aa7d7af94f55bce7ae0ad05b546e713572623c5b4f",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "a tube on the table"
+        }
+      }
+    },
+    {
+      "task": "insert_tubes",
+      "episode": 0,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        137,
+        187
+      ],
+      "source_segments": {
+        "left": [
+          137,
+          187
+        ],
+        "right": [
+          137,
+          187
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 137,
+          "end_frame": 187,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 137,
+          "end_frame": 187,
+          "arguments": {
+            "placement_relation": "into the rack hole on the right",
+            "target": "the tube",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the tube",
+          "reference": "into the rack hole on the right"
+        }
+      },
+      "instruction": "Precisely place the tube into the rack hole on the right with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the tube",
+          "reference": "into the rack hole on the right"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__insert_tubes__arx_x5__0.annotation.json",
+      "annotation_sha256": "9a3b08d721091726fe8970aa7d7af94f55bce7ae0ad05b546e713572623c5b4f",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__insert_tubes__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "9a3b08d721091726fe8970aa7d7af94f55bce7ae0ad05b546e713572623c5b4f",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the tube",
+          "reference": "into the rack hole on the right"
+        }
+      }
+    },
+    {
+      "task": "insert_tubes",
+      "episode": 0,
+      "split": "train",
+      "card": 5,
+      "interval": [
+        188,
+        235
+      ],
+      "source_segments": {
+        "left": [
+          188,
+          235
+        ],
+        "right": [
+          188,
+          235
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 188,
+          "end_frame": 235,
+          "arguments": {
+            "target": "a tube on the table",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 188,
+          "end_frame": 235,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a tube on the table"
+        }
+      },
+      "instruction": "Grasp a tube on the table with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a tube on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__insert_tubes__arx_x5__0.annotation.json",
+      "annotation_sha256": "9a3b08d721091726fe8970aa7d7af94f55bce7ae0ad05b546e713572623c5b4f",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__insert_tubes__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "9a3b08d721091726fe8970aa7d7af94f55bce7ae0ad05b546e713572623c5b4f",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "a tube on the table"
+        }
+      }
+    },
+    {
+      "task": "insert_tubes",
+      "episode": 0,
+      "split": "train",
+      "card": 6,
+      "interval": [
+        236,
+        285
+      ],
+      "source_segments": {
+        "left": [
+          236,
+          285
+        ],
+        "right": [
+          236,
+          318
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 236,
+          "end_frame": 285,
+          "arguments": {
+            "placement_relation": "into the rack hole on the left",
+            "target": "the tube",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 236,
+          "end_frame": 318,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the tube",
+          "reference": "into the rack hole on the left"
+        }
+      },
+      "instruction": "Precisely place the tube into the rack hole on the left with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the tube",
+          "reference": "into the rack hole on the left"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__insert_tubes__arx_x5__0.annotation.json",
+      "annotation_sha256": "9a3b08d721091726fe8970aa7d7af94f55bce7ae0ad05b546e713572623c5b4f",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__insert_tubes__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "9a3b08d721091726fe8970aa7d7af94f55bce7ae0ad05b546e713572623c5b4f",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the tube",
+          "reference": "into the rack hole on the left"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "a tube on the table",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "the tube",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

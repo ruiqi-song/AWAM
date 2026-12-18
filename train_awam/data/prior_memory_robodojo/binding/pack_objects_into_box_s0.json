@@ -1,0 +1,1049 @@
+{
+  "task": "pack_objects_into_box",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Place all the objects into the box with their front sides facing left.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+  "skills": [
+    {
+      "skill_name": "place_objects",
+      "start_frame": 0,
+      "end_frame": 226,
+      "arguments": {
+        "constraint": "to clear the working area",
+        "destination": "at the edge of the table",
+        "objects": "the objects in the middle of the table"
+      },
+      "instruction": "Place the objects in the middle of the table at the edge of the table to clear the working area."
+    },
+    {
+      "skill_name": "place_objects",
+      "start_frame": 227,
+      "end_frame": 348,
+      "arguments": {
+        "constraint": "with the opening facing upward",
+        "destination": "in the middle of the table",
+        "objects": "the box"
+      },
+      "instruction": "Place the box in the middle of the table with the opening facing upward."
+    },
+    {
+      "skill_name": "place_objects",
+      "start_frame": 349,
+      "end_frame": 1106,
+      "arguments": {
+        "constraint": "with their front sides facing left",
+        "destination": "into the box",
+        "objects": "all the objects"
+      },
+      "instruction": "Place all the objects into the box with their front sides facing left."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 1107,
+      "end_frame": 1155,
+      "arguments": {},
+      "instruction": ""
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "pack_objects_into_box",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        70
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          226
+        ],
+        "right": [
+          0,
+          70
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 226,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 70,
+          "arguments": {
+            "target": "a hammer",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a hammer"
+        }
+      },
+      "instruction": "Grasp a hammer with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a hammer"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+      "annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "a hammer"
+        }
+      }
+    },
+    {
+      "task": "pack_objects_into_box",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        71,
+        120
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          226
+        ],
+        "right": [
+          71,
+          120
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 226,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 71,
+          "end_frame": 120,
+          "arguments": {
+            "placement_relation": "at the edge of the table",
+            "target": "the hammer",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Place",
+          "object": "the hammer",
+          "reference": "at the edge of the table"
+        }
+      },
+      "instruction": "Place the hammer at the edge of the table with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Place",
+          "object": "the hammer",
+          "reference": "at the edge of the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+      "annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Place",
+          "object": "the hammer",
+          "reference": "at the edge of the table"
+        }
+      }
+    },
+    {
+      "task": "pack_objects_into_box",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        121,
+        176
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          226
+        ],
+        "right": [
+          121,
+          176
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 226,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 121,
+          "end_frame": 176,
+          "arguments": {
+            "target": "a shoe",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a shoe"
+        }
+      },
+      "instruction": "Grasp a shoe with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a shoe"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+      "annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "a shoe"
+        }
+      }
+    },
+    {
+      "task": "pack_objects_into_box",
+      "episode": 0,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        177,
+        226
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          226
+        ],
+        "right": [
+          177,
+          226
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 226,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 177,
+          "end_frame": 226,
+          "arguments": {
+            "placement_relation": "at the edge of the table",
+            "target": "the shoe",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Place",
+          "object": "the shoe",
+          "reference": "at the edge of the table"
+        }
+      },
+      "instruction": "Place the shoe at the edge of the table with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Place",
+          "object": "the shoe",
+          "reference": "at the edge of the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+      "annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Place",
+          "object": "the shoe",
+          "reference": "at the edge of the table"
+        }
+      }
+    },
+    {
+      "task": "pack_objects_into_box",
+      "episode": 0,
+      "split": "train",
+      "card": 5,
+      "interval": [
+        227,
+        294
+      ],
+      "source_segments": {
+        "left": [
+          227,
+          294
+        ],
+        "right": [
+          227,
+          294
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 227,
+          "end_frame": 294,
+          "arguments": {
+            "target": "a box",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 227,
+          "end_frame": 294,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a box"
+        }
+      },
+      "instruction": "Grasp a box with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a box"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+      "annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "a box"
+        }
+      }
+    },
+    {
+      "task": "pack_objects_into_box",
+      "episode": 0,
+      "split": "train",
+      "card": 6,
+      "interval": [
+        295,
+        348
+      ],
+      "source_segments": {
+        "left": [
+          295,
+          348
+        ],
+        "right": [
+          295,
+          348
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 295,
+          "end_frame": 348,
+          "arguments": {
+            "placement_relation": "in the middle of the table",
+            "target": "the box",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 295,
+          "end_frame": 348,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Place",
+          "object": "the box",
+          "reference": "in the middle of the table"
+        }
+      },
+      "instruction": "Place the box in the middle of the table with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Place",
+          "object": "the box",
+          "reference": "in the middle of the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+      "annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Place",
+          "object": "the box",
+          "reference": "in the middle of the table"
+        }
+      }
+    },
+    {
+      "task": "pack_objects_into_box",
+      "episode": 0,
+      "split": "train",
+      "card": 7,
+      "interval": [
+        349,
+        457
+      ],
+      "source_segments": {
+        "left": [
+          349,
+          457
+        ],
+        "right": [
+          349,
+          457
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 349,
+          "end_frame": 457,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 349,
+          "end_frame": 457,
+          "arguments": {
+            "target": "a shoe",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a shoe"
+        }
+      },
+      "instruction": "Grasp a shoe with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a shoe"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+      "annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "a shoe"
+        }
+      }
+    },
+    {
+      "task": "pack_objects_into_box",
+      "episode": 0,
+      "split": "train",
+      "card": 8,
+      "interval": [
+        458,
+        529
+      ],
+      "source_segments": {
+        "left": [
+          458,
+          777
+        ],
+        "right": [
+          458,
+          529
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 458,
+          "end_frame": 777,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 458,
+          "end_frame": 529,
+          "arguments": {
+            "placement_relation": "into the box with its front side facing left",
+            "target": "the shoe",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the shoe",
+          "reference": "into the box with its front side facing left"
+        }
+      },
+      "instruction": "Precisely place the shoe into the box with its front side facing left with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the shoe",
+          "reference": "into the box with its front side facing left"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+      "annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the shoe",
+          "reference": "into the box with its front side facing left"
+        }
+      }
+    },
+    {
+      "task": "pack_objects_into_box",
+      "episode": 0,
+      "split": "train",
+      "card": 9,
+      "interval": [
+        530,
+        632
+      ],
+      "source_segments": {
+        "left": [
+          458,
+          777
+        ],
+        "right": [
+          530,
+          632
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 458,
+          "end_frame": 777,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 530,
+          "end_frame": 632,
+          "arguments": {
+            "target": "a hammer",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a hammer"
+        }
+      },
+      "instruction": "Grasp a hammer with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a hammer"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+      "annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "a hammer"
+        }
+      }
+    },
+    {
+      "task": "pack_objects_into_box",
+      "episode": 0,
+      "split": "train",
+      "card": 10,
+      "interval": [
+        633,
+        777
+      ],
+      "source_segments": {
+        "left": [
+          458,
+          777
+        ],
+        "right": [
+          633,
+          777
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 458,
+          "end_frame": 777,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 633,
+          "end_frame": 777,
+          "arguments": {
+            "placement_relation": "into the box with its front side facing left",
+            "target": "the hammer",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the hammer",
+          "reference": "into the box with its front side facing left"
+        }
+      },
+      "instruction": "Precisely place the hammer into the box with its front side facing left with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the hammer",
+          "reference": "into the box with its front side facing left"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+      "annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the hammer",
+          "reference": "into the box with its front side facing left"
+        }
+      }
+    },
+    {
+      "task": "pack_objects_into_box",
+      "episode": 0,
+      "split": "train",
+      "card": 11,
+      "interval": [
+        778,
+        860
+      ],
+      "source_segments": {
+        "left": [
+          778,
+          860
+        ],
+        "right": [
+          778,
+          860
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 778,
+          "end_frame": 860,
+          "arguments": {
+            "target": "a toothbrush",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 778,
+          "end_frame": 860,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a toothbrush"
+        }
+      },
+      "instruction": "Grasp a toothbrush with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a toothbrush"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+      "annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "a toothbrush"
+        }
+      }
+    },
+    {
+      "task": "pack_objects_into_box",
+      "episode": 0,
+      "split": "train",
+      "card": 12,
+      "interval": [
+        861,
+        942
+      ],
+      "source_segments": {
+        "left": [
+          861,
+          942
+        ],
+        "right": [
+          861,
+          1155
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 861,
+          "end_frame": 942,
+          "arguments": {
+            "placement_relation": "into the box with its front side facing left",
+            "target": "the toothbrush",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 861,
+          "end_frame": 1155,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the toothbrush",
+          "reference": "into the box with its front side facing left"
+        }
+      },
+      "instruction": "Precisely place the toothbrush into the box with its front side facing left with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the toothbrush",
+          "reference": "into the box with its front side facing left"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+      "annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the toothbrush",
+          "reference": "into the box with its front side facing left"
+        }
+      }
+    },
+    {
+      "task": "pack_objects_into_box",
+      "episode": 0,
+      "split": "train",
+      "card": 13,
+      "interval": [
+        943,
+        1029
+      ],
+      "source_segments": {
+        "left": [
+          943,
+          1029
+        ],
+        "right": [
+          861,
+          1155
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 943,
+          "end_frame": 1029,
+          "arguments": {
+            "target": "a car",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 861,
+          "end_frame": 1155,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a car"
+        }
+      },
+      "instruction": "Grasp a car with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a car"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+      "annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "a car"
+        }
+      }
+    },
+    {
+      "task": "pack_objects_into_box",
+      "episode": 0,
+      "split": "train",
+      "card": 14,
+      "interval": [
+        1030,
+        1106
+      ],
+      "source_segments": {
+        "left": [
+          1030,
+          1106
+        ],
+        "right": [
+          861,
+          1155
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 1030,
+          "end_frame": 1106,
+          "arguments": {
+            "placement_relation": "into the box with its front side facing left",
+            "target": "the car",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 861,
+          "end_frame": 1155,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the car",
+          "reference": "into the box with its front side facing left"
+        }
+      },
+      "instruction": "Precisely place the car into the box with its front side facing left with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the car",
+          "reference": "into the box with its front side facing left"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+      "annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__pack_objects_into_box__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "3bcd2c456a240923adc535b96a4ff7b0094d8496055b36fe861b0b98a8fdde48",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the car",
+          "reference": "into the box with its front side facing left"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "a box",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "a car",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_2",
+      "referring_expression": "a hammer",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_3",
+      "referring_expression": "a shoe",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_4",
+      "referring_expression": "a toothbrush",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_5",
+      "referring_expression": "the box",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_6",
+      "referring_expression": "the car",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_7",
+      "referring_expression": "the hammer",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_8",
+      "referring_expression": "the shoe",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_9",
+      "referring_expression": "the toothbrush",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

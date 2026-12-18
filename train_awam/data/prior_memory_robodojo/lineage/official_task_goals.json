@@ -1,0 +1,1618 @@
+{
+  "schema": "awam-robodojo-official-task-goals/v1",
+  "scope": "Human-readable paraphrases of official simulation task pages, not simulator success predicates.",
+  "tasks": {
+    "arrange_largest_number": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/arrange-largest-number/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "8ce24f7d07efa9a5b158b04a09d8bae1fe7ef715bc5ce27a32767ae4bf2fc2ef",
+      "goal_summary": "Arrange every digit on its pad in descending order to maximize the number. Maintain the allowed digit orientation and return the robot to its initial posture.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "No digit has reached its required pad."
+          },
+          {
+            "score": 5,
+            "condition": "One digit occupies its descending-order pad, orientation is valid, and the gripper has released it."
+          },
+          {
+            "score": 15,
+            "condition": "Two digits satisfy the correct-placement conditions."
+          },
+          {
+            "score": 25,
+            "condition": "Five-digit variant: three digits are correct."
+          },
+          {
+            "score": 30,
+            "condition": "Four-digit variant: three digits are correct."
+          },
+          {
+            "score": 40,
+            "condition": "Five-digit variant: four digits are correct."
+          },
+          {
+            "score": 100,
+            "condition": "Every digit occupies the pad required by descending order, each orientation remains valid, and the robot has returned to its initial posture."
+          }
+        ]
+      },
+      "official_instruction": "Arrange the numbers from left to right to form the largest possible number, and place them on the pad.",
+      "official_description": "There are several number tiles on the table and a pad for placement. The robot needs to determine the order that forms the largest possible number, then place the four numbers on the pad from left to right in that order.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "No digit is placed correctly."
+        },
+        {
+          "score": 5,
+          "condition": "Any one digit is placed on its correct pad in descending-number order, with valid orientation and the gripper open."
+        },
+        {
+          "score": 15,
+          "condition": "Any two digits are correctly placed."
+        },
+        {
+          "score": 25,
+          "condition": "In a 5-digit layout, any three digits are correctly placed."
+        },
+        {
+          "score": 30,
+          "condition": "In a 4-digit layout, any three digits are correctly placed."
+        },
+        {
+          "score": 40,
+          "condition": "In a 5-digit layout, any four digits are correctly placed."
+        },
+        {
+          "score": 100,
+          "condition": "All digits are correctly ordered on the pads, have valid orientation, and the robot returns to origin."
+        }
+      ]
+    },
+    "build_tower": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/build-tower/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "b3a260ee033cb4e3cb6e9d06efdbbe7f3d69cc7d1b7bd9984a22e118bba7cb22",
+      "goal_summary": "Build the entire eight-piece tower with upright pieces and centered, supported layers. Release the completed tower and return the robot to its initial posture.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "No layer is complete."
+          },
+          {
+            "score": 10,
+            "condition": "The lower board is centered and stable across two upright supports, with release completed."
+          },
+          {
+            "score": 30,
+            "condition": "The middle board is centered above the completed lower layer; lower and middle pieces stay upright."
+          },
+          {
+            "score": 100,
+            "condition": "All eight pieces form the complete tower, remain upright, and keep each layer centered over its support; the gripper is open and the robot has returned to its initial posture."
+          }
+        ]
+      },
+      "official_instruction": "Build a stable multi-layer tower with the wooden blocks and boards.",
+      "official_description": "There are wooden blocks and wooden boards on the table. The robot needs to place each board or block on the supports below it, keep each layer centered over the layer beneath it, and keep all pieces upright.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "No tower layer is completed."
+        },
+        {
+          "score": 10,
+          "condition": "The lower board is placed across two upright supports, remains stable and centered on them, and the gripper is open."
+        },
+        {
+          "score": 30,
+          "condition": "The middle board is placed on the completed lower layer, stays centered over it, and all lower and middle pieces remain upright."
+        },
+        {
+          "score": 100,
+          "condition": "The full tower is completed with the top pieces, all eight pieces remain upright, each layer stays centered over the layer below it, the gripper is open, and the robot returns to origin."
+        }
+      ]
+    },
+    "classify_objects": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/classify-objects/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "5da330cfcfd99aedaa74d32b84b778d01e883a15ff9ef3153a7236881ceb203b",
+      "goal_summary": "Separate all three object categories into three baskets, using one category per basket without mixing. Let the objects settle and return the robot to its initial posture; basket-to-category assignment is flexible.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "No complete category has been collected in a basket."
+          },
+          {
+            "score": 15,
+            "condition": "One basket holds an entire single category without contamination, with release completed."
+          },
+          {
+            "score": 40,
+            "condition": "Two uncontaminated baskets each hold one complete category."
+          },
+          {
+            "score": 100,
+            "condition": "The three baskets each contain a different complete category without mixing; all objects have settled inside and the robot has returned to its initial posture."
+          }
+        ]
+      },
+      "official_instruction": "Sort the objects by category into the three baskets.",
+      "official_description": "There are three categories of objects and three baskets. The robot needs to group the objects by category and place each category into a separate basket. Any basket can be used for any category, as long as objects of the same category are placed together.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "No category basket is completed."
+        },
+        {
+          "score": 15,
+          "condition": "One basket contains exactly one complete object category, with no objects from other categories, and the gripper is open."
+        },
+        {
+          "score": 40,
+          "condition": "Two baskets each contain exactly one complete category."
+        },
+        {
+          "score": 100,
+          "condition": "All three categories are separated into three baskets, the objects are settled inside the baskets, and the robot returns to origin."
+        }
+      ]
+    },
+    "cover_blocks": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/cover-blocks/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "f107b1ddf6e2a352f63e79b66a4261a00c2dac819f968ee452e7f37b970a9f22",
+      "goal_summary": "First cover the three blocks in left-to-right order, preserving each hidden color identity. Then uncover red, green, and blue in that order. Preserve valid cup orientation and finish at the initial robot posture.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "The covering stage is incomplete."
+          },
+          {
+            "score": 5,
+            "condition": "All blocks have been covered in left-to-right sequence."
+          },
+          {
+            "score": 15,
+            "condition": "After covering all blocks, only red has been uncovered; green and blue remain concealed."
+          },
+          {
+            "score": 30,
+            "condition": "Red then green have been uncovered; blue remains concealed."
+          },
+          {
+            "score": 100,
+            "condition": "All three blocks were covered left-to-right, then revealed in red-green-blue sequence; the cups retain acceptable orientation and the robot has returned to its initial posture."
+          }
+        ]
+      },
+      "official_instruction": "Cover the blocks from left to right, remember their colors, then uncover them in the order: red, green, and blue.",
+      "official_description": "There are three covers and three blocks arranged in a random order. The blocks are red, green, and blue. The robot needs to cover the blocks from left to right, remember the color under each cover, and then uncover the blocks in the order of red, green, and blue.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "No block-covering step is completed."
+        },
+        {
+          "score": 5,
+          "condition": "All three blocks are covered by cups from left to right."
+        },
+        {
+          "score": 15,
+          "condition": "After all blocks are covered, the red block is uncovered first while the green and blue blocks remain covered."
+        },
+        {
+          "score": 30,
+          "condition": "The red and green blocks are uncovered in order while the blue block remains covered."
+        },
+        {
+          "score": 100,
+          "condition": "All three blocks are first covered from left to right, then uncovered in red, green, and blue order; cup orientation remains valid and the robot returns to origin."
+        }
+      ]
+    },
+    "deposit_coin": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/deposit-coin/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "1cb948a0b507360d2e431724e95c331b45b5cb10aafae95b785660857a226715",
+      "goal_summary": "Get the coin through the bank slot into its accepted region, then return the robot to its initial posture. Lifting the coin alone earns only partial credit.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "The coin has not been lifted."
+          },
+          {
+            "score": 20,
+            "condition": "Coin lift reaches at least 8 cm."
+          },
+          {
+            "score": 100,
+            "condition": "The coin bounding box lies within the bank slot acceptance region and the robot has returned to its initial posture."
+          }
+        ]
+      },
+      "official_instruction": "Pick up the coin from the holder and insert it precisely into the coin bank.",
+      "official_description": "There is a coin placed on a holder and a coin bank. The robot needs to pick up the coin and accurately insert it into the slot of the coin bank.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "The coin is not lifted."
+        },
+        {
+          "score": 20,
+          "condition": "The coin is lifted at least 8 cm."
+        },
+        {
+          "score": 100,
+          "condition": "The coin bounding box is inside the coin bank slot region, and the robot returns to origin."
+        }
+      ]
+    },
+    "dlc": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/dlc/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "33176244036e6f36eb1cdb6a20c3f4a1bde18b4da1c65445d01a5fcac76dbc20",
+      "goal_summary": "Identify the letters for RoboDojo and arrange them in spelling order along a straight row. The official page does not publish a scoring table; final acceptance must come from the native environment.",
+      "scoring_documented": false,
+      "source_discrepancy": "No public score or reset criterion is specified. Do not invent one.",
+      "scoring": {
+        "documentation_status": "NOT_DOCUMENTED",
+        "full_score": null,
+        "rubric": []
+      },
+      "official_instruction": "Arrange the letters to spell \"RoboDojo\" in a row.",
+      "official_description": "There are multiple separated letters on a cluttered tabletop with a complex background. The robot needs to identify the letters that form \"RoboDojo\" and arrange them in the correct order in a straight row.",
+      "official_scoring_rows": []
+    },
+    "fasten_screws": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/fasten-screws/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "c8e9bda7a7b677e31d74a0238d1e8ec084aa49333469886206b786f453079c5d",
+      "goal_summary": "Complete all three same-color nut-and-bolt pairs: keep each nut upright, aligned, and threaded to the required depth. Release the fastened objects and return the robot to its initial posture.",
+      "scoring_documented": true,
+      "source_discrepancy": "The overview describes screws entering nuts, but the scoring table and training annotations describe nuts being threaded onto bolts. Ground the actual manipulated part from the current observations and preserve the released Primitive target/axis roles.",
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "No matching nut-bolt pair has been fastened."
+          },
+          {
+            "score": 20,
+            "condition": "One matching nut is upright, axially aligned and threaded to the required depth, with release completed."
+          },
+          {
+            "score": 50,
+            "condition": "Two matching pairs meet the fastening conditions."
+          },
+          {
+            "score": 100,
+            "condition": "All three matching nut-bolt pairs meet the fastening conditions, the gripper is open, and the robot has returned to its initial posture."
+          }
+        ]
+      },
+      "official_instruction": "Insert and tighten each screw into the nut of the same color.",
+      "official_description": "There are three screws and three nuts on the table. The screws and nuts come from five possible colors: red, blue, gray, yellow, and purple. In each episode, three different colors are selected, and the robot needs to match each screw with the nut of the same color, insert it, and tighten it. The screw positions vary within a small range, while the nut positions vary within a larger range. If a handover is needed, the robot can first place the screw in the middle and then let the other arm pick it up and fasten it.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "No nut is fastened onto its matching bolt."
+        },
+        {
+          "score": 20,
+          "condition": "Any one nut is upright, aligned with its matching bolt, rotated onto the bolt to the required depth, and the gripper is open."
+        },
+        {
+          "score": 50,
+          "condition": "Any two matching nut-bolt pairs are fastened correctly."
+        },
+        {
+          "score": 100,
+          "condition": "All three nut-bolt pairs are fastened, the gripper is open, and the robot returns to origin."
+        }
+      ]
+    },
+    "fill_egg_holder": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/fill-egg-holder/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "4d0336bdca0152e8d9822b5d54ce94a84c360f5b502a0e566a0a97555781690a",
+      "goal_summary": "Put all four eggs down inside the holder, close its lid fully, and return the robot to its initial posture. A filled holder with an open lid is incomplete.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "No egg has been placed inside the holder."
+          },
+          {
+            "score": 10,
+            "condition": "One released egg lies inside near the holder bottom."
+          },
+          {
+            "score": 25,
+            "condition": "Two eggs satisfy the placement conditions."
+          },
+          {
+            "score": 40,
+            "condition": "Three eggs satisfy the placement conditions."
+          },
+          {
+            "score": 90,
+            "condition": "All four eggs are placed, while the lid remains incompletely closed."
+          },
+          {
+            "score": 100,
+            "condition": "All four eggs are inside the holder, the lid meets its fully-closed condition, and the robot has returned to its initial posture."
+          }
+        ]
+      },
+      "official_instruction": "Place the four eggs from the basket into the egg holder, then close the lid.",
+      "official_description": "There is a woven basket containing four eggs and an egg holder. The robot needs to pick up the eggs one by one, place all four into the egg holder, and then close the lid.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "No egg is placed into the egg holder."
+        },
+        {
+          "score": 10,
+          "condition": "Any one egg is inside the egg holder and close to the holder bottom, with the gripper open."
+        },
+        {
+          "score": 25,
+          "condition": "Any two eggs are placed correctly into the egg holder."
+        },
+        {
+          "score": 40,
+          "condition": "Any three eggs are placed correctly into the egg holder."
+        },
+        {
+          "score": 90,
+          "condition": "All four eggs are placed in the holder, but the lid is not fully closed yet."
+        },
+        {
+          "score": 100,
+          "condition": "All four eggs are in the holder, the holder lid is correctly and fully closed, and the robot returns to origin."
+        }
+      ]
+    },
+    "fill_pen_holder": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/fill-pen-holder/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "e652d5e143d8ed95f5e034f492aa6ba63213f403083259ac469b351944ad08cf",
+      "goal_summary": "Insert all four pens into the upright holder with the intended tip orientation, then return the robot to its initial posture. Preserve holder support while the peer inserts each pen.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "No pen is inserted correctly."
+          },
+          {
+            "score": 10,
+            "condition": "One pen is inserted with its tip upward while the holder is upright."
+          },
+          {
+            "score": 25,
+            "condition": "Two pens are inserted correctly."
+          },
+          {
+            "score": 40,
+            "condition": "Three pens are inserted correctly."
+          },
+          {
+            "score": 90,
+            "condition": "All four pens are inserted and the holder is upright, but robot return is outstanding."
+          },
+          {
+            "score": 100,
+            "condition": "All four pens are inserted correctly, the holder remains upright, and the robot has returned to its initial posture."
+          }
+        ]
+      },
+      "official_instruction": "Hold the pen holder with one hand, place all pens into it with the other hand, then put it back down.",
+      "official_description": "There is a pen holder and several pens. The robot needs to grasp the pen holder with one hand, use the other hand to place the pens into the holder one by one, and finally put the filled pen holder back on the table.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "No pen is correctly inserted into the pen holder."
+        },
+        {
+          "score": 10,
+          "condition": "Any one pen is correctly inserted tip-up into the upright pen holder."
+        },
+        {
+          "score": 25,
+          "condition": "Any two pens are correctly inserted into the pen holder."
+        },
+        {
+          "score": 40,
+          "condition": "Any three pens are correctly inserted into the pen holder."
+        },
+        {
+          "score": 90,
+          "condition": "All four pens are inserted into the upright pen holder, but the robot has not returned to origin yet."
+        },
+        {
+          "score": 100,
+          "condition": "All four pens are inserted, the pen holder is upright, and the robot returns to origin."
+        }
+      ]
+    },
+    "fold_clothes": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/fold-clothes/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "6b13682017ce48fdf0dfa38981d296f0ce9d4c0e9760fab4ac0a0beafd26b0f9",
+      "goal_summary": "Fold both sleeves inward and fold the lower garment toward the shoulders with the required edge alignment. Finish with the robot at its initial posture.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "The sleeve-fold stage is incomplete."
+          },
+          {
+            "score": 20,
+            "condition": "At release, both sleeves lie inward near the opposite chest landmarks."
+          },
+          {
+            "score": 100,
+            "condition": "Both sleeves fold inward, hem endpoints approach shoulder landmarks in x/y, hem and shoulder lines meet the angular tolerance, and the robot has returned to its initial posture."
+          }
+        ]
+      },
+      "official_instruction": "Fold the clothes neatly.",
+      "official_description": "There is a piece of clothing. The robot needs to fold it neatly.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "The sleeve-fold condition is not reached."
+        },
+        {
+          "score": 20,
+          "condition": "When the gripper opens, both sleeves are folded inward close to the opposite chest points."
+        },
+        {
+          "score": 100,
+          "condition": "Both sleeves are folded inward, the hems are close to the shoulder points in x/y, the hem line is aligned with the shoulder line within the angle threshold, and the robot returns to origin."
+        }
+      ]
+    },
+    "hang_mugs": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/hang-mugs/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "3d34f949477bad3a8e3a7558675304b794c2f81774767bd983a20ba30da5db92",
+      "goal_summary": "Suspend every one of the three mugs on the rack, release them, and return the robot to its initial posture.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "No mug is suspended from the rack."
+          },
+          {
+            "score": 15,
+            "condition": "One mug is suspended from the rack, with release completed."
+          },
+          {
+            "score": 40,
+            "condition": "Two mugs are suspended from the rack."
+          },
+          {
+            "score": 100,
+            "condition": "Each of the three mugs is suspended from the rack and the robot has returned to its initial posture."
+          }
+        ]
+      },
+      "official_instruction": "Hang all the mugs on the mug rack.",
+      "official_description": "There are three mugs and one mug rack. The robot needs to pick up each mug and hang all of them on the rack.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "No mug is hung on the mug rack."
+        },
+        {
+          "score": 15,
+          "condition": "Any one mug is hung on the mug rack and the gripper is open."
+        },
+        {
+          "score": 40,
+          "condition": "Any two mugs are hung on the mug rack."
+        },
+        {
+          "score": 100,
+          "condition": "All three mugs are hung on the rack and the robot returns to origin."
+        }
+      ]
+    },
+    "imitate_sorting_sequence": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/imitate-sorting-sequence/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "bfffbe0745e6e03356a496e4fdee615a1b4f48d476d06084af15afa203bd8fd5",
+      "goal_summary": "Wait until the demonstration arm has finished. Remember its five object-category choices, then place the matching policy objects into the policy basket in the same order without disturbing demonstration objects. Release and return to the initial robot posture.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "The first placement is incomplete, or the policy moves before the demonstration arm finishes."
+          },
+          {
+            "score": 5,
+            "condition": "Only the first requested object has entered the policy basket; later targets remain out, demonstration objects stay in their basket, and release is complete."
+          },
+          {
+            "score": 15,
+            "condition": "The first two targets have been deposited in the demonstrated sequence."
+          },
+          {
+            "score": 30,
+            "condition": "The first three targets have been deposited in the demonstrated sequence."
+          },
+          {
+            "score": 50,
+            "condition": "The first four targets have been deposited in the demonstrated sequence."
+          },
+          {
+            "score": 100,
+            "condition": "All five requested objects were deposited in demonstrated order; demonstration objects remain in their own basket, the gripper is open, and the robot has returned to its initial posture."
+          }
+        ]
+      },
+      "official_instruction": "Observe the object placement order, remember it, then place the corresponding objects into the basket in the same order.",
+      "official_description": "There are five categories of objects, with five objects on each side. The opposite robot places its objects into the basket on the right side in a certain order. The robot needs to observe and remember this sequence, then place its corresponding objects into the basket in the same order. This is a memory-based imitation task.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "The first sequence step is not completed, or the policy robot moves before the opposite robot arm finishes."
+        },
+        {
+          "score": 5,
+          "condition": "The first target object is placed into the policy basket, later target objects are still outside it, all demonstration objects remain in the demo basket, and the gripper is open."
+        },
+        {
+          "score": 15,
+          "condition": "The first two target objects are placed in the correct sequence."
+        },
+        {
+          "score": 30,
+          "condition": "The first three target objects are placed in the correct sequence."
+        },
+        {
+          "score": 50,
+          "condition": "The first four target objects are placed in the correct sequence."
+        },
+        {
+          "score": 100,
+          "condition": "All five target objects are placed in sequence, all demonstration objects remain in the demo basket, the gripper is open, and the robot returns to origin."
+        }
+      ]
+    },
+    "insert_key": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/insert-key/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "baa9879cbe8c3159a7d75786a0b1bbd6ec93c6d9eccaa57defc8eb4c77cbe6db",
+      "goal_summary": "Insert the key with adequate depth and alignment, keep its required upright orientation, and turn it after insertion. A grasp or lift does not establish insertion or turning.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "The key has not been lifted."
+          },
+          {
+            "score": 15,
+            "condition": "Key lift reaches at least 5 cm."
+          },
+          {
+            "score": 100,
+            "condition": "The upright key reaches the required insertion depth and x/y alignment, then completes the required turn after insertion."
+          }
+        ]
+      },
+      "official_instruction": "Pick up the key, hand it over to the other hand, insert it into the keyhole, then turn it.",
+      "official_description": "There is a key and a keyhole on the table. The robot needs to pick up the key, hand it over to the other hand for pose adjustment, insert it accurately into the keyhole, and then turn it.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "The key is not lifted."
+        },
+        {
+          "score": 15,
+          "condition": "The key is lifted at least 5 cm."
+        },
+        {
+          "score": 100,
+          "condition": "The key is inserted deep enough into the slot, aligned closely in x/y, kept upright, and successfully turned after insertion."
+        }
+      ]
+    },
+    "insert_tubes": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/insert-tubes/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "6c3933d5d3906b2e59f2924a32c749f5ef022ef41e69abad8125995383090e1b",
+      "goal_summary": "Seat all three tubes upright in rack slots to the required depth, release them, and return the robot to its initial posture.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "No tube is seated in a rack slot."
+          },
+          {
+            "score": 20,
+            "condition": "One released tube is upright and seated in a slot to the required depth."
+          },
+          {
+            "score": 40,
+            "condition": "Two tubes meet the insertion conditions."
+          },
+          {
+            "score": 100,
+            "condition": "All three tubes meet the insertion conditions and the robot has returned to its initial posture."
+          }
+        ]
+      },
+      "official_instruction": "Insert the three tubes into the rack one by one.",
+      "official_description": "There is a tube rack and three tubes. The robot needs to pick up each tube in sequence and insert all tubes into the rack.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "No tube is inserted into a slot."
+        },
+        {
+          "score": 20,
+          "condition": "Any one tube is inside the slot, inserted to the required depth, upright, and the gripper is open."
+        },
+        {
+          "score": 40,
+          "condition": "Any two tubes are inserted correctly."
+        },
+        {
+          "score": 100,
+          "condition": "All three tubes are inserted correctly and the robot returns to origin."
+        }
+      ]
+    },
+    "make_kong": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/make-kong/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "86775db1ad6afd3f27c5b61433840287c66e9d57762496b67287f2e5f38f3295",
+      "goal_summary": "Wait for and remember the opponent discard. Push down the three matching tiles while preserving the upright nonmatching tiles, then acquire and place the target tile in the required position. Release it and respect the opponent-motion restriction.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "The required kong configuration is incomplete."
+          },
+          {
+            "score": 100,
+            "condition": "The three matching tiles lie pushed down while other tiles stay upright on the table; the target tile is correctly acquired and deposited, the gripper is open, and no forbidden policy motion has occurred."
+          }
+        ]
+      },
+      "official_instruction": "Wait for the opponent to discard a tile, then declare a kong with the matching tiles.",
+      "official_description": "There is a Mahjong setup. The opponent first pushes out a tile. The robot needs to observe the discarded tile, identify the matching tiles on its side, and perform a valid kong action. The setup guarantees that a kong is possible.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "The kong declaration state is not completed."
+        },
+        {
+          "score": 100,
+          "condition": "The three matching Mahjong tiles are pushed down, the non-matching tiles remain upright on the table, the target tile is correctly grasped and placed at the required position, the gripper is open, and no invalid robot motion is detected."
+        }
+      ]
+    },
+    "make_toast": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/make-toast/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "ff3cf1e7413360f51b03f7bc1af3e8f906cf974009805d2957c9d3cedf73339c",
+      "goal_summary": "Put one suitably oriented bread slice into each toaster slot, leaving exactly two on the shelf. Push the toaster control down and return the robot to its initial posture.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "Neither toaster slot contains a bread slice."
+          },
+          {
+            "score": 25,
+            "condition": "One slot contains bread and every bread axis meets the orientation condition."
+          },
+          {
+            "score": 50,
+            "condition": "Both slots contain bread and every bread axis meets the orientation condition."
+          },
+          {
+            "score": 100,
+            "condition": "Both toaster slots contain correctly oriented bread, precisely two slices remain on the shelf, the toaster control is down, and the robot has returned to its initial posture."
+          }
+        ]
+      },
+      "official_instruction": "Pick up two slices of bread, place them into the toaster, and press the lever down.",
+      "official_description": "There is a basket containing multiple slices of bread and a toaster. The robot needs to pick up two slices one by one, place them into the toaster, and then press the lever down to start toasting.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "No bread slice is inserted into a toaster slot."
+        },
+        {
+          "score": 25,
+          "condition": "One bread slice is inserted into a toaster slot and all bread axes satisfy the required orientation."
+        },
+        {
+          "score": 50,
+          "condition": "Two bread slices are inserted into the toaster slots and all bread axes satisfy the required orientation."
+        },
+        {
+          "score": 100,
+          "condition": "Both toaster slots are filled, exactly two bread slices remain on the shelf, the toaster control is pressed down, and the robot returns to origin."
+        }
+      ]
+    },
+    "match_and_pick_from_conveyor": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/match-and-pick-from-conveyor/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "f3265ea859c28836fd8286f270dc184745755a864b40ba3cf31b5cb8fdbc25dc",
+      "goal_summary": "Remember the first conveyor object and later lift the matching instance sufficiently high. Do not substitute a different object merely because it is reachable.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "The matching target has not reached the required lift height."
+          },
+          {
+            "score": 100,
+            "condition": "The episode-specific matching object is raised by at least 10 cm."
+          }
+        ]
+      },
+      "official_instruction": "Remember the first object on the conveyor, then pick the matching object when it appears again.",
+      "official_description": "An object first appears on the conveyor and is carried away. The robot needs to remember this object, observe the following objects on the conveyor, and pick the one that matches the first object.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "The matching target object is not lifted high enough."
+        },
+        {
+          "score": 100,
+          "condition": "The matching target object is lifted at least 10 cm."
+        }
+      ]
+    },
+    "organize_table": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/organize-table/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "4b73b5501fbfdc095c155754fc2d868ea93bcd95c5f18407b0cee052d2c1bc25",
+      "goal_summary": "Place the mouse on its pad, the keyboard inside its frame, the figurine on its stand, and the clock on the drawer. The documented full-score condition covers these four placements plus returning to the initial robot posture.",
+      "scoring_documented": true,
+      "source_discrepancy": "The overview also asks for opening the drawer and storing miscellaneous objects, while the full-score table names only the four primary placements. Keep the complete live task instruction, and do not treat the scoring summary as permission to drop remaining requested work.",
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "None of the four scored target objects is correctly positioned."
+          },
+          {
+            "score": 25,
+            "condition": "One of mouse-on-pad, keyboard-in-frame, figurine-on-stand or clock-on-drawer is correct, with release completed."
+          },
+          {
+            "score": 50,
+            "condition": "Two of the four scored targets are correctly positioned."
+          },
+          {
+            "score": 75,
+            "condition": "Three of the four scored targets are correctly positioned."
+          },
+          {
+            "score": 100,
+            "condition": "Mouse, keyboard, figurine and clock all meet their specified placement relations, and the robot has returned to its initial posture."
+          }
+        ]
+      },
+      "official_instruction": "Place the mouse on the mouse pad, push the keyboard into the frame, put the figurine on the stand, place the alarm clock on the drawer, then open the drawer and put all remaining miscellaneous items inside.",
+      "official_description": "There are a computer, a keyboard, a mouse, an alarm clock, a cartoon figurine, three miscellaneous items, and a drawer. The robot needs to organize the table by placing the mouse on the mouse pad, pushing the keyboard into the frame, putting the figurine on the stand, placing the alarm clock on top of the drawer, opening the drawer, and putting all remaining miscellaneous items into it.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "No target item is organized correctly."
+        },
+        {
+          "score": 25,
+          "condition": "Any one target item is organized correctly: mouse on mouse pad, keyboard in the frame, figurine on its stand, or alarm clock on the drawer, with the gripper open."
+        },
+        {
+          "score": 50,
+          "condition": "Any two target items are organized correctly."
+        },
+        {
+          "score": 75,
+          "condition": "Any three target items are organized correctly."
+        },
+        {
+          "score": 100,
+          "condition": "All four target items are organized correctly and the robot returns to origin."
+        }
+      ]
+    },
+    "pack_objects_into_box": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/pack-objects-into-box/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "b89729c4175cbdae1e1e63f832bfaa52e8ebc0e7e23f01b47914e38199338013",
+      "goal_summary": "Put all four objects in the box with each front facing left; keep the box correctly aligned and return the robot to its initial posture.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "No object satisfies the box-placement conditions."
+          },
+          {
+            "score": 10,
+            "condition": "One released object is inside the aligned box with its front facing left."
+          },
+          {
+            "score": 25,
+            "condition": "Two objects satisfy the box-placement conditions."
+          },
+          {
+            "score": 50,
+            "condition": "Three objects satisfy the box-placement conditions."
+          },
+          {
+            "score": 100,
+            "condition": "All four objects lie inside the correctly aligned box with their fronts facing left, and the robot has returned to its initial posture."
+          }
+        ]
+      },
+      "official_instruction": "Place all the objects into the box with their front sides facing left.",
+      "official_description": "There are several objects on the table and a box. The robot needs to pick up all the objects, place them into the box, and ensure that each object is oriented with its front side facing left.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "No object is placed correctly into the box."
+        },
+        {
+          "score": 10,
+          "condition": "Any one object is inside the box with its front side facing left, the box is aligned, and the gripper is open."
+        },
+        {
+          "score": 25,
+          "condition": "Any two objects are placed correctly into the box."
+        },
+        {
+          "score": 50,
+          "condition": "Any three objects are placed correctly into the box."
+        },
+        {
+          "score": 100,
+          "condition": "All four objects are placed in the aligned box with correct facing direction, and the robot returns to origin."
+        }
+      ]
+    },
+    "play_Xylophone": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/play-xylophone/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "ecc36eb395df9186c8189ba25f4a70e55ba5a01cea9076217a75f9dfc4b620b7",
+      "goal_summary": "Use the mallet tip to hit each key in left-to-right order. Each impact requires a subsequent rebound of at least 2.5 cm; sustained contact is not a new strike.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "The complete ordered strike sequence has not been achieved."
+          },
+          {
+            "score": 100,
+            "condition": "The mallet tip contacts every key from left to right and rises at least 0.025 m after each impact."
+          }
+        ]
+      },
+      "official_instruction": "Pick up the mallet and strike all xylophone keys from left to right.",
+      "official_description": "There is a xylophone and a mallet. The robot needs to pick up the mallet with one hand and strike all the xylophone keys from left to right.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "The full left-to-right strike sequence is not completed."
+        },
+        {
+          "score": 100,
+          "condition": "The mallet tip hits all xylophone keys from left to right, and after each hit the mallet is lifted by at least 0.025 m."
+        }
+      ]
+    },
+    "play_stacking_toy": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/play-stacking-toy/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "5c8c4ecb2943575ec87e5aab06e340465b7b16adbdf7bfc739888ca243a33afd",
+      "goal_summary": "Complete every peg group: four, three, two, and one matching pieces respectively. Align each piece with its matching peg and seat it into the base, then return the robot to its initial posture.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "No peg group is finished."
+          },
+          {
+            "score": 10,
+            "condition": "One group is correctly matched to its peg and seated in the base, with release completed."
+          },
+          {
+            "score": 30,
+            "condition": "Two peg groups meet the completion conditions."
+          },
+          {
+            "score": 60,
+            "condition": "Three peg groups meet the completion conditions."
+          },
+          {
+            "score": 100,
+            "condition": "All four peg groups meet their matching and seating conditions, and the robot has returned to its initial posture."
+          }
+        ]
+      },
+      "official_instruction": "Place all stacking toy pieces onto the correct pegs.",
+      "official_description": "There is a stacking toy with four pegs and four types of pieces. The numbers of pieces in the four types are 4, 3, 2, and 1, and each peg matches one type. The robot needs to place all pieces onto their corresponding pegs correctly.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "No peg group is completed."
+        },
+        {
+          "score": 10,
+          "condition": "One peg group is completed with its pieces aligned on the correct peg and inserted into the base, with the gripper open."
+        },
+        {
+          "score": 30,
+          "condition": "Two peg groups are completed."
+        },
+        {
+          "score": 60,
+          "condition": "Three peg groups are completed."
+        },
+        {
+          "score": 100,
+          "condition": "All four peg groups are completed and the robot returns to origin."
+        }
+      ]
+    },
+    "play_tic_tac_toe": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/play-tic-tac-toe/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "6947b588511569ed701f447223238aafb5a092e033a968a9e0a300ae8bcc0eb7",
+      "goal_summary": "Take turns as the first player and place all five policy pieces onto board cells at the proper height, releasing after placement. Do not move while the opponent arm is moving; the described objective is board filling.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "No policy piece reaches a board cell, or policy motion overlaps opponent-arm motion."
+          },
+          {
+            "score": 10,
+            "condition": "One policy piece rests in a board cell, with release completed."
+          },
+          {
+            "score": 30,
+            "condition": "Two policy pieces rest in board cells."
+          },
+          {
+            "score": 50,
+            "condition": "Three policy pieces rest in board cells."
+          },
+          {
+            "score": 75,
+            "condition": "Four policy pieces rest in board cells."
+          },
+          {
+            "score": 100,
+            "condition": "All five policy pieces occupy board cells at the required height and the gripper is open. The prohibition on moving during the opponent turn still applies."
+          }
+        ]
+      },
+      "official_instruction": "Play tic-tac-toe as the first player and fill the board with the opponent.",
+      "official_description": "There is a 3-by-3 tic-tac-toe board. The robot plays as the first player, while the opponent follows a random strategy. The robot and the opponent take turns placing their marks until the board is filled.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "No player piece reaches a board cell, or the policy robot moves while the opponent robot arm is moving."
+        },
+        {
+          "score": 10,
+          "condition": "Any one player piece is placed on a board cell and the gripper is open."
+        },
+        {
+          "score": 30,
+          "condition": "Any two player pieces are placed on board cells."
+        },
+        {
+          "score": 50,
+          "condition": "Any three player pieces are placed on board cells."
+        },
+        {
+          "score": 75,
+          "condition": "Any four player pieces are placed on board cells."
+        },
+        {
+          "score": 100,
+          "condition": "All five player pieces are on board cells at the correct height and the gripper is open."
+        }
+      ]
+    },
+    "plug_in_charger": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/plug-in-charger/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "c9207825687d31262d226caf3d8e28d2d8c20ff8c85f8ddcd843de4ed0217a76",
+      "goal_summary": "Seat the charger upright in the socket at the required depth, then return the robot to its initial posture.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "The charger has not achieved complete insertion."
+          },
+          {
+            "score": 100,
+            "condition": "The charger sits upright inside the socket to the required depth, and the robot has returned to its initial posture."
+          }
+        ]
+      },
+      "official_instruction": "Plug the charger into the power strip.",
+      "official_description": "There is a charger plug and a power strip. The robot needs to pick up the charger plug and insert it into the power strip.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "The charger is not fully plugged into the socket."
+        },
+        {
+          "score": 100,
+          "condition": "The charger is inside the socket, inserted to the required depth, upright, and the robot returns to origin."
+        }
+      ]
+    },
+    "pour_balls_into_vase": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/pour-balls-into-vase/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "1187dfa8a39e5f98aa2439205fadcfe61d325e4b44e467331d23d203f875b527",
+      "goal_summary": "Transfer all seven balls into the vase, restore the cup to an upright pose, and return the robot to its initial posture.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "At least one ball remains outside the vase."
+          },
+          {
+            "score": 100,
+            "condition": "All seven balls lie inside the vase, the pouring cup is upright, and the robot has returned to its initial posture."
+          }
+        ]
+      },
+      "official_instruction": "Pour all the balls from the cup into the vase.",
+      "official_description": "There is a cup containing many small balls and a vase. The robot needs to pick up the cup and pour all the balls into the vase.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "Not all balls are transferred into the vase."
+        },
+        {
+          "score": 100,
+          "condition": "All seven balls are inside the vase, the cup is upright, and the robot returns to origin."
+        }
+      ]
+    },
+    "pour_liquid_into_cup": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/pour-liquid-into-cup/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "ec05902ce8a58582f6a219e1e85c49aaecc978267a1266e4d8d01a12ff6413c6",
+      "goal_summary": "Transfer the required liquid amount into the cup and restore the bottle to an upright pose. Tilt or pouring motion alone does not establish enough liquid transfer.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "The required liquid transfer is incomplete."
+          },
+          {
+            "score": 100,
+            "condition": "The receiving cup contains the required liquid quantity and the pouring bottle is upright."
+          }
+        ]
+      },
+      "official_instruction": "Pour the liquid from the bottle into the cup.",
+      "official_description": "There is a bottle containing liquid and a cup. The robot needs to pick up the bottle and pour the liquid into the cup.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "The liquid is not successfully poured into the cup."
+        },
+        {
+          "score": 100,
+          "condition": "The cup contains the required amount of liquid and the bottle is upright."
+        }
+      ]
+    },
+    "press_by_number": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/press-by-number/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "dee3d81dc92bbb59f31dd16e11abd155490b9d2e11e6df34751082235d627b11",
+      "goal_summary": "Read and retain both number-card values, complete exactly the required presses for each red button, and obey the native confirmation protocol. The scoring table specifies a blue confirmation after each red-button group, then a return to the initial posture.",
+      "scoring_documented": true,
+      "source_discrepancy": "The overview describes a single final confirmation and says it terminates the task; the score table instead specifies two confirmations. Preserve this source discrepancy. Do not learn a universal confirmation count from a historical route; use the current native task contract and observations.",
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "The required exact counts or confirmation order is violated or unfinished."
+          },
+          {
+            "score": 100,
+            "condition": "Press button 0 exactly num0 times, then blue confirm; press button 1 exactly num1 times, then blue confirm again; finally return the robot to its initial posture."
+          }
+        ]
+      },
+      "official_instruction": "Press the two red buttons the required number of times according to the number cards, then press the blue button to confirm.",
+      "official_description": "There are two number cards, two red buttons, and one blue confirmation button. The robot needs to read the numbers, press each red button the corresponding number of times, and then press the blue button to confirm. Pressing the blue button ends the task immediately.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "The required press counts or confirm sequence is not completed exactly."
+        },
+        {
+          "score": 100,
+          "condition": "Button `0` is pressed exactly the number shown by `num0`, the blue confirm button is pressed, button `1` is pressed exactly the number shown by `num1`, the blue confirm button is pressed again, and the robot returns to origin."
+        }
+      ]
+    },
+    "push_T": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/push-t/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "6b70d7e54c0dec9e5618cfb89b512d33e70b954b81408ddb0e887f057d7a7146",
+      "goal_summary": "Slide the T piece onto the gray target with both position and orientation aligned. Keep it below the permitted lift height throughout, then return the robot to its initial posture.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "The target pose, robot return or no-lifting requirement is unmet."
+          },
+          {
+            "score": 100,
+            "condition": "The T block meets target x/y and orientation tolerances, the robot has returned to its initial posture, and block height never exceeded the no-lifting limit."
+          }
+        ]
+      },
+      "official_instruction": "Push the T-shaped block to align it precisely with the gray T-shaped pad.",
+      "official_description": "There is a thin gray T-shaped pad and a T-shaped block. The robot needs to push the T-shaped block until it is precisely aligned with and fitted onto the gray pad.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "The target pose, reset, or no-lift condition is not satisfied."
+        },
+        {
+          "score": 100,
+          "condition": "The T-shaped block is within the target xy threshold, its orientation matches the target, the robot returns to origin, and the block is never lifted above the allowed height."
+        }
+      ]
+    },
+    "put_bottles_into_dustbin": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/put-bottles-into-dustbin/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "91195c7e65e84da9059425e24ff6394cdf13ce0b8a340abb46337e0ea6d195c9",
+      "goal_summary": "Put all four original bottles inside the dustbin and return the robot to its initial posture. Right-side bottles in the documented shifted layout use a handover before disposal.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "No bottle has entered the bin."
+          },
+          {
+            "score": 10,
+            "condition": "One released bottle is inside the bin."
+          },
+          {
+            "score": 25,
+            "condition": "Two bottles are inside the bin."
+          },
+          {
+            "score": 40,
+            "condition": "Three bottles are inside the bin."
+          },
+          {
+            "score": 100,
+            "condition": "All four bottles lie inside the bin and the robot has returned to its initial posture."
+          }
+        ]
+      },
+      "official_instruction": "Pick up the bottles and throw them into the dustbin, using handover when needed.",
+      "official_description": "There are four bottles on the table, and they may be either standing or lying down. A dustbin is placed beside the table. The robot needs to pick up the bottles and throw them into the dustbin. Because of the shifted table layout, bottles on the right side require a handover between the two hands before being discarded.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "No bottle is placed into the dustbin."
+        },
+        {
+          "score": 10,
+          "condition": "Any one bottle is inside the dustbin, and the gripper is open."
+        },
+        {
+          "score": 25,
+          "condition": "Any two bottles are inside the dustbin."
+        },
+        {
+          "score": 40,
+          "condition": "Any three bottles are inside the dustbin."
+        },
+        {
+          "score": 100,
+          "condition": "All four bottles are inside the dustbin and the robot returns to origin."
+        }
+      ]
+    },
+    "sort_nesting_dolls_by_size": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/sort-nesting-dolls-by-size/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "6ad7a232a38475b915356944285d2e88b676929b3a6c88aabd43520e600166b1",
+      "goal_summary": "Arrange all five dolls upright on one horizontal straight line, increasing in size from left to right, then return the robot to its initial posture.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "The required ascending-size arrangement is incomplete."
+          },
+          {
+            "score": 100,
+            "condition": "All five dolls stand upright on one horizontal straight row in smallest-to-largest left-to-right order, and the robot has returned to its initial posture."
+          }
+        ]
+      },
+      "official_instruction": "Arrange the five nesting dolls in a row from left to right, from smallest to largest.",
+      "official_description": "There are five nesting dolls of different sizes on the table. The robot needs to sort them by size and arrange them in a straight row from left to right, from smallest to largest.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "The dolls are not arranged in the required size order."
+        },
+        {
+          "score": 100,
+          "condition": "All five nesting dolls stand in a one horizontal straight row, are ordered from left to right from smallest to largest, and the robot returns to origin."
+        }
+      ]
+    },
+    "stack_blocks": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/stack-blocks/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "4597d8b49b380fa8711e8d6417b59d71b59381dbc920ce37ec98d45035c61887",
+      "goal_summary": "Build one stable stack containing all three textured blocks, then return the robot to its initial posture. A two-block stack is only partial progress.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "A two-block stack has not been established."
+          },
+          {
+            "score": 15,
+            "condition": "Two of the three blocks form a stack, with release completed."
+          },
+          {
+            "score": 100,
+            "condition": "All three blocks form one stack and the robot has returned to its initial posture."
+          }
+        ]
+      },
+      "official_instruction": "Stack the three blocks with different textures.",
+      "official_description": "There are three blocks with different textures on the table. The robot needs to pick them up and stack them into a stable pile.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "No two-block stack is completed."
+        },
+        {
+          "score": 15,
+          "condition": "Any two of the three blocks are stacked, and the gripper is open."
+        },
+        {
+          "score": 100,
+          "condition": "All three blocks are stacked together and the robot returns to origin."
+        }
+      ]
+    },
+    "stack_bowls": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/stack-bowls/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "c6f7589be35ed7ee5d640619238d0659d3f8a38a09dc9c82a79faea7a18f128e",
+      "goal_summary": "Form one stack of all three bowls. Keep every bowl upright and the lowest bowl stably supported on the table, then return the robot to its initial posture. A released two-bowl stack earns only partial credit.",
+      "scoring_documented": true,
+      "source_discrepancy": "The central-table bowl is the base in the training routes, not a mandatory coordinate in the official goal. This RoboDojo task has three bowls; the BiCoord task with the same name has four and belongs to a separate Memory corpus.",
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "A valid two-bowl stack has not been established."
+          },
+          {
+            "score": 15,
+            "condition": "Two bowls form an upright stack, with release completed."
+          },
+          {
+            "score": 100,
+            "condition": "All three bowls form one upright stack; the lowest bowl is stably supported directly on the table, and the robot has returned to its initial posture."
+          }
+        ]
+      },
+      "official_instruction": "Stack the three bowls together.",
+      "official_description": "There are three bowls. The robot needs to stack all the bowls together.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "No two bowls are stacked correctly."
+        },
+        {
+          "score": 15,
+          "condition": "Any two bowls are stacked upright and the gripper is open."
+        },
+        {
+          "score": 100,
+          "condition": "All three bowls are stacked together, all bowls are upright, the bottom bowl is strictly and stably placed on the table, and the robot returns to origin."
+        }
+      ]
+    },
+    "store_laptop_and_headphones": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/store-laptop-and-headphones/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "f39a4a3863df6ddef581b61a768ff628aa3c7c698dc85f00834e88c4a596c4f4",
+      "goal_summary": "Support the headphones correctly on their stand and close the laptop before seating it vertically in its rack. Satisfy the alignment requirements for both objects and return the robot to its initial posture.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "Neither object satisfies its storage conditions."
+          },
+          {
+            "score": 20,
+            "condition": "Released headphones have their headband bridge close to and aligned with the stand cradle."
+          },
+          {
+            "score": 80,
+            "condition": "Headphones meet the stand condition; the closed laptop is vertically seated in its rack within the accepted range."
+          },
+          {
+            "score": 100,
+            "condition": "Both objects satisfy their storage conditions, including headset alignment and closed laptop seating, and the robot has returned to its initial posture."
+          }
+        ]
+      },
+      "official_instruction": "Hang the headphones on the headphone stand, close the laptop, then place it into the vertical laptop stand.",
+      "official_description": "There is an open laptop on a laptop stand, a vertical laptop stand, a pair of headphones, and a headphone stand. The laptop opening angle is random but greater than 30 degrees. The robot needs to first hang the headphones on the headphone stand, then close the laptop, pick it up from the stand, and insert it into the vertical laptop stand.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "Neither the headphones nor the laptop is stored correctly."
+        },
+        {
+          "score": 20,
+          "condition": "The headphones are placed on the stand: the headband bridge is close to the support cradle and aligned, with the gripper open."
+        },
+        {
+          "score": 80,
+          "condition": "The headphones are correctly placed on the stand, and the laptop is closed, vertically inserted into the laptop rack, and within the required range."
+        },
+        {
+          "score": 100,
+          "condition": "Both the headphones and laptop conditions are satisfied and the robot returns to origin."
+        }
+      ]
+    },
+    "swap_T": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/swap-t/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "1f0ba3aee38a51435a5fdbf902cb3eddf11d169114a0e1a6402948ed5e381bb4",
+      "goal_summary": "Exchange the two T pieces while preserving their identities: each must match the other piece's original location and orientation. Return the robot to its initial posture.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "The two blocks have not exchanged positions with the required pose accuracy."
+          },
+          {
+            "score": 100,
+            "condition": "Each T block occupies the other block's original x/y position with the corresponding target orientation, and the robot has returned to its initial posture."
+          }
+        ]
+      },
+      "official_instruction": "Pick up the two T-shaped blocks, swap their positions, and place them back with the correct orientations.",
+      "official_description": "There are two T-shaped blocks on the table. The robot needs to grasp them with both hands, swap their positions, and place them back so that each block matches the original pose of the other one, including both position and orientation. This is a memory-based task.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "The two T blocks are not swapped with the required pose accuracy."
+        },
+        {
+          "score": 100,
+          "condition": "The two T-shaped blocks swap their original xy positions, their orientations match the swapped targets, and the robot returns to origin."
+        }
+      ]
+    },
+    "swap_blocks": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/swap-blocks/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "ae0a601aee7845ca4e33f3c55aea0b29750cd8939c9933be9f39d1a9b5e7792b",
+      "goal_summary": "Use the initially empty mat to exchange the two blocks through three moves. Press the button once after each move, preserve original block-to-mat identity, and return the robot to its initial posture.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "The swapping sequence or a required post-move button press is missing."
+          },
+          {
+            "score": 100,
+            "condition": "Use the spare mat to exchange the two target blocks in three moves, pressing the button once after each move; finish on the swapped original mats and return the robot to its initial posture."
+          }
+        ]
+      },
+      "official_instruction": "Swap the two blocks using the empty mat, pressing the button after each move.",
+      "official_description": "There are three mats, two blocks placed on two of the mats, and one button. The robot needs to swap the positions of the two blocks by using the empty mat as a temporary place. After each move, the robot must press the button.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "The swap sequence is not completed, or the button is not pressed after each move."
+        },
+        {
+          "score": 100,
+          "condition": "The two target blocks are swapped using the empty mat, the button is pressed once after each of the three moves, the blocks finish on each other's original mats, and the robot returns to origin."
+        }
+      ]
+    },
+    "sweep_blocks": {
+      "url": "https://robodojo-benchmark.com/doc/sim-tasks/sweep-blocks/",
+      "retrieved_date": "2026-10-28",
+      "page_sha256": "44d4cbb56efc5886975743f4b33e4af17968269150973d521d9c7fb9bc97bde7",
+      "goal_summary": "Sweep every block into the dustpan with the pan upright and stably on the table, positioned left of the broom. Return the robot to its initial posture after collection.",
+      "scoring_documented": true,
+      "source_discrepancy": null,
+      "scoring": {
+        "documentation_status": "DOCUMENTED",
+        "full_score": 100,
+        "rubric": [
+          {
+            "score": 0,
+            "condition": "The block collection into the dustpan is incomplete."
+          },
+          {
+            "score": 100,
+            "condition": "All blocks are contained in the dustpan; the dustpan is upright, stable on the table and left of the broom, and the robot has returned to its initial posture."
+          }
+        ]
+      },
+      "official_instruction": "Pick up the broom, hand it over to the right hand, then use the dustpan to sweep the blocks.",
+      "official_description": "There is a broom and a dustpan on the left side, and the blocks are on the right side. The robot needs to pick up the broom, hand it over to the right hand, grasp the dustpan with the left hand, and sweep the blocks into the dustpan.",
+      "official_scoring_rows": [
+        {
+          "score": 0,
+          "condition": "The blocks are not fully swept into the dustpan."
+        },
+        {
+          "score": 100,
+          "condition": "The dustpan is positioned left of the broom, stably placed upright on the table, all blocks are inside the dustpan, and the robot returns to origin."
+        }
+      ]
+    }
+  }
+}

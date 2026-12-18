@@ -1,0 +1,460 @@
+{
+  "task": "stack_bowls",
+  "source_episode": 1,
+  "split": "train",
+  "instruction": "Stack the three bowls together.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__stack_bowls__arx_x5__1.annotation.json",
+  "source_annotation_sha256": "48dce8ea8a1c95d7764926e601ff611434e6df4dafbbafbf4c24391b45676c2f",
+  "skills": [
+    {
+      "skill_name": "arrange_objects",
+      "start_frame": 0,
+      "end_frame": 336,
+      "arguments": {
+        "objects": "all bowls on the table",
+        "relation": "into one nested stack"
+      },
+      "instruction": "Arrange all bowls on the table into one nested stack."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 337,
+      "end_frame": 365,
+      "arguments": {},
+      "instruction": ""
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "stack_bowls",
+      "episode": 1,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        55
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          93
+        ],
+        "right": [
+          0,
+          55
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 93,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 55,
+          "arguments": {
+            "target": "a bowl",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a bowl"
+        }
+      },
+      "instruction": "Grasp a bowl with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a bowl"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__stack_bowls__arx_x5__1.annotation.json",
+      "annotation_sha256": "48dce8ea8a1c95d7764926e601ff611434e6df4dafbbafbf4c24391b45676c2f",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__stack_bowls__arx_x5__1.annotation.json",
+      "source_annotation_sha256": "48dce8ea8a1c95d7764926e601ff611434e6df4dafbbafbf4c24391b45676c2f",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "a bowl"
+        }
+      }
+    },
+    {
+      "task": "stack_bowls",
+      "episode": 1,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        56,
+        93
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          93
+        ],
+        "right": [
+          56,
+          93
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 93,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 56,
+          "end_frame": 93,
+          "arguments": {
+            "placement_relation": "in the middle of the table",
+            "target": "the bowl",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Place",
+          "object": "the bowl",
+          "reference": "in the middle of the table"
+        }
+      },
+      "instruction": "Place the bowl in the middle of the table with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Place",
+          "object": "the bowl",
+          "reference": "in the middle of the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__stack_bowls__arx_x5__1.annotation.json",
+      "annotation_sha256": "48dce8ea8a1c95d7764926e601ff611434e6df4dafbbafbf4c24391b45676c2f",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__stack_bowls__arx_x5__1.annotation.json",
+      "source_annotation_sha256": "48dce8ea8a1c95d7764926e601ff611434e6df4dafbbafbf4c24391b45676c2f",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Place",
+          "object": "the bowl",
+          "reference": "in the middle of the table"
+        }
+      }
+    },
+    {
+      "task": "stack_bowls",
+      "episode": 1,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        94,
+        167
+      ],
+      "source_segments": {
+        "left": [
+          94,
+          167
+        ],
+        "right": [
+          94,
+          167
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 94,
+          "end_frame": 167,
+          "arguments": {
+            "target": "another uncaught bowl",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 94,
+          "end_frame": 167,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "another uncaught bowl"
+        }
+      },
+      "instruction": "Grasp another uncaught bowl with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "another uncaught bowl"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__stack_bowls__arx_x5__1.annotation.json",
+      "annotation_sha256": "48dce8ea8a1c95d7764926e601ff611434e6df4dafbbafbf4c24391b45676c2f",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__stack_bowls__arx_x5__1.annotation.json",
+      "source_annotation_sha256": "48dce8ea8a1c95d7764926e601ff611434e6df4dafbbafbf4c24391b45676c2f",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "another uncaught bowl"
+        }
+      }
+    },
+    {
+      "task": "stack_bowls",
+      "episode": 1,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        168,
+        232
+      ],
+      "source_segments": {
+        "left": [
+          168,
+          232
+        ],
+        "right": [
+          168,
+          365
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 168,
+          "end_frame": 232,
+          "arguments": {
+            "placement_relation": "on top of the first bowl in the middle of the table",
+            "target": "the bowl",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 168,
+          "end_frame": 365,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the bowl",
+          "reference": "on top of the first bowl in the middle of the table"
+        }
+      },
+      "instruction": "Precisely place the bowl on top of the first bowl in the middle of the table with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the bowl",
+          "reference": "on top of the first bowl in the middle of the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__stack_bowls__arx_x5__1.annotation.json",
+      "annotation_sha256": "48dce8ea8a1c95d7764926e601ff611434e6df4dafbbafbf4c24391b45676c2f",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__stack_bowls__arx_x5__1.annotation.json",
+      "source_annotation_sha256": "48dce8ea8a1c95d7764926e601ff611434e6df4dafbbafbf4c24391b45676c2f",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the bowl",
+          "reference": "on top of the first bowl in the middle of the table"
+        }
+      }
+    },
+    {
+      "task": "stack_bowls",
+      "episode": 1,
+      "split": "train",
+      "card": 5,
+      "interval": [
+        233,
+        294
+      ],
+      "source_segments": {
+        "left": [
+          233,
+          294
+        ],
+        "right": [
+          168,
+          365
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 233,
+          "end_frame": 294,
+          "arguments": {
+            "target": "the last uncaught bowl",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 168,
+          "end_frame": 365,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the last uncaught bowl"
+        }
+      },
+      "instruction": "Grasp the last uncaught bowl with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the last uncaught bowl"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__stack_bowls__arx_x5__1.annotation.json",
+      "annotation_sha256": "48dce8ea8a1c95d7764926e601ff611434e6df4dafbbafbf4c24391b45676c2f",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__stack_bowls__arx_x5__1.annotation.json",
+      "source_annotation_sha256": "48dce8ea8a1c95d7764926e601ff611434e6df4dafbbafbf4c24391b45676c2f",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the last uncaught bowl"
+        }
+      }
+    },
+    {
+      "task": "stack_bowls",
+      "episode": 1,
+      "split": "train",
+      "card": 6,
+      "interval": [
+        295,
+        336
+      ],
+      "source_segments": {
+        "left": [
+          295,
+          336
+        ],
+        "right": [
+          168,
+          365
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 295,
+          "end_frame": 336,
+          "arguments": {
+            "placement_relation": "on top of the stack in the middle of the table",
+            "target": "the bowl",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 168,
+          "end_frame": 365,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the bowl",
+          "reference": "on top of the stack in the middle of the table"
+        }
+      },
+      "instruction": "Precisely place the bowl on top of the stack in the middle of the table with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the bowl",
+          "reference": "on top of the stack in the middle of the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__stack_bowls__arx_x5__1.annotation.json",
+      "annotation_sha256": "48dce8ea8a1c95d7764926e601ff611434e6df4dafbbafbf4c24391b45676c2f",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__stack_bowls__arx_x5__1.annotation.json",
+      "source_annotation_sha256": "48dce8ea8a1c95d7764926e601ff611434e6df4dafbbafbf4c24391b45676c2f",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the bowl",
+          "reference": "on top of the stack in the middle of the table"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "a bowl",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "another uncaught bowl",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_2",
+      "referring_expression": "the bowl",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_3",
+      "referring_expression": "the last uncaught bowl",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

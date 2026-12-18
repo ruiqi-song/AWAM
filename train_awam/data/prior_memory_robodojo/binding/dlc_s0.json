@@ -1,0 +1,1140 @@
+{
+  "task": "dlc",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Arrange the letters to spell \"RoboDojo\" in a row.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__dlc__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+  "skills": [
+    {
+      "skill_name": "arrange_objects",
+      "start_frame": 0,
+      "end_frame": 623,
+      "arguments": {
+        "objects": "the letters",
+        "relation": "in a row to spell RoboDojo"
+      },
+      "instruction": "Arrange the letters in a row to spell RoboDojo."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 624,
+      "end_frame": 655,
+      "arguments": {},
+      "instruction": ""
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "dlc",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        35
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          35
+        ],
+        "right": [
+          0,
+          302
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 35,
+          "arguments": {
+            "target": "the letter R",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 302,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the letter R"
+        }
+      },
+      "instruction": "Grasp the letter R with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the letter R"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__dlc__arx_x5__0.annotation.json",
+      "annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__dlc__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the letter R"
+        }
+      }
+    },
+    {
+      "task": "dlc",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        36,
+        72
+      ],
+      "source_segments": {
+        "left": [
+          36,
+          72
+        ],
+        "right": [
+          0,
+          302
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 36,
+          "end_frame": 72,
+          "arguments": {
+            "placement_relation": "on the leftmost side",
+            "target": "the letter R",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 302,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the letter R",
+          "reference": "on the leftmost side"
+        }
+      },
+      "instruction": "Precisely place the letter R on the leftmost side with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the letter R",
+          "reference": "on the leftmost side"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__dlc__arx_x5__0.annotation.json",
+      "annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__dlc__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the letter R",
+          "reference": "on the leftmost side"
+        }
+      }
+    },
+    {
+      "task": "dlc",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        73,
+        105
+      ],
+      "source_segments": {
+        "left": [
+          73,
+          105
+        ],
+        "right": [
+          0,
+          302
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 73,
+          "end_frame": 105,
+          "arguments": {
+            "target": "a letter O",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 302,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a letter O"
+        }
+      },
+      "instruction": "Grasp a letter O with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a letter O"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__dlc__arx_x5__0.annotation.json",
+      "annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__dlc__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "a letter O"
+        }
+      }
+    },
+    {
+      "task": "dlc",
+      "episode": 0,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        106,
+        145
+      ],
+      "source_segments": {
+        "left": [
+          106,
+          145
+        ],
+        "right": [
+          0,
+          302
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 106,
+          "end_frame": 145,
+          "arguments": {
+            "placement_relation": "to the right of the letter R",
+            "target": "the letter O",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 302,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the letter O",
+          "reference": "to the right of the letter R"
+        }
+      },
+      "instruction": "Precisely place the letter O to the right of the letter R with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the letter O",
+          "reference": "to the right of the letter R"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__dlc__arx_x5__0.annotation.json",
+      "annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__dlc__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the letter O",
+          "reference": "to the right of the letter R"
+        }
+      }
+    },
+    {
+      "task": "dlc",
+      "episode": 0,
+      "split": "train",
+      "card": 5,
+      "interval": [
+        146,
+        182
+      ],
+      "source_segments": {
+        "left": [
+          146,
+          182
+        ],
+        "right": [
+          0,
+          302
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 146,
+          "end_frame": 182,
+          "arguments": {
+            "target": "the letter B",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 302,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the letter B"
+        }
+      },
+      "instruction": "Grasp the letter B with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the letter B"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__dlc__arx_x5__0.annotation.json",
+      "annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__dlc__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the letter B"
+        }
+      }
+    },
+    {
+      "task": "dlc",
+      "episode": 0,
+      "split": "train",
+      "card": 6,
+      "interval": [
+        183,
+        218
+      ],
+      "source_segments": {
+        "left": [
+          183,
+          218
+        ],
+        "right": [
+          0,
+          302
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 183,
+          "end_frame": 218,
+          "arguments": {
+            "placement_relation": "to the right of the letter O next to the letter R",
+            "target": "the letter B",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 302,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the letter B",
+          "reference": "to the right of the letter O next to the letter R"
+        }
+      },
+      "instruction": "Precisely place the letter B to the right of the letter O next to the letter R with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the letter B",
+          "reference": "to the right of the letter O next to the letter R"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__dlc__arx_x5__0.annotation.json",
+      "annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__dlc__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the letter B",
+          "reference": "to the right of the letter O next to the letter R"
+        }
+      }
+    },
+    {
+      "task": "dlc",
+      "episode": 0,
+      "split": "train",
+      "card": 7,
+      "interval": [
+        219,
+        256
+      ],
+      "source_segments": {
+        "left": [
+          219,
+          256
+        ],
+        "right": [
+          0,
+          302
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 219,
+          "end_frame": 256,
+          "arguments": {
+            "target": "a letter O",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 302,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a letter O"
+        }
+      },
+      "instruction": "Grasp a letter O with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a letter O"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__dlc__arx_x5__0.annotation.json",
+      "annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__dlc__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "a letter O"
+        }
+      }
+    },
+    {
+      "task": "dlc",
+      "episode": 0,
+      "split": "train",
+      "card": 8,
+      "interval": [
+        257,
+        302
+      ],
+      "source_segments": {
+        "left": [
+          257,
+          302
+        ],
+        "right": [
+          0,
+          302
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 257,
+          "end_frame": 302,
+          "arguments": {
+            "placement_relation": "to the right of the letter B",
+            "target": "the letter O",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 302,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the letter O",
+          "reference": "to the right of the letter B"
+        }
+      },
+      "instruction": "Precisely place the letter O to the right of the letter B with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the letter O",
+          "reference": "to the right of the letter B"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__dlc__arx_x5__0.annotation.json",
+      "annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__dlc__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the letter O",
+          "reference": "to the right of the letter B"
+        }
+      }
+    },
+    {
+      "task": "dlc",
+      "episode": 0,
+      "split": "train",
+      "card": 9,
+      "interval": [
+        303,
+        350
+      ],
+      "source_segments": {
+        "left": [
+          303,
+          350
+        ],
+        "right": [
+          303,
+          350
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 303,
+          "end_frame": 350,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 303,
+          "end_frame": 350,
+          "arguments": {
+            "target": "the letter D",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the letter D"
+        }
+      },
+      "instruction": "Grasp the letter D with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the letter D"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__dlc__arx_x5__0.annotation.json",
+      "annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__dlc__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the letter D"
+        }
+      }
+    },
+    {
+      "task": "dlc",
+      "episode": 0,
+      "split": "train",
+      "card": 10,
+      "interval": [
+        351,
+        395
+      ],
+      "source_segments": {
+        "left": [
+          351,
+          655
+        ],
+        "right": [
+          351,
+          395
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 351,
+          "end_frame": 655,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 351,
+          "end_frame": 395,
+          "arguments": {
+            "placement_relation": "to the right of the letter O next to the letter B",
+            "target": "the letter D",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the letter D",
+          "reference": "to the right of the letter O next to the letter B"
+        }
+      },
+      "instruction": "Precisely place the letter D to the right of the letter O next to the letter B with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the letter D",
+          "reference": "to the right of the letter O next to the letter B"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__dlc__arx_x5__0.annotation.json",
+      "annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__dlc__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the letter D",
+          "reference": "to the right of the letter O next to the letter B"
+        }
+      }
+    },
+    {
+      "task": "dlc",
+      "episode": 0,
+      "split": "train",
+      "card": 11,
+      "interval": [
+        396,
+        430
+      ],
+      "source_segments": {
+        "left": [
+          351,
+          655
+        ],
+        "right": [
+          396,
+          430
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 351,
+          "end_frame": 655,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 396,
+          "end_frame": 430,
+          "arguments": {
+            "target": "a letter O",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a letter O"
+        }
+      },
+      "instruction": "Grasp a letter O with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a letter O"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__dlc__arx_x5__0.annotation.json",
+      "annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__dlc__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "a letter O"
+        }
+      }
+    },
+    {
+      "task": "dlc",
+      "episode": 0,
+      "split": "train",
+      "card": 12,
+      "interval": [
+        431,
+        472
+      ],
+      "source_segments": {
+        "left": [
+          351,
+          655
+        ],
+        "right": [
+          431,
+          472
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 351,
+          "end_frame": 655,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 431,
+          "end_frame": 472,
+          "arguments": {
+            "placement_relation": "to the right of the letter D",
+            "target": "the letter O",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the letter O",
+          "reference": "to the right of the letter D"
+        }
+      },
+      "instruction": "Precisely place the letter O to the right of the letter D with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the letter O",
+          "reference": "to the right of the letter D"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__dlc__arx_x5__0.annotation.json",
+      "annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__dlc__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the letter O",
+          "reference": "to the right of the letter D"
+        }
+      }
+    },
+    {
+      "task": "dlc",
+      "episode": 0,
+      "split": "train",
+      "card": 13,
+      "interval": [
+        473,
+        510
+      ],
+      "source_segments": {
+        "left": [
+          351,
+          655
+        ],
+        "right": [
+          473,
+          510
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 351,
+          "end_frame": 655,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 473,
+          "end_frame": 510,
+          "arguments": {
+            "target": "the letter J",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the letter J"
+        }
+      },
+      "instruction": "Grasp the letter J with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the letter J"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__dlc__arx_x5__0.annotation.json",
+      "annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__dlc__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the letter J"
+        }
+      }
+    },
+    {
+      "task": "dlc",
+      "episode": 0,
+      "split": "train",
+      "card": 14,
+      "interval": [
+        511,
+        550
+      ],
+      "source_segments": {
+        "left": [
+          351,
+          655
+        ],
+        "right": [
+          511,
+          550
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 351,
+          "end_frame": 655,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 511,
+          "end_frame": 550,
+          "arguments": {
+            "placement_relation": "to the right of the letter O next to the letter D",
+            "target": "the letter J",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the letter J",
+          "reference": "to the right of the letter O next to the letter D"
+        }
+      },
+      "instruction": "Precisely place the letter J to the right of the letter O next to the letter D with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the letter J",
+          "reference": "to the right of the letter O next to the letter D"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__dlc__arx_x5__0.annotation.json",
+      "annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__dlc__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the letter J",
+          "reference": "to the right of the letter O next to the letter D"
+        }
+      }
+    },
+    {
+      "task": "dlc",
+      "episode": 0,
+      "split": "train",
+      "card": 15,
+      "interval": [
+        551,
+        582
+      ],
+      "source_segments": {
+        "left": [
+          351,
+          655
+        ],
+        "right": [
+          551,
+          582
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 351,
+          "end_frame": 655,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 551,
+          "end_frame": 582,
+          "arguments": {
+            "target": "a letter O",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a letter O"
+        }
+      },
+      "instruction": "Grasp a letter O with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a letter O"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__dlc__arx_x5__0.annotation.json",
+      "annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__dlc__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "a letter O"
+        }
+      }
+    },
+    {
+      "task": "dlc",
+      "episode": 0,
+      "split": "train",
+      "card": 16,
+      "interval": [
+        583,
+        623
+      ],
+      "source_segments": {
+        "left": [
+          351,
+          655
+        ],
+        "right": [
+          583,
+          623
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 351,
+          "end_frame": 655,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 583,
+          "end_frame": 623,
+          "arguments": {
+            "placement_relation": "to the right of the letter J",
+            "target": "the letter O",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the letter O",
+          "reference": "to the right of the letter J"
+        }
+      },
+      "instruction": "Precisely place the letter O to the right of the letter J with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the letter O",
+          "reference": "to the right of the letter J"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__dlc__arx_x5__0.annotation.json",
+      "annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__dlc__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a007d3a669f9a67c4a475726f3b1787f3ccfc4592080354d3b298dda646e8842",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the letter O",
+          "reference": "to the right of the letter J"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "a letter O",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "the letter B",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_2",
+      "referring_expression": "the letter D",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_3",
+      "referring_expression": "the letter J",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_4",
+      "referring_expression": "the letter O",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_5",
+      "referring_expression": "the letter R",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

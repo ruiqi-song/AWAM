@@ -1,0 +1,62 @@
+schema: train-wam-robodojo-primitive-phead-sft/v1
+batch_size: 16
+num_workers: 8
+learning_rate: 1.0e-05
+lr_scheduler_type: cosine
+num_epochs: 5
+max_steps: 16000
+log_every: 10
+save_every: 1000
+eval_every: 1000
+eval_on_epoch_end: false
+eval_num_inference_steps: 10
+eval_fixed_sample_seed: 42
+validation_scope: full_development_losses_and_frozen_task_temporal_action_panel
+validation_action_panel_max_per_task: 9
+validation_action_panel: true
+strict_pretrained_load: true
+resume_schedule_policy: retarget_to_config
+checkpoint_selection_metric: action_l2
+checkpoint_retention: best_and_last
+gradient_accumulation_steps: 1
+mixed_precision: bf16
+seed: 42
+max_grad_norm: 1.0
+weight_decay: 0.01
+resume: null
+data:
+  train:
+    _target_: train_wam.data.physical_head.PhysicalHeadDataset
+    supervise_endpoint_padding: true
+    endpoint_tail_steps: 0
+    endpoint_loss_weight: 1.0
+    root: data/datasets/robodojo_primitive_9
+    index: train_index.jsonl
+    normalization: train_wam/configs/data/normalization_robodojo.json
+    pretrained_norm_stats: train_wam/configs/data/normalization_robodojo.json
+    encode_text_online: false
+  val:
+    _target_: train_wam.data.physical_head.PhysicalHeadDataset
+    root: data/datasets/robodojo_primitive_9
+    index: validation_index.jsonl
+    normalization: train_wam/configs/data/normalization_robodojo.json
+    pretrained_norm_stats: train_wam/configs/data/normalization_robodojo.json
+    encode_text_online: false
+model:
+  _target_: train_wam.training.physical_head.create_joint_wam
+  physical_head_hidden_dim: 256
+  physical_head_loss_weight: 1.0
+  model_id: data_public/data_models/Wan2.2-TI2V-5B
+  tokenizer_model_id: data_public/data_models/Wan2.1-T2V-1.3B
+  redirect_common_files: false
+  load_text_encoder: false
+  action_dit_pretrained_path: data_public/data_models/WAM/SparseActionDiT_cond_0_4_8_12_16_20_24_28_Wan22_alphascale_1024hdim.pt
+  mot_checkpoint_mixed_attn: false
+wandb:
+  enabled: false
+  workspace: null
+  project: wam
+  name: awam_stage1_robodojo
+  group: null
+  mode: offline
+sampling: null

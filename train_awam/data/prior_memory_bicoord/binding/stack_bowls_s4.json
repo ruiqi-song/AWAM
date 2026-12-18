@@ -1,0 +1,1639 @@
+{
+  "records": [
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the upper-left bowl"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the lower-right bowl"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "primitive_id": "stack_bowls/released/0",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the upper-left bowl",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the upper-left bowl"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 76,
+                "kind": "close",
+                "start": 63
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 76,
+                  "kind": "close",
+                  "start": 63
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "88ac826de80069c671f12afe9853ee8871db23430bead4d408fa70d524156718"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 63,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__stack_bowls__clean__19::visual-cycle:left:0",
+            "pixel_xy": [
+              60.59,
+              57.12
+            ],
+            "referring_expression": "the upper-left bowl",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the lower-right bowl",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the lower-right bowl"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 76,
+                "kind": "close",
+                "start": 63
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 76,
+                  "kind": "close",
+                  "start": 63
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "88ac826de80069c671f12afe9853ee8871db23430bead4d408fa70d524156718"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 63,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__stack_bowls__clean__19::visual-cycle:right:0",
+            "pixel_xy": [
+              316.9,
+              123.67
+            ],
+            "referring_expression": "the lower-right bowl",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__stack_bowls__clean__19/native-stage-0",
+        "step_id": "7b5beb057c9767c32721453cabe05017d6188c63557f07a138a3e623e8074049"
+      },
+      "released_wam_condition": "Pick up a bowl on the left with the left arm, and pick up a bowl on the right with the right arm.",
+      "skill_id": "bicoord__stack_bowls__clean__19/native-stage-0",
+      "skill_instruction": "Pick up two bowls.",
+      "skill_name": "acquire_objects",
+      "source_interval": [
+        0,
+        76
+      ],
+      "type": "grasp",
+      "v4_primitive": "Grasp"
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "stack_bowls/released/mixed/1",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "maintain control of the object",
+            "reference": null,
+            "target": "the upper-left bowl",
+            "tool": null
+          },
+          "arguments": {
+            "effect_description": "maintain control of the object",
+            "hold_interval": "throughout the accompanying manipulation",
+            "hold_relation": "maintain control of the object",
+            "target": "the upper-left bowl"
+          },
+          "effect_description": "maintain control of the object",
+          "hold_interval": "throughout the accompanying manipulation",
+          "hold_relation": "maintain control of the object",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 76,
+                "kind": "close",
+                "start": 63
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 76,
+                  "kind": "close",
+                  "start": 63
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "88ac826de80069c671f12afe9853ee8871db23430bead4d408fa70d524156718"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 63,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__stack_bowls__clean__19::visual-cycle:left:0",
+            "pixel_xy": [
+              60.59,
+              57.12
+            ],
+            "referring_expression": "the upper-left bowl",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the middle table area",
+            "target": "the lower-right bowl",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the middle table area",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the lower-right bowl"
+          },
+          "destination": {
+            "category": "area",
+            "instance_id": "semantic-reference:middle_table_area",
+            "referring_expression": "the middle table area"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 76,
+                "kind": "close",
+                "start": 63
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 76,
+                  "kind": "close",
+                  "start": 63
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "88ac826de80069c671f12afe9853ee8871db23430bead4d408fa70d524156718"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 63,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__stack_bowls__clean__19::visual-cycle:right:0",
+            "pixel_xy": [
+              316.9,
+              123.67
+            ],
+            "referring_expression": "the lower-right bowl",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__stack_bowls__clean__19/native-stage-1",
+        "step_id": "5c72414f67c9938628032e8c5ec139724e988868492101f937494ee38ca4b639"
+      },
+      "released_wam_condition": "Keep still with the left arm, and place the bowl on the middle area with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__stack_bowls__clean__19/native-stage-1",
+      "skill_instruction": "Place the first bowl.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        77,
+        126
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Carry",
+        "Hold"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "stack_bowls/released/mixed/2",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "maintain control of the object",
+            "reference": null,
+            "target": "the upper-left bowl",
+            "tool": null
+          },
+          "arguments": {
+            "effect_description": "maintain control of the object",
+            "hold_interval": "throughout the accompanying manipulation",
+            "hold_relation": "maintain control of the object",
+            "target": "the upper-left bowl"
+          },
+          "effect_description": "maintain control of the object",
+          "hold_interval": "throughout the accompanying manipulation",
+          "hold_relation": "maintain control of the object",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 76,
+                "kind": "close",
+                "start": 63
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 76,
+                  "kind": "close",
+                  "start": 63
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "88ac826de80069c671f12afe9853ee8871db23430bead4d408fa70d524156718"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 63,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__stack_bowls__clean__19::visual-cycle:left:0",
+            "pixel_xy": [
+              60.59,
+              57.12
+            ],
+            "referring_expression": "the upper-left bowl",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "on the middle table area",
+            "reference": "the middle table area",
+            "target": "the lower-right bowl",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the middle table area",
+            "effect_description": "on the middle table area",
+            "placement_relation": "on the middle table area",
+            "target": "the lower-right bowl"
+          },
+          "destination": {
+            "category": "area",
+            "instance_id": "semantic-reference:middle_table_area",
+            "referring_expression": "the middle table area"
+          },
+          "effect_description": "on the middle table area",
+          "placement_relation": "on the middle table area",
+          "primitive": "Place",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 76,
+                "kind": "close",
+                "start": 63
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 76,
+                  "kind": "close",
+                  "start": 63
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "88ac826de80069c671f12afe9853ee8871db23430bead4d408fa70d524156718"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 63,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__stack_bowls__clean__19::visual-cycle:right:0",
+            "pixel_xy": [
+              316.9,
+              123.67
+            ],
+            "referring_expression": "the lower-right bowl",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__stack_bowls__clean__19/native-stage-1",
+        "step_id": "028803e22088a0c7c325eb29dd343a4cabd307f16e38e2fcf48f23ab949542b9"
+      },
+      "released_wam_condition": "Keep still with the left arm, and place the bowl on the middle area with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__stack_bowls__clean__19/native-stage-1",
+      "skill_instruction": "Place the first bowl.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        127,
+        143
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Hold",
+        "Place"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "stack_bowls/released/mixed/3",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "a bowl",
+            "target": "the upper-left bowl",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "a bowl",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the upper-left bowl"
+          },
+          "destination": {
+            "category": "bowl",
+            "instance_id": "semantic-reference:bowl",
+            "referring_expression": "a bowl"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 76,
+                "kind": "close",
+                "start": 63
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 76,
+                  "kind": "close",
+                  "start": 63
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "88ac826de80069c671f12afe9853ee8871db23430bead4d408fa70d524156718"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 63,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__stack_bowls__clean__19::visual-cycle:left:0",
+            "pixel_xy": [
+              60.59,
+              57.12
+            ],
+            "referring_expression": "the upper-left bowl",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the upper-right bowl",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the upper-right bowl"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 223,
+                "kind": "close",
+                "start": 210
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 223,
+                  "kind": "close",
+                  "start": 210
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "88ac826de80069c671f12afe9853ee8871db23430bead4d408fa70d524156718"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 210,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__stack_bowls__clean__19::visual-cycle:right:1",
+            "pixel_xy": [
+              272.5,
+              62.78
+            ],
+            "referring_expression": "the upper-right bowl",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__stack_bowls__clean__19/native-stage-2",
+        "step_id": "6e49a13ef12987151c5485795c5f5ef8886ab8510dde5a94fc436e6097cdad56"
+      },
+      "released_wam_condition": "Place the bowl on top of the first bowl with the left arm, and pick up the other bowl on the right with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__stack_bowls__clean__19/native-stage-2",
+      "skill_instruction": "Place the second bowl and pick up the third bowl.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        144,
+        168
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Carry",
+        "Grasp"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "stack_bowls/released/mixed/4",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "a bowl",
+            "target": "the upper-left bowl",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "a bowl",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the upper-left bowl"
+          },
+          "destination": {
+            "category": "bowl",
+            "instance_id": "semantic-reference:bowl",
+            "referring_expression": "a bowl"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 76,
+                "kind": "close",
+                "start": 63
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 76,
+                  "kind": "close",
+                  "start": 63
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "88ac826de80069c671f12afe9853ee8871db23430bead4d408fa70d524156718"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 63,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__stack_bowls__clean__19::visual-cycle:left:0",
+            "pixel_xy": [
+              60.59,
+              57.12
+            ],
+            "referring_expression": "the upper-left bowl",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the upper-right bowl",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the upper-right bowl"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 223,
+                "kind": "close",
+                "start": 210
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 223,
+                  "kind": "close",
+                  "start": 210
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "88ac826de80069c671f12afe9853ee8871db23430bead4d408fa70d524156718"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 210,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__stack_bowls__clean__19::visual-cycle:right:1",
+            "pixel_xy": [
+              272.5,
+              62.78
+            ],
+            "referring_expression": "the upper-right bowl",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__stack_bowls__clean__19/native-stage-2",
+        "step_id": "6e49a13ef12987151c5485795c5f5ef8886ab8510dde5a94fc436e6097cdad56"
+      },
+      "released_wam_condition": "Place the bowl on top of the first bowl with the left arm, and pick up the other bowl on the right with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__stack_bowls__clean__19/native-stage-2",
+      "skill_instruction": "Place the second bowl and pick up the third bowl.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        169,
+        206
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Carry",
+        "Grasp"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "stack_bowls/released/mixed/5",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "inside a bowl",
+            "reference": "a bowl",
+            "target": "the upper-left bowl",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "a bowl",
+            "effect_description": "inside a bowl",
+            "placement_relation": "inside a bowl",
+            "target": "the upper-left bowl"
+          },
+          "destination": {
+            "category": "bowl",
+            "instance_id": "semantic-reference:bowl",
+            "referring_expression": "a bowl"
+          },
+          "effect_description": "inside a bowl",
+          "placement_relation": "inside a bowl",
+          "primitive": "Place",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 76,
+                "kind": "close",
+                "start": 63
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 76,
+                  "kind": "close",
+                  "start": 63
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "88ac826de80069c671f12afe9853ee8871db23430bead4d408fa70d524156718"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 63,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__stack_bowls__clean__19::visual-cycle:left:0",
+            "pixel_xy": [
+              60.59,
+              57.12
+            ],
+            "referring_expression": "the upper-left bowl",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the upper-right bowl",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the upper-right bowl"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 223,
+                "kind": "close",
+                "start": 210
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 223,
+                  "kind": "close",
+                  "start": 210
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "88ac826de80069c671f12afe9853ee8871db23430bead4d408fa70d524156718"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 210,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__stack_bowls__clean__19::visual-cycle:right:1",
+            "pixel_xy": [
+              272.5,
+              62.78
+            ],
+            "referring_expression": "the upper-right bowl",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__stack_bowls__clean__19/native-stage-2",
+        "step_id": "d3854bd7b5dfd935912bcde067a0cbe65312d4e3c81209cb905a4224c36b1611"
+      },
+      "released_wam_condition": "Place the bowl on top of the first bowl with the left arm, and pick up the other bowl on the right with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__stack_bowls__clean__19/native-stage-2",
+      "skill_instruction": "Place the second bowl and pick up the third bowl.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        207,
+        223
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Grasp",
+        "Place"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "stack_bowls/released/mixed/6",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the lower-left bowl",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the lower-left bowl"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 304,
+                "kind": "close",
+                "start": 291
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 304,
+                  "kind": "close",
+                  "start": 291
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "88ac826de80069c671f12afe9853ee8871db23430bead4d408fa70d524156718"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 291,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__stack_bowls__clean__19::visual-cycle:left:1",
+            "pixel_xy": [
+              65.56,
+              121.61
+            ],
+            "referring_expression": "the lower-left bowl",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "a bowl",
+            "target": "the upper-right bowl",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "a bowl",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the upper-right bowl"
+          },
+          "destination": {
+            "category": "bowl",
+            "instance_id": "semantic-reference:bowl",
+            "referring_expression": "a bowl"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 223,
+                "kind": "close",
+                "start": 210
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 223,
+                  "kind": "close",
+                  "start": 210
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "88ac826de80069c671f12afe9853ee8871db23430bead4d408fa70d524156718"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 210,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__stack_bowls__clean__19::visual-cycle:right:1",
+            "pixel_xy": [
+              272.5,
+              62.78
+            ],
+            "referring_expression": "the upper-right bowl",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__stack_bowls__clean__19/native-stage-3",
+        "step_id": "41822daabfbeced61bc2072c63384ec4db871bafc4572db13dba958ac4349e22"
+      },
+      "released_wam_condition": "Pick up the other bowl on the left with the left arm, and place the bowl on top of the stacked bowls with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__stack_bowls__clean__19/native-stage-3",
+      "skill_instruction": "Place the third bowl and pick up the fourth bowl.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        224,
+        231
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Carry",
+        "Grasp"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "stack_bowls/released/mixed/7",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the lower-left bowl",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the lower-left bowl"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 304,
+                "kind": "close",
+                "start": 291
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 304,
+                  "kind": "close",
+                  "start": 291
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "88ac826de80069c671f12afe9853ee8871db23430bead4d408fa70d524156718"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 291,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__stack_bowls__clean__19::visual-cycle:left:1",
+            "pixel_xy": [
+              65.56,
+              121.61
+            ],
+            "referring_expression": "the lower-left bowl",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "a bowl",
+            "target": "the upper-right bowl",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "a bowl",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the upper-right bowl"
+          },
+          "destination": {
+            "category": "bowl",
+            "instance_id": "semantic-reference:bowl",
+            "referring_expression": "a bowl"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 223,
+                "kind": "close",
+                "start": 210
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 223,
+                  "kind": "close",
+                  "start": 210
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "88ac826de80069c671f12afe9853ee8871db23430bead4d408fa70d524156718"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 210,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__stack_bowls__clean__19::visual-cycle:right:1",
+            "pixel_xy": [
+              272.5,
+              62.78
+            ],
+            "referring_expression": "the upper-right bowl",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__stack_bowls__clean__19/native-stage-3",
+        "step_id": "41822daabfbeced61bc2072c63384ec4db871bafc4572db13dba958ac4349e22"
+      },
+      "released_wam_condition": "Pick up the other bowl on the left with the left arm, and place the bowl on top of the stacked bowls with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__stack_bowls__clean__19/native-stage-3",
+      "skill_instruction": "Place the third bowl and pick up the fourth bowl.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        232,
+        286
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Carry",
+        "Grasp"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "stack_bowls/released/mixed/8",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the lower-left bowl",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the lower-left bowl"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 304,
+                "kind": "close",
+                "start": 291
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 304,
+                  "kind": "close",
+                  "start": 291
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "88ac826de80069c671f12afe9853ee8871db23430bead4d408fa70d524156718"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 291,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__stack_bowls__clean__19::visual-cycle:left:1",
+            "pixel_xy": [
+              65.56,
+              121.61
+            ],
+            "referring_expression": "the lower-left bowl",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "inside a bowl",
+            "reference": "a bowl",
+            "target": "the upper-right bowl",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "a bowl",
+            "effect_description": "inside a bowl",
+            "placement_relation": "inside a bowl",
+            "target": "the upper-right bowl"
+          },
+          "destination": {
+            "category": "bowl",
+            "instance_id": "semantic-reference:bowl",
+            "referring_expression": "a bowl"
+          },
+          "effect_description": "inside a bowl",
+          "placement_relation": "inside a bowl",
+          "primitive": "Place",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 223,
+                "kind": "close",
+                "start": 210
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 223,
+                  "kind": "close",
+                  "start": 210
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "88ac826de80069c671f12afe9853ee8871db23430bead4d408fa70d524156718"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 210,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__stack_bowls__clean__19::visual-cycle:right:1",
+            "pixel_xy": [
+              272.5,
+              62.78
+            ],
+            "referring_expression": "the upper-right bowl",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__stack_bowls__clean__19/native-stage-3",
+        "step_id": "65867c8f20b69dc1c37947f37910f61f2062091526ee836f383edda0b8dc7247"
+      },
+      "released_wam_condition": "Pick up the other bowl on the left with the left arm, and place the bowl on top of the stacked bowls with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__stack_bowls__clean__19/native-stage-3",
+      "skill_instruction": "Place the third bowl and pick up the fourth bowl.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        287,
+        304
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Grasp",
+        "Place"
+      ]
+    },
+    {
+      "arguments": {
+        "arm": "left",
+        "object": {
+          "instance_id": "visual-cycle:left:1",
+          "referring_expression": "the lower-left bowl"
+        },
+        "target": {
+          "category": "bowl",
+          "instance_id": "semantic-reference:other_bowl",
+          "referring_expression": "the other bowl"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "single_arm",
+      "position_goal": "reach the placement position",
+      "primitive_id": "stack_bowls/released/9",
+      "released_step": {
+        "dependency": "none",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the other bowl",
+            "target": "the lower-left bowl",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the other bowl",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the lower-left bowl"
+          },
+          "destination": {
+            "category": "bowl",
+            "instance_id": "semantic-reference:other_bowl",
+            "referring_expression": "the other bowl"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 304,
+                "kind": "close",
+                "start": 291
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 304,
+                  "kind": "close",
+                  "start": 291
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "88ac826de80069c671f12afe9853ee8871db23430bead4d408fa70d524156718"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 291,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__stack_bowls__clean__19::visual-cycle:left:1",
+            "pixel_xy": [
+              65.56,
+              121.61
+            ],
+            "referring_expression": "the lower-left bowl",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": null,
+        "schema_version": "4.0",
+        "skill_id": "bicoord__stack_bowls__clean__19/native-stage-4",
+        "step_id": "cda8f50edc435b515dfaabd5d55941ea4bddae156d826363b6a3d737e7e24dc5"
+      },
+      "released_wam_condition": "Place the bowl on top of the stacked bowls with the left arm.",
+      "skill_id": "bicoord__stack_bowls__clean__19/native-stage-4",
+      "skill_instruction": "Place the fourth bowl.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        305,
+        313
+      ],
+      "type": "move",
+      "v4_primitive": "Carry"
+    },
+    {
+      "arguments": {
+        "arm": "left",
+        "object": {
+          "instance_id": "visual-cycle:left:1",
+          "referring_expression": "the lower-left bowl"
+        },
+        "target": {
+          "category": "bowl",
+          "instance_id": "semantic-reference:other_bowl",
+          "referring_expression": "the other bowl"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "single_arm",
+      "position_goal": "reach the placement position",
+      "primitive_id": "stack_bowls/released/10",
+      "released_step": {
+        "dependency": "none",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the other bowl",
+            "target": "the lower-left bowl",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the other bowl",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the lower-left bowl"
+          },
+          "destination": {
+            "category": "bowl",
+            "instance_id": "semantic-reference:other_bowl",
+            "referring_expression": "the other bowl"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 304,
+                "kind": "close",
+                "start": 291
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 304,
+                  "kind": "close",
+                  "start": 291
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "88ac826de80069c671f12afe9853ee8871db23430bead4d408fa70d524156718"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 291,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__stack_bowls__clean__19::visual-cycle:left:1",
+            "pixel_xy": [
+              65.56,
+              121.61
+            ],
+            "referring_expression": "the lower-left bowl",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": null,
+        "schema_version": "4.0",
+        "skill_id": "bicoord__stack_bowls__clean__19/native-stage-4",
+        "step_id": "cda8f50edc435b515dfaabd5d55941ea4bddae156d826363b6a3d737e7e24dc5"
+      },
+      "released_wam_condition": "Place the bowl on top of the stacked bowls with the left arm.",
+      "skill_id": "bicoord__stack_bowls__clean__19/native-stage-4",
+      "skill_instruction": "Place the fourth bowl.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        314,
+        377
+      ],
+      "type": "move",
+      "v4_primitive": "Carry"
+    },
+    {
+      "arguments": {
+        "arm": "left",
+        "object": {
+          "instance_id": "visual-cycle:left:1",
+          "referring_expression": "the lower-left bowl"
+        },
+        "target": {
+          "category": "bowl",
+          "instance_id": "semantic-reference:other_bowl",
+          "referring_expression": "the other bowl"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "single_arm",
+      "placement_relation": "inside the other bowl",
+      "primitive_id": "stack_bowls/released/11",
+      "released_step": {
+        "dependency": "none",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "inside the other bowl",
+            "reference": "the other bowl",
+            "target": "the lower-left bowl",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the other bowl",
+            "effect_description": "inside the other bowl",
+            "placement_relation": "inside the other bowl",
+            "target": "the lower-left bowl"
+          },
+          "destination": {
+            "category": "bowl",
+            "instance_id": "semantic-reference:other_bowl",
+            "referring_expression": "the other bowl"
+          },
+          "effect_description": "inside the other bowl",
+          "placement_relation": "inside the other bowl",
+          "primitive": "Place",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 304,
+                "kind": "close",
+                "start": 291
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 304,
+                  "kind": "close",
+                  "start": 291
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "88ac826de80069c671f12afe9853ee8871db23430bead4d408fa70d524156718"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 291,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__stack_bowls__clean__19::visual-cycle:left:1",
+            "pixel_xy": [
+              65.56,
+              121.61
+            ],
+            "referring_expression": "the lower-left bowl",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": null,
+        "schema_version": "4.0",
+        "skill_id": "bicoord__stack_bowls__clean__19/native-stage-4",
+        "step_id": "e395883d42f8e100feb75051b728498bd6b40c0589cf0cbedc7c23786db0077b"
+      },
+      "released_wam_condition": "Place the bowl on top of the stacked bowls with the left arm.",
+      "skill_id": "bicoord__stack_bowls__clean__19/native-stage-4",
+      "skill_instruction": "Place the fourth bowl.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        378,
+        419
+      ],
+      "type": "place",
+      "v4_primitive": "Place"
+    }
+  ],
+  "object_registry": [
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 76,
+          "kind": "close",
+          "start": 63
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 76,
+            "kind": "close",
+            "start": 63
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "88ac826de80069c671f12afe9853ee8871db23430bead4d408fa70d524156718"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 63,
+      "instance_id": "visual-cycle:left:0",
+      "instance_uid": "bicoord__stack_bowls__clean__19::visual-cycle:left:0",
+      "pixel_xy": [
+        60.59,
+        57.12
+      ],
+      "referring_expression": "the upper-left bowl",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 76,
+          "kind": "close",
+          "start": 63
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 76,
+            "kind": "close",
+            "start": 63
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "88ac826de80069c671f12afe9853ee8871db23430bead4d408fa70d524156718"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 63,
+      "instance_id": "visual-cycle:right:0",
+      "instance_uid": "bicoord__stack_bowls__clean__19::visual-cycle:right:0",
+      "pixel_xy": [
+        316.9,
+        123.67
+      ],
+      "referring_expression": "the lower-right bowl",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "category": "area",
+      "instance_id": "semantic-reference:middle_table_area",
+      "referring_expression": "the middle table area"
+    },
+    {
+      "category": "bowl",
+      "instance_id": "semantic-reference:bowl",
+      "referring_expression": "a bowl"
+    },
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 223,
+          "kind": "close",
+          "start": 210
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 223,
+            "kind": "close",
+            "start": 210
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "88ac826de80069c671f12afe9853ee8871db23430bead4d408fa70d524156718"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 210,
+      "instance_id": "visual-cycle:right:1",
+      "instance_uid": "bicoord__stack_bowls__clean__19::visual-cycle:right:1",
+      "pixel_xy": [
+        272.5,
+        62.78
+      ],
+      "referring_expression": "the upper-right bowl",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 304,
+          "kind": "close",
+          "start": 291
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 304,
+            "kind": "close",
+            "start": 291
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "88ac826de80069c671f12afe9853ee8871db23430bead4d408fa70d524156718"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 291,
+      "instance_id": "visual-cycle:left:1",
+      "instance_uid": "bicoord__stack_bowls__clean__19::visual-cycle:left:1",
+      "pixel_xy": [
+        65.56,
+        121.61
+      ],
+      "referring_expression": "the lower-left bowl",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "category": "bowl",
+      "instance_id": "semantic-reference:other_bowl",
+      "referring_expression": "the other bowl"
+    }
+  ],
+  "source_episode": "data/datasets/bicoord_source/stack_bowls/demo_clean/data/episode19.hdf5",
+  "instruction": "Pick up two bowls Then Place the first bowl Then Place the second bowl and pick up the third bowl Then Place the third bowl and pick up the fourth bowl Then Place the fourth bowl.",
+  "actor_attributes": {},
+  "sources": [
+    {
+      "path": "data/datasets/bicoord_source/stack_bowls/demo_clean/data/episode19.hdf5",
+      "sha256": "88ac826de80069c671f12afe9853ee8871db23430bead4d408fa70d524156718"
+    }
+  ]
+}

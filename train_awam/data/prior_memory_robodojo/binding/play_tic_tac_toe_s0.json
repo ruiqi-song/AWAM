@@ -1,0 +1,791 @@
+{
+  "task": "play_tic_tac_toe",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Play tic-tac-toe as the first player and fill the board with the opponent.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__play_tic_tac_toe__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "a5032d9deea9ba0a3df54dd8d2ff6cb3df8191ca5c1d6824dae4ec4bd0f2b682",
+  "skills": [
+    {
+      "skill_name": "place_objects",
+      "start_frame": 0,
+      "end_frame": 75,
+      "arguments": {
+        "constraint": "within the selected grid cell",
+        "destination": "on the top-middle cell",
+        "objects": "a mark"
+      },
+      "instruction": "Place a mark on the top-middle cell within the selected grid cell."
+    },
+    {
+      "skill_name": "observe",
+      "start_frame": 76,
+      "end_frame": 195,
+      "arguments": {},
+      "instruction": "Observe."
+    },
+    {
+      "skill_name": "place_objects",
+      "start_frame": 196,
+      "end_frame": 266,
+      "arguments": {
+        "constraint": "within the selected grid cell",
+        "destination": "on the bottom-middle cell",
+        "objects": "a mark"
+      },
+      "instruction": "Place a mark on the bottom-middle cell within the selected grid cell."
+    },
+    {
+      "skill_name": "observe",
+      "start_frame": 267,
+      "end_frame": 376,
+      "arguments": {},
+      "instruction": "Observe."
+    },
+    {
+      "skill_name": "place_objects",
+      "start_frame": 377,
+      "end_frame": 452,
+      "arguments": {
+        "constraint": "within the selected grid cell",
+        "destination": "on the top-right cell",
+        "objects": "a mark"
+      },
+      "instruction": "Place a mark on the top-right cell within the selected grid cell."
+    },
+    {
+      "skill_name": "observe",
+      "start_frame": 453,
+      "end_frame": 584,
+      "arguments": {},
+      "instruction": "Observe."
+    },
+    {
+      "skill_name": "place_objects",
+      "start_frame": 585,
+      "end_frame": 656,
+      "arguments": {
+        "constraint": "within the selected grid cell",
+        "destination": "on the bottom-left cell",
+        "objects": "a mark"
+      },
+      "instruction": "Place a mark on the bottom-left cell within the selected grid cell."
+    },
+    {
+      "skill_name": "observe",
+      "start_frame": 657,
+      "end_frame": 778,
+      "arguments": {},
+      "instruction": "Observe."
+    },
+    {
+      "skill_name": "place_objects",
+      "start_frame": 779,
+      "end_frame": 850,
+      "arguments": {
+        "constraint": "within the selected grid cell",
+        "destination": "on the center cell",
+        "objects": "a mark"
+      },
+      "instruction": "Place a mark on the center cell within the selected grid cell."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 851,
+      "end_frame": 882,
+      "arguments": {},
+      "instruction": ""
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "play_tic_tac_toe",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        28
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          28
+        ],
+        "right": [
+          0,
+          75
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 28,
+          "arguments": {
+            "target": "a mark on the table",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 75,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a mark on the table"
+        }
+      },
+      "instruction": "Grasp a mark on the table with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a mark on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_tic_tac_toe__arx_x5__0.annotation.json",
+      "annotation_sha256": "a5032d9deea9ba0a3df54dd8d2ff6cb3df8191ca5c1d6824dae4ec4bd0f2b682",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_tic_tac_toe__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a5032d9deea9ba0a3df54dd8d2ff6cb3df8191ca5c1d6824dae4ec4bd0f2b682",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "a mark on the table"
+        }
+      }
+    },
+    {
+      "task": "play_tic_tac_toe",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        29,
+        75
+      ],
+      "source_segments": {
+        "left": [
+          29,
+          75
+        ],
+        "right": [
+          0,
+          75
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 29,
+          "end_frame": 75,
+          "arguments": {
+            "placement_relation": "on the top-middle cell",
+            "target": "the mark",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 75,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the mark",
+          "reference": "on the top-middle cell"
+        }
+      },
+      "instruction": "Precisely place the mark on the top-middle cell with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the mark",
+          "reference": "on the top-middle cell"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_tic_tac_toe__arx_x5__0.annotation.json",
+      "annotation_sha256": "a5032d9deea9ba0a3df54dd8d2ff6cb3df8191ca5c1d6824dae4ec4bd0f2b682",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_tic_tac_toe__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a5032d9deea9ba0a3df54dd8d2ff6cb3df8191ca5c1d6824dae4ec4bd0f2b682",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the mark",
+          "reference": "on the top-middle cell"
+        }
+      }
+    },
+    {
+      "task": "play_tic_tac_toe",
+      "episode": 0,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        196,
+        224
+      ],
+      "source_segments": {
+        "left": [
+          196,
+          224
+        ],
+        "right": [
+          196,
+          266
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 196,
+          "end_frame": 224,
+          "arguments": {
+            "target": "a mark on the table",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 196,
+          "end_frame": 266,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a mark on the table"
+        }
+      },
+      "instruction": "Grasp a mark on the table with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a mark on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_tic_tac_toe__arx_x5__0.annotation.json",
+      "annotation_sha256": "a5032d9deea9ba0a3df54dd8d2ff6cb3df8191ca5c1d6824dae4ec4bd0f2b682",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_tic_tac_toe__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a5032d9deea9ba0a3df54dd8d2ff6cb3df8191ca5c1d6824dae4ec4bd0f2b682",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "a mark on the table"
+        }
+      }
+    },
+    {
+      "task": "play_tic_tac_toe",
+      "episode": 0,
+      "split": "train",
+      "card": 5,
+      "interval": [
+        225,
+        266
+      ],
+      "source_segments": {
+        "left": [
+          225,
+          266
+        ],
+        "right": [
+          196,
+          266
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 225,
+          "end_frame": 266,
+          "arguments": {
+            "placement_relation": "on the bottom-middle cell",
+            "target": "the mark",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 196,
+          "end_frame": 266,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the mark",
+          "reference": "on the bottom-middle cell"
+        }
+      },
+      "instruction": "Precisely place the mark on the bottom-middle cell with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the mark",
+          "reference": "on the bottom-middle cell"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_tic_tac_toe__arx_x5__0.annotation.json",
+      "annotation_sha256": "a5032d9deea9ba0a3df54dd8d2ff6cb3df8191ca5c1d6824dae4ec4bd0f2b682",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_tic_tac_toe__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a5032d9deea9ba0a3df54dd8d2ff6cb3df8191ca5c1d6824dae4ec4bd0f2b682",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the mark",
+          "reference": "on the bottom-middle cell"
+        }
+      }
+    },
+    {
+      "task": "play_tic_tac_toe",
+      "episode": 0,
+      "split": "train",
+      "card": 7,
+      "interval": [
+        377,
+        409
+      ],
+      "source_segments": {
+        "left": [
+          377,
+          409
+        ],
+        "right": [
+          377,
+          452
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 377,
+          "end_frame": 409,
+          "arguments": {
+            "target": "a mark on the table",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 377,
+          "end_frame": 452,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a mark on the table"
+        }
+      },
+      "instruction": "Grasp a mark on the table with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a mark on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_tic_tac_toe__arx_x5__0.annotation.json",
+      "annotation_sha256": "a5032d9deea9ba0a3df54dd8d2ff6cb3df8191ca5c1d6824dae4ec4bd0f2b682",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_tic_tac_toe__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a5032d9deea9ba0a3df54dd8d2ff6cb3df8191ca5c1d6824dae4ec4bd0f2b682",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "a mark on the table"
+        }
+      }
+    },
+    {
+      "task": "play_tic_tac_toe",
+      "episode": 0,
+      "split": "train",
+      "card": 8,
+      "interval": [
+        410,
+        452
+      ],
+      "source_segments": {
+        "left": [
+          410,
+          452
+        ],
+        "right": [
+          377,
+          452
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 410,
+          "end_frame": 452,
+          "arguments": {
+            "placement_relation": "on the top-right cell",
+            "target": "the mark",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 377,
+          "end_frame": 452,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the mark",
+          "reference": "on the top-right cell"
+        }
+      },
+      "instruction": "Precisely place the mark on the top-right cell with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the mark",
+          "reference": "on the top-right cell"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_tic_tac_toe__arx_x5__0.annotation.json",
+      "annotation_sha256": "a5032d9deea9ba0a3df54dd8d2ff6cb3df8191ca5c1d6824dae4ec4bd0f2b682",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_tic_tac_toe__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a5032d9deea9ba0a3df54dd8d2ff6cb3df8191ca5c1d6824dae4ec4bd0f2b682",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the mark",
+          "reference": "on the top-right cell"
+        }
+      }
+    },
+    {
+      "task": "play_tic_tac_toe",
+      "episode": 0,
+      "split": "train",
+      "card": 10,
+      "interval": [
+        585,
+        618
+      ],
+      "source_segments": {
+        "left": [
+          585,
+          656
+        ],
+        "right": [
+          585,
+          618
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 585,
+          "end_frame": 656,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 585,
+          "end_frame": 618,
+          "arguments": {
+            "target": "a mark on the table",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a mark on the table"
+        }
+      },
+      "instruction": "Grasp a mark on the table with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a mark on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_tic_tac_toe__arx_x5__0.annotation.json",
+      "annotation_sha256": "a5032d9deea9ba0a3df54dd8d2ff6cb3df8191ca5c1d6824dae4ec4bd0f2b682",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_tic_tac_toe__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a5032d9deea9ba0a3df54dd8d2ff6cb3df8191ca5c1d6824dae4ec4bd0f2b682",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "a mark on the table"
+        }
+      }
+    },
+    {
+      "task": "play_tic_tac_toe",
+      "episode": 0,
+      "split": "train",
+      "card": 11,
+      "interval": [
+        619,
+        656
+      ],
+      "source_segments": {
+        "left": [
+          585,
+          656
+        ],
+        "right": [
+          619,
+          656
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 585,
+          "end_frame": 656,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 619,
+          "end_frame": 656,
+          "arguments": {
+            "placement_relation": "on the bottom-left cell",
+            "target": "the mark",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the mark",
+          "reference": "on the bottom-left cell"
+        }
+      },
+      "instruction": "Precisely place the mark on the bottom-left cell with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the mark",
+          "reference": "on the bottom-left cell"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_tic_tac_toe__arx_x5__0.annotation.json",
+      "annotation_sha256": "a5032d9deea9ba0a3df54dd8d2ff6cb3df8191ca5c1d6824dae4ec4bd0f2b682",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_tic_tac_toe__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a5032d9deea9ba0a3df54dd8d2ff6cb3df8191ca5c1d6824dae4ec4bd0f2b682",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the mark",
+          "reference": "on the bottom-left cell"
+        }
+      }
+    },
+    {
+      "task": "play_tic_tac_toe",
+      "episode": 0,
+      "split": "train",
+      "card": 13,
+      "interval": [
+        779,
+        810
+      ],
+      "source_segments": {
+        "left": [
+          779,
+          882
+        ],
+        "right": [
+          779,
+          810
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 779,
+          "end_frame": 882,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 779,
+          "end_frame": 810,
+          "arguments": {
+            "target": "a mark on the table",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a mark on the table"
+        }
+      },
+      "instruction": "Grasp a mark on the table with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a mark on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_tic_tac_toe__arx_x5__0.annotation.json",
+      "annotation_sha256": "a5032d9deea9ba0a3df54dd8d2ff6cb3df8191ca5c1d6824dae4ec4bd0f2b682",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_tic_tac_toe__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a5032d9deea9ba0a3df54dd8d2ff6cb3df8191ca5c1d6824dae4ec4bd0f2b682",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "a mark on the table"
+        }
+      }
+    },
+    {
+      "task": "play_tic_tac_toe",
+      "episode": 0,
+      "split": "train",
+      "card": 14,
+      "interval": [
+        811,
+        850
+      ],
+      "source_segments": {
+        "left": [
+          779,
+          882
+        ],
+        "right": [
+          811,
+          850
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 779,
+          "end_frame": 882,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 811,
+          "end_frame": 850,
+          "arguments": {
+            "placement_relation": "on the center cell",
+            "target": "the mark",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the mark",
+          "reference": "on the center cell"
+        }
+      },
+      "instruction": "Precisely place the mark on the center cell with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the mark",
+          "reference": "on the center cell"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__play_tic_tac_toe__arx_x5__0.annotation.json",
+      "annotation_sha256": "a5032d9deea9ba0a3df54dd8d2ff6cb3df8191ca5c1d6824dae4ec4bd0f2b682",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__play_tic_tac_toe__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "a5032d9deea9ba0a3df54dd8d2ff6cb3df8191ca5c1d6824dae4ec4bd0f2b682",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the mark",
+          "reference": "on the center cell"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "a mark on the table",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "the mark",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

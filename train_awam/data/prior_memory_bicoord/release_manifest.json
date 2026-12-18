@@ -1,0 +1,581 @@
+{
+  "schema": "awam-rpent-layered-memory-release-v5",
+  "memory_system_version": "v5",
+  "release_version": "current",
+  "release_id": "bicoord-planner-relation-fix-20261126",
+  "status": "STAGED_NOT_EFFECTIVENESS_VALIDATED",
+  "self_contained": true,
+  "source_release": "outputs/bicoord_memory_align_20261125/memory_before",
+  "source_release_manifest_sha256": "eb8d63645a798677a495aa580b6cca31f52b0569609e02622a0cfb0cfee96860",
+  "primitive_source": "train_awam/data/prior_memory_bicoord/global/primitive.md",
+  "primitive_source_sha256": "ea49429bdaf14c2be5b06010a203d9eae4a0779e5fc6a85158a12e2019f1be67",
+  "condition_catalog": "data/datasets/primitivewam_13/condition_catalog_v1/catalog.json",
+  "condition_catalog_sha256": "b6372f16db6b6ad601ddb5f939a0d5dc18eecfb6f2da28bc4bc83dc268478d8e",
+  "runtime_grounding_source": "train_awam/data/prior_memory_bicoord",
+  "runtime_grounding_source_schema": "awam-rpent-layered-memory-release-v5",
+  "runtime_grounding_source_manifest_sha256": "9996b56aa7039e07fa9bdfbaa2a44496ed49b5b3e62f40a232901e02f8e73028",
+  "task_binding_location": "binding/<reference>.json",
+  "official_instruction_root": "third_party/BiCoord-Bench/description/task_instruction",
+  "tasks": {
+    "balance_roller": {
+      "prior_reference": "balance_roller_s0",
+      "default_reference": null,
+      "runtime_binding": "binding/balance_roller_s0.json",
+      "expert_references": [],
+      "rollout_references": [],
+      "references": [],
+      "task_family": "task-family/task-family_bicoord_prior_tbalance_roller.md"
+    },
+    "build_bridge": {
+      "prior_reference": "build_bridge_s0",
+      "default_reference": null,
+      "runtime_binding": "binding/build_bridge_s0.json",
+      "expert_references": [],
+      "rollout_references": [],
+      "references": [],
+      "task_family": "task-family/task-family_bicoord_prior_tbuild_bridge.md"
+    },
+    "build_tower_with_blocks": {
+      "prior_reference": "build_tower_with_blocks_s5",
+      "default_reference": null,
+      "runtime_binding": "binding/build_tower_with_blocks_s5.json",
+      "expert_references": [],
+      "rollout_references": [],
+      "references": [],
+      "task_family": "task-family/task-family_bicoord_prior_tbuild_tower_with_blocks.md"
+    },
+    "clean_table": {
+      "prior_reference": "clean_table_s10",
+      "default_reference": null,
+      "runtime_binding": "binding/clean_table_s10.json",
+      "expert_references": [],
+      "rollout_references": [],
+      "references": [],
+      "task_family": "task-family/task-family_bicoord_prior_tclean_table.md"
+    },
+    "collect_pens": {
+      "prior_reference": "collect_pens_s2",
+      "default_reference": null,
+      "runtime_binding": "binding/collect_pens_s2.json",
+      "expert_references": [],
+      "rollout_references": [],
+      "references": [],
+      "task_family": "task-family/task-family_bicoord_prior_tcollect_pens.md"
+    },
+    "divide_block_tower": {
+      "prior_reference": "divide_block_tower_s6",
+      "default_reference": null,
+      "runtime_binding": "binding/divide_block_tower_s6.json",
+      "expert_references": [],
+      "rollout_references": [],
+      "references": [],
+      "task_family": "task-family/task-family_bicoord_prior_tdivide_block_tower.md"
+    },
+    "exchange_mics": {
+      "prior_reference": "exchange_mics_s0",
+      "default_reference": null,
+      "runtime_binding": "binding/exchange_mics_s0.json",
+      "expert_references": [],
+      "rollout_references": [],
+      "references": [],
+      "task_family": "task-family/task-family_bicoord_prior_texchange_mics.md"
+    },
+    "extract_bottom_block_to_top": {
+      "prior_reference": "extract_bottom_block_to_top_s2",
+      "default_reference": null,
+      "runtime_binding": "binding/extract_bottom_block_to_top_s2.json",
+      "expert_references": [],
+      "rollout_references": [],
+      "references": [],
+      "task_family": "task-family/task-family_bicoord_prior_textract_bottom_block_to_top.md"
+    },
+    "fetch_block_with_roller": {
+      "prior_reference": "fetch_block_with_roller_s0",
+      "default_reference": null,
+      "runtime_binding": "binding/fetch_block_with_roller_s0.json",
+      "expert_references": [],
+      "rollout_references": [],
+      "references": [],
+      "task_family": "task-family/task-family_bicoord_prior_tfetch_block_with_roller.md"
+    },
+    "handover_block_with_bowls": {
+      "prior_reference": "handover_block_with_bowls_s1",
+      "default_reference": null,
+      "runtime_binding": "binding/handover_block_with_bowls_s1.json",
+      "expert_references": [],
+      "rollout_references": [],
+      "references": [],
+      "task_family": "task-family/task-family_bicoord_prior_thandover_block_with_bowls.md"
+    },
+    "jigsaw": {
+      "prior_reference": "jigsaw_s0",
+      "default_reference": null,
+      "runtime_binding": "binding/jigsaw_s0.json",
+      "expert_references": [],
+      "rollout_references": [],
+      "references": [],
+      "task_family": "task-family/task-family_bicoord_prior_tjigsaw.md"
+    },
+    "match_blocks_with_signs": {
+      "prior_reference": "match_blocks_with_signs_s0",
+      "default_reference": null,
+      "runtime_binding": "binding/match_blocks_with_signs_s0.json",
+      "expert_references": [],
+      "rollout_references": [],
+      "references": [],
+      "task_family": "task-family/task-family_bicoord_prior_tmatch_blocks_with_signs.md"
+    },
+    "place_plate_and_cup": {
+      "prior_reference": "place_plate_and_cup_s1",
+      "default_reference": null,
+      "runtime_binding": "binding/place_plate_and_cup_s1.json",
+      "expert_references": [],
+      "rollout_references": [],
+      "references": [],
+      "task_family": "task-family/task-family_bicoord_prior_tplace_plate_and_cup.md"
+    },
+    "stack_bowls": {
+      "prior_reference": "stack_bowls_s4",
+      "default_reference": null,
+      "runtime_binding": "binding/stack_bowls_s4.json",
+      "expert_references": [],
+      "rollout_references": [],
+      "references": [],
+      "task_family": "task-family/task-family_bicoord_prior_tstack_bowls.md"
+    },
+    "sweep_block": {
+      "prior_reference": "sweep_block_s0",
+      "default_reference": null,
+      "runtime_binding": "binding/sweep_block_s0.json",
+      "expert_references": [],
+      "rollout_references": [],
+      "references": [],
+      "task_family": "task-family/task-family_bicoord_prior_tsweep_block.md"
+    },
+    "cook": {
+      "default_reference": null,
+      "expert_references": [],
+      "prior_reference": "cook_s0",
+      "references": [],
+      "rollout_references": [],
+      "runtime_binding": "binding/cook_s0.json",
+      "task_family": "task-family/task-family_bicoord_prior_tcook.md"
+    },
+    "exchange_pots": {
+      "default_reference": null,
+      "expert_references": [],
+      "prior_reference": "exchange_pots_s7",
+      "references": [],
+      "rollout_references": [],
+      "runtime_binding": "binding/exchange_pots_s7.json",
+      "task_family": "task-family/task-family_bicoord_prior_texchange_pots.md"
+    },
+    "put_objects_cabinet": {
+      "default_reference": null,
+      "expert_references": [],
+      "prior_reference": "put_objects_cabinet_s0",
+      "references": [],
+      "rollout_references": [],
+      "runtime_binding": "binding/put_objects_cabinet_s0.json",
+      "task_family": "task-family/task-family_bicoord_prior_tput_objects_cabinet.md"
+    }
+  },
+  "adaptation_lineage": "lineage/planner_relation_fix_20261126.json",
+  "artifacts_sha256": {
+    "MEMORY.md": "1d5e9db46254f09a5ada87eb20f5b529cc0db83ce10ce19d06860f020ebff94a",
+    "README.md": "f3058b71524785b31294e399cb7e3269beaec501cb80249eba4f326924733dbc",
+    "binding/balance_roller_s0.json": "7b284540db5c8bbab2891922d94a944a2d23c86bdc544f433bc8528acb043f97",
+    "binding/build_bridge_s0.json": "9efdeda8f8764bd87e87dc179fe068428834410414c4f1d96cbc05e256adffe2",
+    "binding/build_tower_with_blocks_s5.json": "678a5c14e4d5a61b798fb199960de4d42b399a8be668750148446c9058cb8ee6",
+    "binding/clean_table_s10.json": "5a86ba2f0d2f6a79c348859cd20b5ac14cc048a29c515e73e2aa2ae9cf9f9eae",
+    "task-family/task-family_bicoord_prior_tcollect_pens.md": "bcf7f8195c2a15a0b49034de27b75ff28955d2df4cd87f5572d5144a1aa064e1",
+    "binding/collect_pens_s2.json": "1d1cb2a8d35d54bd46993e17b6909b3a2edaf029c84335ae8be0e147628d2d77",
+    "binding/cook_s0.json": "ca39a6e24b66913b7275e0f2a240123cbdfa4cf3103f6b3e28b66b5b307424e0",
+    "binding/divide_block_tower_s0.json": "08a604835b0e379a9a0ddc1bddf66cb863155764dbdf220614b3d1c417385e71",
+    "binding/divide_block_tower_s6.json": "0947bdafa40fc521ed4a92466e9871164b61c832bd8bba42bc714f4e57dece38",
+    "binding/exchange_mics_s0.json": "87361eeaf1a947297a8b5baefb4527f2052af2b9c46aeb5bdcf241991684a0b1",
+    "binding/exchange_pots_s3.json": "10dc96ddada9e7c0d9645e384c7865ff206f5e52cfbc98f4667a65a930df9f4e",
+    "binding/exchange_pots_s7.json": "3834b2cc6ca31c300232d2ac6a9832454038f99bd0ee9bbaa4cbc1f220c3bbf3",
+    "binding/extract_bottom_block_to_top_s1.json": "224da46f89763052fe33d2d4d2523f50f6b69cf2008b6a852e466c974f1971c6",
+    "binding/extract_bottom_block_to_top_s2.json": "d6f90bab108e570d8a231048b10f43c829a28b748b8e526cd0b23a565f098e29",
+    "task-family/task-family_bicoord_prior_tfetch_block_with_roller.md": "07c09bdf26f43fec634fc47e3a9a09090383de16c558b8a8fc8d99a5fecb11cf",
+    "binding/fetch_block_with_roller_s0.json": "7c190dbf5c02f9e4e2e035fe428d4c8b3139444f7135942b6b7f6eeada3e3f6a",
+    "task-family/task-family_bicoord_prior_thandover_block_with_bowls.md": "821cb8079f645aebc2798ce658fa3f94b7dd2f388bff213c47ce93d9bc943208",
+    "binding/handover_block_with_bowls_s1.json": "0022fdd87e6f7fc04cf6e6e121e23aae2a2e2ca2f3fd0403e0fa77ccd4b448ba",
+    "task-family/task-family_bicoord_prior_tjigsaw.md": "8ff10c8ecfc15affedb5a946ed0463dbd2958edb3bbee5e25902ba8875d7be3f",
+    "binding/jigsaw_s0.json": "3d57ab0ead258b7d5e621d53d43125ac27d77744b7f579841d98d3010d14fb62",
+    "binding/match_blocks_with_signs_s0.json": "d5eddbd09d9c96d6311f494bcb8b78dd359b34b765283827421e0c97d0d4f729",
+    "binding/place_plate_and_cup_s1.json": "655a9bafabbc27287252a91687c07771313c7a2b4ba8dd82a79d85ca6054cd78",
+    "binding/put_objects_cabinet_s0.json": "f60e66681a64cf419d45d677b76d248b22e87afa90f8eded3e309399915f5f1b",
+    "binding/stack_bowls_s4.json": "2ecfdcb76fa8816286f66cc70058b935624769127ab91800bf0c674405f28f50",
+    "binding/sweep_block_s0.json": "b11c130b3e001a97921964c6585474b04bc970af4f7ede8ae2dbf07b0791f08c",
+    "global/failure.md": "4e41c77e689e63f78ea9360f35f3c74a340194efebc80bb09a701aa39b85f242",
+    "global/perception.md": "e0bd18fc2d0f381b752be83c2fbc89985c302085b7d609d5a585e98b96f0147f",
+    "global/primitive.md": "173a22b8540d1af5f975af1880fcf52cd66ebaadb4194531e7f5068838fb5084",
+    "global/strategy.md": "d291f28c1ccd8c84355e6bccb44b902ca4d88371448902c55e225fc689f2c65f",
+    "lineage/corrected_dataset.json": "d16853c523d1f7ac348e62a11ef821854436fe83275748b35b962db74d4ccd9a",
+    "lineage/expert_task_records.jsonl": "3e83b44b9af3a5460ea3b617e9d7deafd9df08b3353d02ab582c5c5f7a42e2ad",
+    "lineage/family_refinement.json": "8852eb1ca9b7bdc694c721c837b60b573f8edba1778ca2faf6b398e965c9e61a",
+    "lineage/family_source_evidence.json": "3201f1a9e56e9f305d5ca033da0f037ea0c0befcd60934e54c55dfd3d3c93b3b",
+    "lineage/family_verified_override.json": "4a1ed9ad70f8474e9e988b676010d5e80c61d538bf8688d0f0337e3f5aceee07",
+    "lineage/task_family_induction.json": "ae25239785529c29b9262ad93c0515aeb5d1fddbbc6476352af7a13b95ff4bea",
+    "task-family/task-family_bicoord_prior_tcook.md": "774d3e86350599781e489ddc59e4a2f68c60086bb641e403c67cbe2922f9cb65",
+    "task-family/task-family_bicoord_prior_texchange_pots.md": "78e91c8f27318d9b23d2d42506bb389c67ceac99b4b57014f2b7d849ba367c77",
+    "task-family/task-family_bicoord_prior_tput_objects_cabinet.md": "d1443f10dd6b2f894abe043fce0ac89fa281d14528c10f2d2235cf96b603a97d",
+    "lineage/alignment_20261125.json": "52dda2310abfc53ddaa1f773540e6348d89f9a1ec5ad34eb566b4d7d2ce891ca",
+    "task-family/task-family_bicoord_prior_tbalance_roller.md": "d60244291a6c898612105eaadcfb382b9574d91f06a6e139154e2a8ffebae015",
+    "task-family/task-family_bicoord_prior_tbuild_bridge.md": "ffc040384dea3ed06f64c3256cb9a530353135b5641f17bc42ce09c0874f33db",
+    "task-family/task-family_bicoord_prior_tbuild_tower_with_blocks.md": "9faed010399813ffd8adab1a93950eb367326f3ce4f0508e2cd45af9b7ef4f69",
+    "task-family/task-family_bicoord_prior_tclean_table.md": "21902c4504589c9b56ddb13a2bb39106e9417740794b9d89891b2009cd2a6170",
+    "task-family/task-family_bicoord_prior_tdivide_block_tower.md": "7bee9b7d9c507e1504562f7578c171529856f4ed695c8150548126721d98c277",
+    "task-family/task-family_bicoord_prior_texchange_mics.md": "37841fc8b12657c000aee0adf20aeb30b3561e5cce7ddc6262176132de8c65fd",
+    "task-family/task-family_bicoord_prior_textract_bottom_block_to_top.md": "fbe00c15c15aea9e8fa055ca3dc1b5d8d229af441961dd6d13870251a283e758",
+    "task-family/task-family_bicoord_prior_tmatch_blocks_with_signs.md": "09a6e06eb9c2534ba98bf3fc8a48c347f1bb98d2f114193bc0e5e065ca7fe2e6",
+    "task-family/task-family_bicoord_prior_tplace_plate_and_cup.md": "4be6795fcf78629f24b3a6a51016994d789cf2cb9201ce2d57f5576ef1333066",
+    "task-family/task-family_bicoord_prior_tstack_bowls.md": "4ab1cb1be00df6bc862788fb3cb9902a4db6e534b130112b01e77d28bfde4843",
+    "task-family/task-family_bicoord_prior_tsweep_block.md": "eeed20322e2e33cce70ae190c9fcbf30b9ede543b8abbfe500d93be16031e7e1",
+    "lineage/robodojo_alignment_20261125.json": "97ecbe7761068b7a486719e27e590e7844ff17cd9396463ea19aad81a5c6e3f8",
+    "lineage/strategy_audit_20261125.json": "78811b6a692ece199f08cb64d0912b4cdf6721c87e0281aeda5a6b62f7769b04",
+    "lineage/decision_fix_20261126.json": "1badbbbd31246a0a1606f5870382904cc460044290368d14a70af6569cc1bb75",
+    "lineage/extract_support_fix_20261126.json": "9777a338554632b4c1f3d622f6f625ac8852b2b71bdda99040fdc3f623d79c89",
+    "lineage/controller_review_20261126.json": "85c8a776edcd9806577f9ff37e09c5d9a2b23c957f119bbea4da6c5022f459ec",
+    "lineage/route_preference_20261126.json": "07ab869149a6e4e5e2fced25a9f4c6e47f2b6934722fb684abf48d38038b6cbe",
+    "lineage/family_design_20261126.json": "345a3f3cfe08933ec0656b8151f32a474d06872f2548393d4e04d4d3663fafe4",
+    "lineage/planner_relation_fix_20261126.json": "54ac2c68e638e0ea721aa8b831ead24dc32c9d3ecc1b597ce441057d917d401d"
+  },
+  "source_selections": {
+    "balance_roller": {
+      "annotation_root": "data/datasets/primitivewam_13/annotations/balance_roller",
+      "catalog_closed_episode_count": 90,
+      "quarantined_route_count": 0,
+      "route_variant_count": 1,
+      "runtime_binding_reference": "build_bridge_s0",
+      "runtime_binding_source": "train_awam/data/prior_memory_bicoord/binding/build_bridge_s0.json",
+      "runtime_binding_source_sha256": "9efdeda8f8764bd87e87dc179fe068428834410414c4f1d96cbc05e256adffe2",
+      "source_command_count": 360,
+      "source_dataset_manifest_sha256": "9c3fa01c60fd01e83af5c55715cb1ce9097dab33895e3551be5e6f7badba870e",
+      "source_episode_count": 90,
+      "unreleased_annotation_candidates": []
+    },
+    "build_tower_with_blocks": {
+      "annotation_root": "data/datasets/primitivewam_13/annotations/build_tower_with_blocks",
+      "catalog_closed_episode_count": 94,
+      "quarantined_route_count": 0,
+      "route_variant_count": 8,
+      "runtime_binding_reference": "build_tower_with_blocks_s5",
+      "runtime_binding_source": "train_awam/data/prior_memory_bicoord/binding/build_tower_with_blocks_s5.json",
+      "runtime_binding_source_sha256": "678a5c14e4d5a61b798fb199960de4d42b399a8be668750148446c9058cb8ee6",
+      "source_command_count": 564,
+      "source_dataset_manifest_sha256": "9c3fa01c60fd01e83af5c55715cb1ce9097dab33895e3551be5e6f7badba870e",
+      "source_episode_count": 94,
+      "unreleased_annotation_candidates": []
+    },
+    "clean_table": {
+      "annotation_root": "data/datasets/primitivewam_13/annotations/clean_table",
+      "catalog_closed_episode_count": 69,
+      "quarantined_route_count": 0,
+      "route_variant_count": 14,
+      "runtime_binding_reference": "clean_table_s10",
+      "runtime_binding_source": "train_awam/data/prior_memory_bicoord/binding/clean_table_s10.json",
+      "runtime_binding_source_sha256": "5a86ba2f0d2f6a79c348859cd20b5ac14cc048a29c515e73e2aa2ae9cf9f9eae",
+      "source_command_count": 595,
+      "source_dataset_manifest_sha256": "9c3fa01c60fd01e83af5c55715cb1ce9097dab33895e3551be5e6f7badba870e",
+      "source_episode_count": 69,
+      "unreleased_annotation_candidates": []
+    },
+    "collect_pens": {
+      "annotation_root": "data/datasets/primitivewam_13/annotations/collect_pens",
+      "catalog_closed_episode_count": 89,
+      "quarantined_route_count": 1,
+      "route_variant_count": 14,
+      "runtime_binding_reference": "collect_pens_s2",
+      "runtime_binding_source": "train_awam/data/prior_memory_bicoord/binding/collect_pens_s2.json",
+      "runtime_binding_source_sha256": "1d1cb2a8d35d54bd46993e17b6909b3a2edaf029c84335ae8be0e147628d2d77",
+      "source_command_count": 856,
+      "source_dataset_manifest_sha256": "9c3fa01c60fd01e83af5c55715cb1ce9097dab33895e3551be5e6f7badba870e",
+      "source_episode_count": 90,
+      "unreleased_annotation_candidates": []
+    },
+    "divide_block_tower": {
+      "runtime_binding_reference": "divide_block_tower_s0",
+      "runtime_binding_source": "train_awam/data/prior_memory_bicoord/binding/divide_block_tower_s0.json",
+      "runtime_binding_source_sha256": "08a604835b0e379a9a0ddc1bddf66cb863155764dbdf220614b3d1c417385e71",
+      "annotation_root": "/data/datasets/primitivewam_11/annotations/divide_block_tower",
+      "annotation_set_sha256": "9cd910f8929da70c0473958d9bec8c48fd2389ae0343fdc278524f9f59260c8c",
+      "source_episode_count": 75,
+      "unreleased_annotation_candidates": [],
+      "catalog_closed_episode_count": 91,
+      "quarantined_route_count": 0,
+      "scope": "corrected train source; physical success not inferred",
+      "source_command_count": 332,
+      "source_dataset_manifest_sha256": "9c3fa01c60fd01e83af5c55715cb1ce9097dab33895e3551be5e6f7badba870e",
+      "source_split": "train"
+    },
+    "exchange_mics": {
+      "annotation_root": "data/datasets/primitivewam_13/annotations/exchange_mics",
+      "catalog_closed_episode_count": 81,
+      "quarantined_route_count": 0,
+      "route_variant_count": 1,
+      "runtime_binding_reference": "exchange_mics_s0",
+      "runtime_binding_source": "train_awam/data/prior_memory_bicoord/binding/exchange_mics_s0.json",
+      "runtime_binding_source_sha256": "87361eeaf1a947297a8b5baefb4527f2052af2b9c46aeb5bdcf241991684a0b1",
+      "source_command_count": 486,
+      "source_dataset_manifest_sha256": "9c3fa01c60fd01e83af5c55715cb1ce9097dab33895e3551be5e6f7badba870e",
+      "source_episode_count": 81,
+      "unreleased_annotation_candidates": []
+    },
+    "extract_bottom_block_to_top": {
+      "runtime_binding_reference": "extract_bottom_block_to_top_s1",
+      "runtime_binding_source": "train_awam/data/prior_memory_bicoord/binding/extract_bottom_block_to_top_s1.json",
+      "runtime_binding_source_sha256": "224da46f89763052fe33d2d4d2523f50f6b69cf2008b6a852e466c974f1971c6",
+      "annotation_root": "/data/datasets/primitivewam_11/annotations/extract_bottom_block_to_top",
+      "annotation_set_sha256": "a3d8575d44d94540fc2190504ef6ec12e04e25f3bd7d15f362c9fc346fd84449",
+      "source_episode_count": 76,
+      "unreleased_annotation_candidates": [],
+      "catalog_closed_episode_count": 97,
+      "quarantined_route_count": 0,
+      "scope": "corrected train source; physical success not inferred",
+      "source_command_count": 263,
+      "source_dataset_manifest_sha256": "9c3fa01c60fd01e83af5c55715cb1ce9097dab33895e3551be5e6f7badba870e",
+      "source_split": "train"
+    },
+    "fetch_block_with_roller": {
+      "annotation_root": "data/datasets/primitivewam_13/annotations/fetch_block_with_roller",
+      "catalog_closed_episode_count": 100,
+      "quarantined_route_count": 0,
+      "route_variant_count": 1,
+      "runtime_binding_reference": "fetch_block_with_roller_s0",
+      "runtime_binding_source": "train_awam/data/prior_memory_bicoord/binding/fetch_block_with_roller_s0.json",
+      "runtime_binding_source_sha256": "7c190dbf5c02f9e4e2e035fe428d4c8b3139444f7135942b6b7f6eeada3e3f6a",
+      "source_command_count": 500,
+      "source_dataset_manifest_sha256": "9c3fa01c60fd01e83af5c55715cb1ce9097dab33895e3551be5e6f7badba870e",
+      "source_episode_count": 100,
+      "source_split": "train",
+      "unreleased_annotation_candidates": []
+    },
+    "handover_block_with_bowls": {
+      "annotation_root": "/data/datasets/primitivewam_11/annotations/handover_block_with_bowls",
+      "quarantined_route_count": 0,
+      "runtime_binding_reference": "handover_block_with_bowls_s1",
+      "runtime_binding_source": "train_awam/data/prior_memory_bicoord/binding/handover_block_with_bowls_s1.json",
+      "runtime_binding_source_sha256": "1638140bdcb55e1c2682d3f430786dabe43be73c930eee191deb7f0b9885458e",
+      "annotation_set_sha256": "c6442b3db00271840cb91430b6d3c4e55f17d5fb4259d6e86cdbfb6ad784d448",
+      "source_episode_count": 27,
+      "unreleased_annotation_candidates": [],
+      "catalog_closed_episode_count": 27,
+      "route_variant_count": 1,
+      "source_command_count": 81
+    },
+    "jigsaw": {
+      "annotation_root": "data/datasets/primitivewam_13/annotations/jigsaw",
+      "catalog_closed_episode_count": 100,
+      "quarantined_route_count": 0,
+      "route_variant_count": 2,
+      "runtime_binding_reference": "jigsaw_s0",
+      "runtime_binding_source": "train_awam/data/prior_memory_bicoord/binding/jigsaw_s0.json",
+      "runtime_binding_source_sha256": "3d57ab0ead258b7d5e621d53d43125ac27d77744b7f579841d98d3010d14fb62",
+      "source_command_count": 601,
+      "source_dataset_manifest_sha256": "9c3fa01c60fd01e83af5c55715cb1ce9097dab33895e3551be5e6f7badba870e",
+      "source_episode_count": 100,
+      "source_split": "train",
+      "unreleased_annotation_candidates": []
+    },
+    "match_blocks_with_signs": {
+      "annotation_root": "/data/datasets/primitivewam_11/annotations/match_blocks_with_signs",
+      "quarantined_route_count": 0,
+      "runtime_binding_reference": "match_blocks_with_signs_s0",
+      "runtime_binding_source": "train_awam/data/prior_memory_bicoord/binding/match_blocks_with_signs_s0.json",
+      "runtime_binding_source_sha256": "046a7379bfbdf3ebf804bb152b0a0657f9d918841695ebede58f70f97845191c",
+      "annotation_set_sha256": "d95188a3e4ac8e46db988f517b749215e1ad7d0f58c9eb825b5a18cb0a1ef8ee",
+      "source_episode_count": 99,
+      "unreleased_annotation_candidates": [],
+      "catalog_closed_episode_count": 99,
+      "route_variant_count": 1,
+      "source_command_count": 990
+    },
+    "place_plate_and_cup": {
+      "annotation_root": "data/datasets/primitivewam_13/annotations/place_plate_and_cup",
+      "catalog_closed_episode_count": 79,
+      "quarantined_route_count": 0,
+      "route_variant_count": 2,
+      "runtime_binding_reference": "put_objects_cabinet_s0",
+      "runtime_binding_source": "outputs/bicoord_v12_five_tasks_50_20261116/memory/binding/put_objects_cabinet_s0.json",
+      "runtime_binding_source_sha256": "f60e66681a64cf419d45d677b76d248b22e87afa90f8eded3e309399915f5f1b",
+      "source_command_count": 602,
+      "source_dataset_manifest_sha256": "9c3fa01c60fd01e83af5c55715cb1ce9097dab33895e3551be5e6f7badba870e",
+      "source_episode_count": 86,
+      "unreleased_annotation_candidates": [],
+      "scope": "v12 exact source instructions; semantic-only historical sidecar, online observations ground objects",
+      "source_split": "train"
+    },
+    "stack_bowls": {
+      "annotation_root": "data/datasets/primitivewam_13/annotations/stack_bowls",
+      "catalog_closed_episode_count": 70,
+      "quarantined_route_count": 0,
+      "route_variant_count": 3,
+      "runtime_binding_reference": "stack_bowls_s4",
+      "runtime_binding_source": "train_awam/data/prior_memory_bicoord/binding/stack_bowls_s4.json",
+      "runtime_binding_source_sha256": "2ecfdcb76fa8816286f66cc70058b935624769127ab91800bf0c674405f28f50",
+      "source_command_count": 422,
+      "source_dataset_manifest_sha256": "9c3fa01c60fd01e83af5c55715cb1ce9097dab33895e3551be5e6f7badba870e",
+      "source_episode_count": 70,
+      "unreleased_annotation_candidates": []
+    },
+    "sweep_block": {
+      "annotation_root": "data/datasets/primitivewam_13/annotations/sweep_block",
+      "catalog_closed_episode_count": 98,
+      "quarantined_route_count": 0,
+      "route_variant_count": 1,
+      "runtime_binding_reference": "sweep_block_s0",
+      "runtime_binding_source": "train_awam/data/prior_memory_bicoord/binding/sweep_block_s0.json",
+      "runtime_binding_source_sha256": "b11c130b3e001a97921964c6585474b04bc970af4f7ede8ae2dbf07b0791f08c",
+      "source_command_count": 392,
+      "source_dataset_manifest_sha256": "9c3fa01c60fd01e83af5c55715cb1ce9097dab33895e3551be5e6f7badba870e",
+      "source_episode_count": 98,
+      "unreleased_annotation_candidates": []
+    },
+    "cook": {
+      "annotation_root": "data/datasets/primitivewam_13/annotations/cook",
+      "catalog_closed_episode_count": 78,
+      "quarantined_route_count": 0,
+      "runtime_binding_reference": "cook_s0",
+      "runtime_binding_source": "train_awam/data/prior_memory_bicoord/binding/cook_s0.json",
+      "runtime_binding_source_sha256": "ca39a6e24b66913b7275e0f2a240123cbdfa4cf3103f6b3e28b66b5b307424e0",
+      "scope": "v12 exact source instructions; semantic-only historical sidecar, online observations ground objects",
+      "source_command_count": 546,
+      "source_dataset_manifest_sha256": "9c3fa01c60fd01e83af5c55715cb1ce9097dab33895e3551be5e6f7badba870e",
+      "source_episode_count": 78,
+      "source_split": "train"
+    },
+    "exchange_pots": {
+      "annotation_root": "data/datasets/primitivewam_13/annotations/exchange_pots",
+      "quarantined_route_count": 35,
+      "runtime_binding_reference": "exchange_pots_s7",
+      "runtime_binding_source": "train_awam/data/prior_memory_bicoord/binding/exchange_pots_s7.json",
+      "runtime_binding_source_sha256": "3834b2cc6ca31c300232d2ac6a9832454038f99bd0ee9bbaa4cbc1f220c3bbf3",
+      "scope": "corrected train source; physical success not inferred",
+      "source_command_count": 258,
+      "source_dataset_manifest_sha256": "9c3fa01c60fd01e83af5c55715cb1ce9097dab33895e3551be5e6f7badba870e",
+      "source_episode_count": 43,
+      "source_split": "train"
+    },
+    "put_objects_cabinet": {
+      "annotation_root": "data/datasets/primitivewam_13/annotations/put_objects_cabinet",
+      "catalog_closed_episode_count": 86,
+      "quarantined_route_count": 0,
+      "runtime_binding_reference": "put_objects_cabinet_s0",
+      "runtime_binding_source": "train_awam/data/prior_memory_bicoord/binding/put_objects_cabinet_s0.json",
+      "runtime_binding_source_sha256": "f60e66681a64cf419d45d677b76d248b22e87afa90f8eded3e309399915f5f1b",
+      "scope": "v12 exact source instructions; semantic-only historical sidecar, online observations ground objects",
+      "source_command_count": 602,
+      "source_dataset_manifest_sha256": "9c3fa01c60fd01e83af5c55715cb1ce9097dab33895e3551be5e6f7badba870e",
+      "source_episode_count": 86,
+      "source_split": "train"
+    }
+  },
+  "coverage": {
+    "authoritative_task_count": 18,
+    "released_task_count": 18,
+    "missing_tasks": [],
+    "extra_tasks": []
+  },
+  "memory_artifacts": {
+    "files": {
+      "global/primitive.md": "173a22b8540d1af5f975af1880fcf52cd66ebaadb4194531e7f5068838fb5084",
+      "global/perception.md": "e0bd18fc2d0f381b752be83c2fbc89985c302085b7d609d5a585e98b96f0147f",
+      "global/strategy.md": "d291f28c1ccd8c84355e6bccb44b902ca4d88371448902c55e225fc689f2c65f",
+      "global/failure.md": "4e41c77e689e63f78ea9360f35f3c74a340194efebc80bb09a701aa39b85f242"
+    }
+  },
+  "global_memory": {
+    "published_kinds": [
+      "primitive",
+      "strategy"
+    ],
+    "allowed_kinds": [
+      "primitive",
+      "perception",
+      "strategy",
+      "failure"
+    ],
+    "leaves": {
+      "global/primitive.md": "173a22b8540d1af5f975af1880fcf52cd66ebaadb4194531e7f5068838fb5084",
+      "global/perception.md": "e0bd18fc2d0f381b752be83c2fbc89985c302085b7d609d5a585e98b96f0147f",
+      "global/strategy.md": "d291f28c1ccd8c84355e6bccb44b902ca4d88371448902c55e225fc689f2c65f",
+      "global/failure.md": "4e41c77e689e63f78ea9360f35f3c74a340194efebc80bb09a701aa39b85f242"
+    },
+    "default_leaves": [
+      "global/primitive.md",
+      "global/strategy.md"
+    ]
+  },
+  "task_specific_memory": {
+    "catalog_closure_audited": false,
+    "contains_cadence": false,
+    "contains_embedded_runtime_binding": false,
+    "contains_expert_execution_route": false,
+    "contains_runtime_cursor": false,
+    "contains_expert_prior_solution": true,
+    "expert_prior_source": "Mixed retained current15 task priors plus three restored v13 train-source Families; all18 callable conditions use v13 catalog",
+    "source_episode_count": 1362,
+    "catalog_closed_episode_count": 1281,
+    "quarantined_route_count": 1,
+    "private_expert_records": "lineage/expert_task_records.jsonl",
+    "private_expert_record_count": 1282,
+    "policy": "task-scoped goal, summarized expert solution backbone, role/Primitive composition support and guidance without a runtime cursor; full normalized expert records remain private lineage",
+    "catalog_closure_scope": "All18 runtime catalog compilation checked; retained15 historical prose/route corpus not re-inducted"
+  },
+  "primitive_definition_memory": {
+    "status": "PUBLISHED",
+    "scope": "global/primitive",
+    "source": "Memory v4 Primitive runtime definitions",
+    "files": {
+      "global/primitive.md": "173a22b8540d1af5f975af1880fcf52cd66ebaadb4194531e7f5068838fb5084"
+    }
+  },
+  "effectiveness_status": "NOT_RUN",
+  "optimization_publications": [
+    {
+      "date": "2026-10-31",
+      "scope": "Prompt/Global alignment: exact parameters, restricted independent compositions, evidence ownership, failure-only native finish",
+      "parent_manifest_sha256": "831dc5be45bb8aaa43638ef7a2f45c836b000fc46f7dc3f401dcd75c40d4bf64",
+      "changed_files": {
+        "global/strategy.md": "1f152d3eea5ac34d5f38dbc471efdcc8eca63f6ba0dfcd7f1e57854cb0c0cb24"
+      },
+      "source_review": "outputs/robodojo_bicoord_alignment_review_20261031/review.md",
+      "publication_record": "outputs/prompt_global_alignment_fix_20261031",
+      "status": "PUBLISHED_USER_AUTHORIZED_NO_MODEL_OR_ONLINE_RETEST",
+      "rendered_system_sha256": "35f15d35a4bb7d3e44957af00c318ab0937f863fca2610d64555bea8ff5a1d14"
+    },
+    {
+      "date": "2026-10-31",
+      "scope": "Shared BiCoord ToolResult contract; normalized measured gripper feedback; private motion/budget metadata; reserved failure leaf",
+      "parent_manifest_sha256": "4f88d188f49a29bd744b1347e9d8d3706bf4c4cc753facbb8d9c533aea7c70de",
+      "changed_files": {
+        "global/failure.md": "68f86c91788000b1538e88e1d60c4825e2447b27722d83c9cba78e17f8cc9bf7"
+      },
+      "rendered_system_sha256": "0e44d0c5e50b7d01dbcb3f7351d76bf8894ced9ffa9039ad099e442b135b9447",
+      "publication_record": "outputs/toolresult_bicoord_alignment_20261031",
+      "status": "PUBLISHED_USER_AUTHORIZED_NO_MODEL_OR_ONLINE_RETEST"
+    },
+    {
+      "date": "2026-10-31",
+      "scope": "User-directed removal of finish; continue supported attempts until environment/budget boundary",
+      "parent_manifest_sha256": "c3ecc2ed986e61f528763592061ebfe6440f98562cf7cd0613d1c8ec1b5c79b3",
+      "changed_files": {
+        "global/strategy.md": "e97d1fec5ceb6e22c3e421449ab044a33033b35b8ca3fb89027a2976c2bfb9e1"
+      },
+      "rendered_system_sha256": "b034b1cb9f863ccb31daaad6b86fbf2687bccc5c7e2fce4010d14c40f0744906",
+      "publication_record": "outputs/remove_finish_20261031",
+      "status": "PUBLISHED_NO_MODEL_OR_ONLINE_RETEST"
+    },
+    {
+      "date": "2026-10-31",
+      "scope": "Explicit public ToolResult interpretation in Prompt; RoboDojo fixed Pour/Twist schedule exception restored",
+      "system_sha256": "28d3590fb179da8b77b0565ea3d6627a34774e3861d251d9a37e558f9322cdae",
+      "source": "outputs/toolresult_prompt_memory_audit_20261031",
+      "online_retested": false
+    }
+  ],
+  "benchmark": "bicoord"
+}

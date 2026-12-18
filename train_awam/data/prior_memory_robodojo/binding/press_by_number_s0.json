@@ -1,0 +1,863 @@
+{
+  "task": "press_by_number",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Press the two red buttons the required number of times according to the number cards, then press the blue button to confirm.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__press_by_number__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "cb4a532fed5a8890b3f01f31558a94ffc59dac86bad8dc5b02ba3c85f90403d9",
+  "skills": [
+    {
+      "skill_name": "press_object",
+      "start_frame": 0,
+      "end_frame": 172,
+      "arguments": {
+        "target_part": "the red button on the left",
+        "effector": "left"
+      },
+      "instruction": "Press the red button on the left with the left arm, 9 times."
+    },
+    {
+      "skill_name": "press_object",
+      "start_frame": 173,
+      "end_frame": 229,
+      "arguments": {
+        "target_part": "the blue button on the right",
+        "effector": "right"
+      },
+      "instruction": "Press the blue button on the right with the right arm, once."
+    },
+    {
+      "skill_name": "press_object",
+      "start_frame": 230,
+      "end_frame": 286,
+      "arguments": {
+        "target_part": "the red button in the middle",
+        "effector": "left"
+      },
+      "instruction": "Press the red button in the middle with the left arm, once."
+    },
+    {
+      "skill_name": "press_object",
+      "start_frame": 287,
+      "end_frame": 344,
+      "arguments": {
+        "target_part": "the blue button on the right",
+        "effector": "right"
+      },
+      "instruction": "Press the blue button on the right with the right arm, once."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 345,
+      "end_frame": 376,
+      "arguments": {},
+      "instruction": ""
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "press_by_number",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        54
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          54
+        ],
+        "right": [
+          0,
+          172
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Press",
+          "start_frame": 0,
+          "end_frame": 54,
+          "arguments": {
+            "target_part": "the red button on the left",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 172,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Press",
+          "object": "the red button on the left"
+        }
+      },
+      "instruction": "Press the red button on the left once with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Press",
+          "object": "the red button on the left"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__press_by_number__arx_x5__0.annotation.json",
+      "annotation_sha256": "cb4a532fed5a8890b3f01f31558a94ffc59dac86bad8dc5b02ba3c85f90403d9",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__press_by_number__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "cb4a532fed5a8890b3f01f31558a94ffc59dac86bad8dc5b02ba3c85f90403d9",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Press",
+          "object": "the red button on the left"
+        }
+      }
+    },
+    {
+      "task": "press_by_number",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        55,
+        69
+      ],
+      "source_segments": {
+        "left": [
+          55,
+          69
+        ],
+        "right": [
+          0,
+          172
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Press",
+          "start_frame": 55,
+          "end_frame": 69,
+          "arguments": {
+            "target_part": "the red button on the left",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 172,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Press",
+          "object": "the red button on the left"
+        }
+      },
+      "instruction": "Press the red button on the left once with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Press",
+          "object": "the red button on the left"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__press_by_number__arx_x5__0.annotation.json",
+      "annotation_sha256": "cb4a532fed5a8890b3f01f31558a94ffc59dac86bad8dc5b02ba3c85f90403d9",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__press_by_number__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "cb4a532fed5a8890b3f01f31558a94ffc59dac86bad8dc5b02ba3c85f90403d9",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Press",
+          "object": "the red button on the left"
+        }
+      }
+    },
+    {
+      "task": "press_by_number",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        70,
+        83
+      ],
+      "source_segments": {
+        "left": [
+          70,
+          83
+        ],
+        "right": [
+          0,
+          172
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Press",
+          "start_frame": 70,
+          "end_frame": 83,
+          "arguments": {
+            "target_part": "the red button on the left",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 172,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Press",
+          "object": "the red button on the left"
+        }
+      },
+      "instruction": "Press the red button on the left once with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Press",
+          "object": "the red button on the left"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__press_by_number__arx_x5__0.annotation.json",
+      "annotation_sha256": "cb4a532fed5a8890b3f01f31558a94ffc59dac86bad8dc5b02ba3c85f90403d9",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__press_by_number__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "cb4a532fed5a8890b3f01f31558a94ffc59dac86bad8dc5b02ba3c85f90403d9",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Press",
+          "object": "the red button on the left"
+        }
+      }
+    },
+    {
+      "task": "press_by_number",
+      "episode": 0,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        84,
+        98
+      ],
+      "source_segments": {
+        "left": [
+          84,
+          98
+        ],
+        "right": [
+          0,
+          172
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Press",
+          "start_frame": 84,
+          "end_frame": 98,
+          "arguments": {
+            "target_part": "the red button on the left",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 172,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Press",
+          "object": "the red button on the left"
+        }
+      },
+      "instruction": "Press the red button on the left once with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Press",
+          "object": "the red button on the left"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__press_by_number__arx_x5__0.annotation.json",
+      "annotation_sha256": "cb4a532fed5a8890b3f01f31558a94ffc59dac86bad8dc5b02ba3c85f90403d9",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__press_by_number__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "cb4a532fed5a8890b3f01f31558a94ffc59dac86bad8dc5b02ba3c85f90403d9",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Press",
+          "object": "the red button on the left"
+        }
+      }
+    },
+    {
+      "task": "press_by_number",
+      "episode": 0,
+      "split": "train",
+      "card": 5,
+      "interval": [
+        99,
+        113
+      ],
+      "source_segments": {
+        "left": [
+          99,
+          113
+        ],
+        "right": [
+          0,
+          172
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Press",
+          "start_frame": 99,
+          "end_frame": 113,
+          "arguments": {
+            "target_part": "the red button on the left",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 172,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Press",
+          "object": "the red button on the left"
+        }
+      },
+      "instruction": "Press the red button on the left once with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Press",
+          "object": "the red button on the left"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__press_by_number__arx_x5__0.annotation.json",
+      "annotation_sha256": "cb4a532fed5a8890b3f01f31558a94ffc59dac86bad8dc5b02ba3c85f90403d9",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__press_by_number__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "cb4a532fed5a8890b3f01f31558a94ffc59dac86bad8dc5b02ba3c85f90403d9",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Press",
+          "object": "the red button on the left"
+        }
+      }
+    },
+    {
+      "task": "press_by_number",
+      "episode": 0,
+      "split": "train",
+      "card": 6,
+      "interval": [
+        114,
+        129
+      ],
+      "source_segments": {
+        "left": [
+          114,
+          129
+        ],
+        "right": [
+          0,
+          172
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Press",
+          "start_frame": 114,
+          "end_frame": 129,
+          "arguments": {
+            "target_part": "the red button on the left",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 172,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Press",
+          "object": "the red button on the left"
+        }
+      },
+      "instruction": "Press the red button on the left once with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Press",
+          "object": "the red button on the left"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__press_by_number__arx_x5__0.annotation.json",
+      "annotation_sha256": "cb4a532fed5a8890b3f01f31558a94ffc59dac86bad8dc5b02ba3c85f90403d9",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__press_by_number__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "cb4a532fed5a8890b3f01f31558a94ffc59dac86bad8dc5b02ba3c85f90403d9",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Press",
+          "object": "the red button on the left"
+        }
+      }
+    },
+    {
+      "task": "press_by_number",
+      "episode": 0,
+      "split": "train",
+      "card": 7,
+      "interval": [
+        130,
+        144
+      ],
+      "source_segments": {
+        "left": [
+          130,
+          144
+        ],
+        "right": [
+          0,
+          172
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Press",
+          "start_frame": 130,
+          "end_frame": 144,
+          "arguments": {
+            "target_part": "the red button on the left",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 172,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Press",
+          "object": "the red button on the left"
+        }
+      },
+      "instruction": "Press the red button on the left once with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Press",
+          "object": "the red button on the left"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__press_by_number__arx_x5__0.annotation.json",
+      "annotation_sha256": "cb4a532fed5a8890b3f01f31558a94ffc59dac86bad8dc5b02ba3c85f90403d9",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__press_by_number__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "cb4a532fed5a8890b3f01f31558a94ffc59dac86bad8dc5b02ba3c85f90403d9",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Press",
+          "object": "the red button on the left"
+        }
+      }
+    },
+    {
+      "task": "press_by_number",
+      "episode": 0,
+      "split": "train",
+      "card": 8,
+      "interval": [
+        145,
+        158
+      ],
+      "source_segments": {
+        "left": [
+          145,
+          158
+        ],
+        "right": [
+          0,
+          172
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Press",
+          "start_frame": 145,
+          "end_frame": 158,
+          "arguments": {
+            "target_part": "the red button on the left",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 172,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Press",
+          "object": "the red button on the left"
+        }
+      },
+      "instruction": "Press the red button on the left once with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Press",
+          "object": "the red button on the left"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__press_by_number__arx_x5__0.annotation.json",
+      "annotation_sha256": "cb4a532fed5a8890b3f01f31558a94ffc59dac86bad8dc5b02ba3c85f90403d9",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__press_by_number__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "cb4a532fed5a8890b3f01f31558a94ffc59dac86bad8dc5b02ba3c85f90403d9",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Press",
+          "object": "the red button on the left"
+        }
+      }
+    },
+    {
+      "task": "press_by_number",
+      "episode": 0,
+      "split": "train",
+      "card": 9,
+      "interval": [
+        159,
+        172
+      ],
+      "source_segments": {
+        "left": [
+          159,
+          172
+        ],
+        "right": [
+          0,
+          172
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Press",
+          "start_frame": 159,
+          "end_frame": 172,
+          "arguments": {
+            "target_part": "the red button on the left",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 172,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Press",
+          "object": "the red button on the left"
+        }
+      },
+      "instruction": "Press the red button on the left once with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Press",
+          "object": "the red button on the left"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__press_by_number__arx_x5__0.annotation.json",
+      "annotation_sha256": "cb4a532fed5a8890b3f01f31558a94ffc59dac86bad8dc5b02ba3c85f90403d9",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__press_by_number__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "cb4a532fed5a8890b3f01f31558a94ffc59dac86bad8dc5b02ba3c85f90403d9",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Press",
+          "object": "the red button on the left"
+        }
+      }
+    },
+    {
+      "task": "press_by_number",
+      "episode": 0,
+      "split": "train",
+      "card": 10,
+      "interval": [
+        173,
+        229
+      ],
+      "source_segments": {
+        "left": [
+          173,
+          229
+        ],
+        "right": [
+          173,
+          229
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 173,
+          "end_frame": 229,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Press",
+          "start_frame": 173,
+          "end_frame": 229,
+          "arguments": {
+            "target_part": "the blue button on the right",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Press",
+          "object": "the blue button on the right"
+        }
+      },
+      "instruction": "Press the blue button on the right once with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Press",
+          "object": "the blue button on the right"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__press_by_number__arx_x5__0.annotation.json",
+      "annotation_sha256": "cb4a532fed5a8890b3f01f31558a94ffc59dac86bad8dc5b02ba3c85f90403d9",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__press_by_number__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "cb4a532fed5a8890b3f01f31558a94ffc59dac86bad8dc5b02ba3c85f90403d9",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Press",
+          "object": "the blue button on the right"
+        }
+      }
+    },
+    {
+      "task": "press_by_number",
+      "episode": 0,
+      "split": "train",
+      "card": 11,
+      "interval": [
+        230,
+        286
+      ],
+      "source_segments": {
+        "left": [
+          230,
+          286
+        ],
+        "right": [
+          230,
+          286
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Press",
+          "start_frame": 230,
+          "end_frame": 286,
+          "arguments": {
+            "target_part": "the red button in the middle",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 230,
+          "end_frame": 286,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Press",
+          "object": "the red button in the middle"
+        }
+      },
+      "instruction": "Press the red button in the middle once with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Press",
+          "object": "the red button in the middle"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__press_by_number__arx_x5__0.annotation.json",
+      "annotation_sha256": "cb4a532fed5a8890b3f01f31558a94ffc59dac86bad8dc5b02ba3c85f90403d9",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__press_by_number__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "cb4a532fed5a8890b3f01f31558a94ffc59dac86bad8dc5b02ba3c85f90403d9",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Press",
+          "object": "the red button in the middle"
+        }
+      }
+    },
+    {
+      "task": "press_by_number",
+      "episode": 0,
+      "split": "train",
+      "card": 12,
+      "interval": [
+        287,
+        344
+      ],
+      "source_segments": {
+        "left": [
+          287,
+          344
+        ],
+        "right": [
+          287,
+          344
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 287,
+          "end_frame": 344,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Press",
+          "start_frame": 287,
+          "end_frame": 344,
+          "arguments": {
+            "target_part": "the blue button on the right",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Press",
+          "object": "the blue button on the right"
+        }
+      },
+      "instruction": "Press the blue button on the right once with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Press",
+          "object": "the blue button on the right"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__press_by_number__arx_x5__0.annotation.json",
+      "annotation_sha256": "cb4a532fed5a8890b3f01f31558a94ffc59dac86bad8dc5b02ba3c85f90403d9",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__press_by_number__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "cb4a532fed5a8890b3f01f31558a94ffc59dac86bad8dc5b02ba3c85f90403d9",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Press",
+          "object": "the blue button on the right"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "the blue button on the right",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "the red button in the middle",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_2",
+      "referring_expression": "the red button on the left",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

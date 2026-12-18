@@ -1,0 +1,277 @@
+{
+  "task": "deposit_coin",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Pick up the coin from the holder and insert it precisely into the coin bank.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__deposit_coin__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "2ea5620a3a9355794eb580f57e62e104fca7ad4d349f37532d412045364c3c74",
+  "skills": [
+    {
+      "skill_name": "acquire_objects",
+      "start_frame": 0,
+      "end_frame": 41,
+      "arguments": {
+        "objects": "the coin",
+        "arm": "right"
+      },
+      "instruction": "Pick up the coin with the right arm."
+    },
+    {
+      "skill_name": "handover",
+      "start_frame": 42,
+      "end_frame": 133,
+      "arguments": {
+        "target": "the coin",
+        "giver_arm": "right",
+        "receiver_arm": "left"
+      },
+      "instruction": "Pass the coin from the right arm to the left arm, releasing it only after the receiving arm holds it."
+    },
+    {
+      "skill_name": "place_objects",
+      "start_frame": 134,
+      "end_frame": 167,
+      "arguments": {
+        "constraint": "through the slot",
+        "destination": "into the coin bank",
+        "objects": "the coin"
+      },
+      "instruction": "Place the coin into the coin bank through the slot."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 168,
+      "end_frame": 190,
+      "arguments": {},
+      "instruction": ""
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "deposit_coin",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        41
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          41
+        ],
+        "right": [
+          0,
+          41
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 41,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 41,
+          "arguments": {
+            "target": "the coin",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the coin"
+        }
+      },
+      "instruction": "Grasp the coin with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the coin"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__deposit_coin__arx_x5__0.annotation.json",
+      "annotation_sha256": "2ea5620a3a9355794eb580f57e62e104fca7ad4d349f37532d412045364c3c74",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__deposit_coin__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "2ea5620a3a9355794eb580f57e62e104fca7ad4d349f37532d412045364c3c74",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the coin"
+        }
+      }
+    },
+    {
+      "task": "deposit_coin",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        42,
+        133
+      ],
+      "source_segments": {
+        "left": [
+          42,
+          133
+        ],
+        "right": [
+          42,
+          133
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Handover",
+          "start_frame": 42,
+          "end_frame": 133,
+          "arguments": {
+            "target": "the coin",
+            "giver_arm": "right",
+            "receiver_arm": "left",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Handover",
+          "start_frame": 42,
+          "end_frame": 133,
+          "arguments": {
+            "target": "the coin",
+            "giver_arm": "right",
+            "receiver_arm": "left",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the coin",
+          "giver_arm": "right",
+          "receiver_arm": "left"
+        }
+      },
+      "instruction": "Pass the coin from the right arm to the left arm, releasing it only after the receiving arm holds it.",
+      "mode": "handover",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the coin",
+          "giver_arm": "right",
+          "receiver_arm": "left"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__deposit_coin__arx_x5__0.annotation.json",
+      "annotation_sha256": "2ea5620a3a9355794eb580f57e62e104fca7ad4d349f37532d412045364c3c74",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__deposit_coin__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "2ea5620a3a9355794eb580f57e62e104fca7ad4d349f37532d412045364c3c74",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the coin",
+          "giver_arm": "right",
+          "receiver_arm": "left"
+        }
+      }
+    },
+    {
+      "task": "deposit_coin",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        134,
+        167
+      ],
+      "source_segments": {
+        "left": [
+          134,
+          167
+        ],
+        "right": [
+          134,
+          167
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 134,
+          "end_frame": 167,
+          "arguments": {
+            "placement_relation": "into the coin bank",
+            "target": "the coin",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 134,
+          "end_frame": 167,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the coin",
+          "reference": "into the coin bank"
+        }
+      },
+      "instruction": "Precisely place the coin into the coin bank with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the coin",
+          "reference": "into the coin bank"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__deposit_coin__arx_x5__0.annotation.json",
+      "annotation_sha256": "2ea5620a3a9355794eb580f57e62e104fca7ad4d349f37532d412045364c3c74",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__deposit_coin__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "2ea5620a3a9355794eb580f57e62e104fca7ad4d349f37532d412045364c3c74",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the coin",
+          "reference": "into the coin bank"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "the coin",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

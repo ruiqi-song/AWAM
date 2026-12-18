@@ -1,0 +1,1547 @@
+{
+  "records": [
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the upper-left object"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the upper-right object"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "primitive_id": "clean_table/released/0",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the upper-left object",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the upper-left object"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 76,
+                "kind": "close",
+                "start": 63
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 76,
+                  "kind": "close",
+                  "start": 63
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "026b84d1e17e9d55656006f3f5cc19dce1cba62f563aa1d4bdc4764f7ffd3240"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 63,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__clean_table__clean__50::visual-cycle:left:0",
+            "pixel_xy": [
+              66.39,
+              103.63
+            ],
+            "referring_expression": "the upper-left object",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the upper-right object",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the upper-right object"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 76,
+                "kind": "close",
+                "start": 63
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 76,
+                  "kind": "close",
+                  "start": 63
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "026b84d1e17e9d55656006f3f5cc19dce1cba62f563aa1d4bdc4764f7ffd3240"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 63,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__clean_table__clean__50::visual-cycle:right:0",
+            "pixel_xy": [
+              266.19,
+              92.05
+            ],
+            "referring_expression": "the upper-right object",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__clean_table__clean__50/native-stage-0",
+        "step_id": "5238c372597f292c541094534f98f6debea9d94d13598748d9f3c808137d73d5"
+      },
+      "released_wam_condition": "Pick up an object on the left with the left arm, and pick up an object on the right with the right arm.",
+      "skill_id": "bicoord__clean_table__clean__50/native-stage-0",
+      "skill_instruction": "Pick up the first object and the second object.",
+      "skill_name": "acquire_objects",
+      "source_interval": [
+        0,
+        76
+      ],
+      "type": "grasp",
+      "v4_primitive": "Grasp"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the upper-left object"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the upper-right object"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "position_goal": "reach the placement position",
+      "primitive_id": "clean_table/released/1",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the dustbin",
+            "target": "the upper-left object",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the dustbin",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the upper-left object"
+          },
+          "destination": {
+            "category": "dustbin",
+            "instance_id": "semantic-reference:dustbin",
+            "referring_expression": "the dustbin"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 76,
+                "kind": "close",
+                "start": 63
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 76,
+                  "kind": "close",
+                  "start": 63
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "026b84d1e17e9d55656006f3f5cc19dce1cba62f563aa1d4bdc4764f7ffd3240"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 63,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__clean_table__clean__50::visual-cycle:left:0",
+            "pixel_xy": [
+              66.39,
+              103.63
+            ],
+            "referring_expression": "the upper-left object",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "maintain control of the object",
+            "reference": null,
+            "target": "the upper-right object",
+            "tool": null
+          },
+          "arguments": {
+            "effect_description": "maintain control of the object",
+            "hold_interval": "throughout the accompanying manipulation",
+            "hold_relation": "maintain control of the object",
+            "target": "the upper-right object"
+          },
+          "effect_description": "maintain control of the object",
+          "hold_interval": "throughout the accompanying manipulation",
+          "hold_relation": "maintain control of the object",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 76,
+                "kind": "close",
+                "start": 63
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 76,
+                  "kind": "close",
+                  "start": 63
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "026b84d1e17e9d55656006f3f5cc19dce1cba62f563aa1d4bdc4764f7ffd3240"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 63,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__clean_table__clean__50::visual-cycle:right:0",
+            "pixel_xy": [
+              266.19,
+              92.05
+            ],
+            "referring_expression": "the upper-right object",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__clean_table__clean__50/native-stage-1",
+        "step_id": "f86741c8b1e1e30d3bdcfa2863404d91eafddf008125a692daa211b79aff93df"
+      },
+      "released_wam_condition": "Place the object you are holding into the dustbin with the left arm, and keep still with the right arm.",
+      "skill_id": "bicoord__clean_table__clean__50/native-stage-1",
+      "skill_instruction": "Place the first object into the dustbin.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        77,
+        101
+      ],
+      "type": "hold",
+      "v4_primitive": "Hold"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the upper-left object"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the upper-right object"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "position_goal": "reach the placement position",
+      "primitive_id": "clean_table/released/2",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the dustbin",
+            "target": "the upper-left object",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the dustbin",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the upper-left object"
+          },
+          "destination": {
+            "category": "dustbin",
+            "instance_id": "semantic-reference:dustbin",
+            "referring_expression": "the dustbin"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 76,
+                "kind": "close",
+                "start": 63
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 76,
+                  "kind": "close",
+                  "start": 63
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "026b84d1e17e9d55656006f3f5cc19dce1cba62f563aa1d4bdc4764f7ffd3240"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 63,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__clean_table__clean__50::visual-cycle:left:0",
+            "pixel_xy": [
+              66.39,
+              103.63
+            ],
+            "referring_expression": "the upper-left object",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "maintain control of the object",
+            "reference": null,
+            "target": "the upper-right object",
+            "tool": null
+          },
+          "arguments": {
+            "effect_description": "maintain control of the object",
+            "hold_interval": "throughout the accompanying manipulation",
+            "hold_relation": "maintain control of the object",
+            "target": "the upper-right object"
+          },
+          "effect_description": "maintain control of the object",
+          "hold_interval": "throughout the accompanying manipulation",
+          "hold_relation": "maintain control of the object",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 76,
+                "kind": "close",
+                "start": 63
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 76,
+                  "kind": "close",
+                  "start": 63
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "026b84d1e17e9d55656006f3f5cc19dce1cba62f563aa1d4bdc4764f7ffd3240"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 63,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__clean_table__clean__50::visual-cycle:right:0",
+            "pixel_xy": [
+              266.19,
+              92.05
+            ],
+            "referring_expression": "the upper-right object",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__clean_table__clean__50/native-stage-1",
+        "step_id": "f86741c8b1e1e30d3bdcfa2863404d91eafddf008125a692daa211b79aff93df"
+      },
+      "released_wam_condition": "Place the object you are holding into the dustbin with the left arm, and keep still with the right arm.",
+      "skill_id": "bicoord__clean_table__clean__50/native-stage-1",
+      "skill_instruction": "Place the first object into the dustbin.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        102,
+        140
+      ],
+      "type": "hold",
+      "v4_primitive": "Hold"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the upper-left object"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the upper-right object"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "placement_relation": "inside the dustbin",
+      "primitive_id": "clean_table/released/3",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "inside the dustbin",
+            "reference": "the dustbin",
+            "target": "the upper-left object",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the dustbin",
+            "effect_description": "inside the dustbin",
+            "placement_relation": "inside the dustbin",
+            "target": "the upper-left object"
+          },
+          "destination": {
+            "category": "dustbin",
+            "instance_id": "semantic-reference:dustbin",
+            "referring_expression": "the dustbin"
+          },
+          "effect_description": "inside the dustbin",
+          "placement_relation": "inside the dustbin",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 76,
+                "kind": "close",
+                "start": 63
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 76,
+                  "kind": "close",
+                  "start": 63
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "026b84d1e17e9d55656006f3f5cc19dce1cba62f563aa1d4bdc4764f7ffd3240"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 63,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__clean_table__clean__50::visual-cycle:left:0",
+            "pixel_xy": [
+              66.39,
+              103.63
+            ],
+            "referring_expression": "the upper-left object",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "maintain control of the object",
+            "reference": null,
+            "target": "the upper-right object",
+            "tool": null
+          },
+          "arguments": {
+            "effect_description": "maintain control of the object",
+            "hold_interval": "throughout the accompanying manipulation",
+            "hold_relation": "maintain control of the object",
+            "target": "the upper-right object"
+          },
+          "effect_description": "maintain control of the object",
+          "hold_interval": "throughout the accompanying manipulation",
+          "hold_relation": "maintain control of the object",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 76,
+                "kind": "close",
+                "start": 63
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 76,
+                  "kind": "close",
+                  "start": 63
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "026b84d1e17e9d55656006f3f5cc19dce1cba62f563aa1d4bdc4764f7ffd3240"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 63,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__clean_table__clean__50::visual-cycle:right:0",
+            "pixel_xy": [
+              266.19,
+              92.05
+            ],
+            "referring_expression": "the upper-right object",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__clean_table__clean__50/native-stage-1",
+        "step_id": "1c4e88953a977f0793382d1bf5cda777a9ef4ad524a9abd77d50162d1a00446f"
+      },
+      "released_wam_condition": "Place the object you are holding into the dustbin with the left arm, and keep still with the right arm.",
+      "skill_id": "bicoord__clean_table__clean__50/native-stage-1",
+      "skill_instruction": "Place the first object into the dustbin.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        141,
+        157
+      ],
+      "type": "hold",
+      "v4_primitive": "Hold"
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "clean_table/released/mixed/4",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the lower-left object",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the lower-left object"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 256,
+                "kind": "close",
+                "start": 243
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 256,
+                  "kind": "close",
+                  "start": 243
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "026b84d1e17e9d55656006f3f5cc19dce1cba62f563aa1d4bdc4764f7ffd3240"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 243,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__clean_table__clean__50::visual-cycle:left:1",
+            "pixel_xy": [
+              50.68,
+              150.66
+            ],
+            "referring_expression": "the lower-left object",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "maintain control of the object",
+            "reference": null,
+            "target": "the upper-right object",
+            "tool": null
+          },
+          "arguments": {
+            "effect_description": "maintain control of the object",
+            "hold_interval": "throughout the accompanying manipulation",
+            "hold_relation": "maintain control of the object",
+            "target": "the upper-right object"
+          },
+          "effect_description": "maintain control of the object",
+          "hold_interval": "throughout the accompanying manipulation",
+          "hold_relation": "maintain control of the object",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 76,
+                "kind": "close",
+                "start": 63
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 76,
+                  "kind": "close",
+                  "start": 63
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "026b84d1e17e9d55656006f3f5cc19dce1cba62f563aa1d4bdc4764f7ffd3240"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 63,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__clean_table__clean__50::visual-cycle:right:0",
+            "pixel_xy": [
+              266.19,
+              92.05
+            ],
+            "referring_expression": "the upper-right object",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__clean_table__clean__50/native-stage-2",
+        "step_id": "d4dff610cdf734bb90f1ae6b20cf04741835680c4fffa1fc9c4467e79533bd9c"
+      },
+      "released_wam_condition": "Pick up the remained object on the left with the left arm, and place the object you are holding into the dustbin with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__clean_table__clean__50/native-stage-2",
+      "skill_instruction": "Place the second object into the dustbin and pick up the third object.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        158,
+        186
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Grasp",
+        "Hold"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "clean_table/released/mixed/5",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the lower-left object",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the lower-left object"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 256,
+                "kind": "close",
+                "start": 243
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 256,
+                  "kind": "close",
+                  "start": 243
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "026b84d1e17e9d55656006f3f5cc19dce1cba62f563aa1d4bdc4764f7ffd3240"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 243,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__clean_table__clean__50::visual-cycle:left:1",
+            "pixel_xy": [
+              50.68,
+              150.66
+            ],
+            "referring_expression": "the lower-left object",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "maintain control of the object",
+            "reference": null,
+            "target": "the upper-right object",
+            "tool": null
+          },
+          "arguments": {
+            "effect_description": "maintain control of the object",
+            "hold_interval": "throughout the accompanying manipulation",
+            "hold_relation": "maintain control of the object",
+            "target": "the upper-right object"
+          },
+          "effect_description": "maintain control of the object",
+          "hold_interval": "throughout the accompanying manipulation",
+          "hold_relation": "maintain control of the object",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 76,
+                "kind": "close",
+                "start": 63
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 76,
+                  "kind": "close",
+                  "start": 63
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "026b84d1e17e9d55656006f3f5cc19dce1cba62f563aa1d4bdc4764f7ffd3240"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 63,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__clean_table__clean__50::visual-cycle:right:0",
+            "pixel_xy": [
+              266.19,
+              92.05
+            ],
+            "referring_expression": "the upper-right object",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__clean_table__clean__50/native-stage-2",
+        "step_id": "d4dff610cdf734bb90f1ae6b20cf04741835680c4fffa1fc9c4467e79533bd9c"
+      },
+      "released_wam_condition": "Pick up the remained object on the left with the left arm, and place the object you are holding into the dustbin with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__clean_table__clean__50/native-stage-2",
+      "skill_instruction": "Place the second object into the dustbin and pick up the third object.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        187,
+        229
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Grasp",
+        "Hold"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "clean_table/released/mixed/6",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the lower-left object",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the lower-left object"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 256,
+                "kind": "close",
+                "start": 243
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 256,
+                  "kind": "close",
+                  "start": 243
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "026b84d1e17e9d55656006f3f5cc19dce1cba62f563aa1d4bdc4764f7ffd3240"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 243,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__clean_table__clean__50::visual-cycle:left:1",
+            "pixel_xy": [
+              50.68,
+              150.66
+            ],
+            "referring_expression": "the lower-left object",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "maintain control of the object",
+            "reference": null,
+            "target": "the upper-right object",
+            "tool": null
+          },
+          "arguments": {
+            "effect_description": "maintain control of the object",
+            "hold_interval": "throughout the accompanying manipulation",
+            "hold_relation": "maintain control of the object",
+            "target": "the upper-right object"
+          },
+          "effect_description": "maintain control of the object",
+          "hold_interval": "throughout the accompanying manipulation",
+          "hold_relation": "maintain control of the object",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 76,
+                "kind": "close",
+                "start": 63
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 76,
+                  "kind": "close",
+                  "start": 63
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "026b84d1e17e9d55656006f3f5cc19dce1cba62f563aa1d4bdc4764f7ffd3240"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 63,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__clean_table__clean__50::visual-cycle:right:0",
+            "pixel_xy": [
+              266.19,
+              92.05
+            ],
+            "referring_expression": "the upper-right object",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__clean_table__clean__50/native-stage-2",
+        "step_id": "d4dff610cdf734bb90f1ae6b20cf04741835680c4fffa1fc9c4467e79533bd9c"
+      },
+      "released_wam_condition": "Pick up the remained object on the left with the left arm, and place the object you are holding into the dustbin with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__clean_table__clean__50/native-stage-2",
+      "skill_instruction": "Place the second object into the dustbin and pick up the third object.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        230,
+        278
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Grasp",
+        "Hold"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "clean_table/released/mixed/7",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the dustbin",
+            "target": "the lower-left object",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the dustbin",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the lower-left object"
+          },
+          "destination": {
+            "category": "dustbin",
+            "instance_id": "semantic-reference:dustbin",
+            "referring_expression": "the dustbin"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 256,
+                "kind": "close",
+                "start": 243
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 256,
+                  "kind": "close",
+                  "start": 243
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "026b84d1e17e9d55656006f3f5cc19dce1cba62f563aa1d4bdc4764f7ffd3240"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 243,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__clean_table__clean__50::visual-cycle:left:1",
+            "pixel_xy": [
+              50.68,
+              150.66
+            ],
+            "referring_expression": "the lower-left object",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the lower-right object",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the lower-right object"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 402,
+                "kind": "close",
+                "start": 389
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 402,
+                  "kind": "close",
+                  "start": 389
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "026b84d1e17e9d55656006f3f5cc19dce1cba62f563aa1d4bdc4764f7ffd3240"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 389,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__clean_table__clean__50::visual-cycle:right:1",
+            "pixel_xy": [
+              254.03,
+              129.79
+            ],
+            "referring_expression": "the lower-right object",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__clean_table__clean__50/native-stage-3",
+        "step_id": "5e5874469d1bbb3c19f589637bd26678ab2db01f17a1557302c913f8f312a1c0"
+      },
+      "released_wam_condition": "Place the object you are holding into the dustbin with the left arm, and pick up the remained object on the right with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__clean_table__clean__50/native-stage-3",
+      "skill_instruction": "Place the third object into the dustbin and pick up the fourth object.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        279,
+        375
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Grasp",
+        "Hold"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "clean_table/released/mixed/8",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "inside the dustbin",
+            "reference": "the dustbin",
+            "target": "the lower-left object",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the dustbin",
+            "effect_description": "inside the dustbin",
+            "placement_relation": "inside the dustbin",
+            "target": "the lower-left object"
+          },
+          "destination": {
+            "category": "dustbin",
+            "instance_id": "semantic-reference:dustbin",
+            "referring_expression": "the dustbin"
+          },
+          "effect_description": "inside the dustbin",
+          "placement_relation": "inside the dustbin",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 256,
+                "kind": "close",
+                "start": 243
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 256,
+                  "kind": "close",
+                  "start": 243
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "026b84d1e17e9d55656006f3f5cc19dce1cba62f563aa1d4bdc4764f7ffd3240"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 243,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__clean_table__clean__50::visual-cycle:left:1",
+            "pixel_xy": [
+              50.68,
+              150.66
+            ],
+            "referring_expression": "the lower-left object",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the lower-right object",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the lower-right object"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 402,
+                "kind": "close",
+                "start": 389
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 402,
+                  "kind": "close",
+                  "start": 389
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "026b84d1e17e9d55656006f3f5cc19dce1cba62f563aa1d4bdc4764f7ffd3240"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 389,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__clean_table__clean__50::visual-cycle:right:1",
+            "pixel_xy": [
+              254.03,
+              129.79
+            ],
+            "referring_expression": "the lower-right object",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__clean_table__clean__50/native-stage-3",
+        "step_id": "05ba11b06707a2e8fdfc2239201b1d601e864ee255258d926e235aa6a94de52d"
+      },
+      "released_wam_condition": "Place the object you are holding into the dustbin with the left arm, and pick up the remained object on the right with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__clean_table__clean__50/native-stage-3",
+      "skill_instruction": "Place the third object into the dustbin and pick up the fourth object.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        376,
+        424
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Grasp",
+        "Hold"
+      ]
+    },
+    {
+      "arguments": {
+        "arm": "right",
+        "object": {
+          "instance_id": "visual-cycle:right:1",
+          "referring_expression": "the lower-right object"
+        },
+        "target": {
+          "category": "dustbin",
+          "instance_id": "semantic-reference:dustbin",
+          "referring_expression": "the dustbin"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "single_arm",
+      "position_goal": "reach the placement position",
+      "primitive_id": "clean_table/released/9",
+      "released_step": {
+        "dependency": "none",
+        "left": null,
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the dustbin",
+            "target": "the lower-right object",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the dustbin",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the lower-right object"
+          },
+          "destination": {
+            "category": "dustbin",
+            "instance_id": "semantic-reference:dustbin",
+            "referring_expression": "the dustbin"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 402,
+                "kind": "close",
+                "start": 389
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 402,
+                  "kind": "close",
+                  "start": 389
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "026b84d1e17e9d55656006f3f5cc19dce1cba62f563aa1d4bdc4764f7ffd3240"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 389,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__clean_table__clean__50::visual-cycle:right:1",
+            "pixel_xy": [
+              254.03,
+              129.79
+            ],
+            "referring_expression": "the lower-right object",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__clean_table__clean__50/native-stage-4",
+        "step_id": "c6237ea14818cf2046d7e5a27ce10a8749bdb879c9873efa91087ab9da5cecb2"
+      },
+      "released_wam_condition": "Place the object you are holding into the dustbin with the right arm.",
+      "skill_id": "bicoord__clean_table__clean__50/native-stage-4",
+      "skill_instruction": "Place the fourth object into the dustbin.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        425,
+        493
+      ],
+      "type": "hold",
+      "v4_primitive": "Hold"
+    },
+    {
+      "arguments": {
+        "arm": "right",
+        "object": {
+          "instance_id": "visual-cycle:right:1",
+          "referring_expression": "the lower-right object"
+        },
+        "target": {
+          "category": "dustbin",
+          "instance_id": "semantic-reference:dustbin",
+          "referring_expression": "the dustbin"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "single_arm",
+      "placement_relation": "inside the dustbin",
+      "primitive_id": "clean_table/released/10",
+      "released_step": {
+        "dependency": "none",
+        "left": null,
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "inside the dustbin",
+            "reference": "the dustbin",
+            "target": "the lower-right object",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the dustbin",
+            "effect_description": "inside the dustbin",
+            "placement_relation": "inside the dustbin",
+            "target": "the lower-right object"
+          },
+          "destination": {
+            "category": "dustbin",
+            "instance_id": "semantic-reference:dustbin",
+            "referring_expression": "the dustbin"
+          },
+          "effect_description": "inside the dustbin",
+          "placement_relation": "inside the dustbin",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 402,
+                "kind": "close",
+                "start": 389
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 402,
+                  "kind": "close",
+                  "start": 389
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "026b84d1e17e9d55656006f3f5cc19dce1cba62f563aa1d4bdc4764f7ffd3240"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 389,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__clean_table__clean__50::visual-cycle:right:1",
+            "pixel_xy": [
+              254.03,
+              129.79
+            ],
+            "referring_expression": "the lower-right object",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__clean_table__clean__50/native-stage-4",
+        "step_id": "b7d049c7edfb394cfc34d792b924966b4c41b2dc42a206976368f04a1bfa7f04"
+      },
+      "released_wam_condition": "Place the object you are holding into the dustbin with the right arm.",
+      "skill_id": "bicoord__clean_table__clean__50/native-stage-4",
+      "skill_instruction": "Place the fourth object into the dustbin.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        494,
+        513
+      ],
+      "type": "hold",
+      "v4_primitive": "Hold"
+    }
+  ],
+  "object_registry": [
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 76,
+          "kind": "close",
+          "start": 63
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 76,
+            "kind": "close",
+            "start": 63
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "026b84d1e17e9d55656006f3f5cc19dce1cba62f563aa1d4bdc4764f7ffd3240"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 63,
+      "instance_id": "visual-cycle:left:0",
+      "instance_uid": "bicoord__clean_table__clean__50::visual-cycle:left:0",
+      "pixel_xy": [
+        66.39,
+        103.63
+      ],
+      "referring_expression": "the upper-left object",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 76,
+          "kind": "close",
+          "start": 63
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 76,
+            "kind": "close",
+            "start": 63
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "026b84d1e17e9d55656006f3f5cc19dce1cba62f563aa1d4bdc4764f7ffd3240"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 63,
+      "instance_id": "visual-cycle:right:0",
+      "instance_uid": "bicoord__clean_table__clean__50::visual-cycle:right:0",
+      "pixel_xy": [
+        266.19,
+        92.05
+      ],
+      "referring_expression": "the upper-right object",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "category": "dustbin",
+      "instance_id": "semantic-reference:dustbin",
+      "referring_expression": "the dustbin"
+    },
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 256,
+          "kind": "close",
+          "start": 243
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 256,
+            "kind": "close",
+            "start": 243
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "026b84d1e17e9d55656006f3f5cc19dce1cba62f563aa1d4bdc4764f7ffd3240"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 243,
+      "instance_id": "visual-cycle:left:1",
+      "instance_uid": "bicoord__clean_table__clean__50::visual-cycle:left:1",
+      "pixel_xy": [
+        50.68,
+        150.66
+      ],
+      "referring_expression": "the lower-left object",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 402,
+          "kind": "close",
+          "start": 389
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 402,
+            "kind": "close",
+            "start": 389
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "026b84d1e17e9d55656006f3f5cc19dce1cba62f563aa1d4bdc4764f7ffd3240"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 389,
+      "instance_id": "visual-cycle:right:1",
+      "instance_uid": "bicoord__clean_table__clean__50::visual-cycle:right:1",
+      "pixel_xy": [
+        254.03,
+        129.79
+      ],
+      "referring_expression": "the lower-right object",
+      "visibility_gate": "REVIEW_REQUIRED"
+    }
+  ],
+  "source_episode": "data/datasets/bicoord_source/clean_table/demo_clean/data/episode50.hdf5",
+  "instruction": "Pick up the first object and the second object Then Place the first object into the dustbin Then Place the second object into the dustbin and pick up the third object Then Place the third object into the dustbin and pick up the fourth object Then Place the fourth object into the dustbin.",
+  "actor_attributes": {},
+  "sources": [
+    {
+      "path": "data/datasets/bicoord_source/clean_table/demo_clean/data/episode50.hdf5",
+      "sha256": "026b84d1e17e9d55656006f3f5cc19dce1cba62f563aa1d4bdc4764f7ffd3240"
+    }
+  ]
+}

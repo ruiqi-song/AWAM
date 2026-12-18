@@ -1,0 +1,98 @@
+{
+  "annotations": "data/datasets/robodojo_open_8",
+  "goals": "train_awam/memory/robodojo_open_task_goals.json",
+  "goals_sha256": "3f046073742425697fa60ef4ef8e26d07f952960ec6296c8be8a3ba2f9b50886",
+  "tasks": {
+    "align_blocks": {
+      "annotation": "data/datasets/robodojo_open_8/align-blocks.json",
+      "annotation_sha256": "094a954ff01b4226e5888b7fff18b5ded18fad58cb5f3f84fb7fbd130e2ffd13",
+      "episode": 0,
+      "total_frames": 116,
+      "source_kind": "video_annotation",
+      "split": null,
+      "source_task_id": "align-blocks",
+      "runtime_available": false,
+      "official_page_sha256": "49518595a70aae2c71d150d6e2d8063320b5229128f68d88722057c718e22d0d"
+    },
+    "classify_objects_by_language": {
+      "annotation": "data/datasets/robodojo_open_8/classify-objects-by-language.json",
+      "annotation_sha256": "7b3e12c07912149631eefa69fbda06552a7b2725f8077406247f6e4a88e1792a",
+      "episode": 0,
+      "total_frames": 1643,
+      "source_kind": "video_annotation",
+      "split": null,
+      "source_task_id": "classify-objects-by-language",
+      "runtime_available": false,
+      "official_page_sha256": "7b7bff0b91cf5524d9e497ba46e9094cc8ccffebaf50d09b1f76b935ce49f036"
+    },
+    "general_pickup": {
+      "annotation": "data/datasets/robodojo_open_8/general-pickup.json",
+      "annotation_sha256": "070422a44ec0bb52109a9f78799c55cd3c0a9182fc6df67eb6cd3e9ff1af14b1",
+      "episode": 0,
+      "total_frames": 88,
+      "source_kind": "video_annotation",
+      "split": null,
+      "source_task_id": "general-pickup",
+      "runtime_available": false,
+      "official_page_sha256": "1a953035a41329d46165ef1c83c3df5ecb1a5ab35e63c17d0bc4499d37e03cec"
+    },
+    "pick_from_conveyor_by_image": {
+      "annotation": "data/datasets/robodojo_open_8/pick-from-conveyor-by-image.json",
+      "annotation_sha256": "25424c61b620eacbdc83556e9f3eca891865042bd2a7edec6e7187665aa5438e",
+      "episode": 0,
+      "total_frames": 236,
+      "source_kind": "video_annotation",
+      "split": null,
+      "source_task_id": "pick-from-conveyor-by-image",
+      "runtime_available": false,
+      "official_page_sha256": "2f2d49038c322b2207f265fad0da961d877589129c88f08a613b0906820e65c7"
+    },
+    "pour_by_language": {
+      "annotation": "data/datasets/robodojo_open_8/pour-by-language.json",
+      "annotation_sha256": "8af035911238b0d95423dbd25b3b1513b883b316f4fc5bcbab00aa152193ae36",
+      "episode": 0,
+      "total_frames": 408,
+      "source_kind": "video_annotation",
+      "split": null,
+      "source_task_id": "pour-by-language",
+      "runtime_available": false,
+      "official_page_sha256": "a93c958d5e5099ba31584c251ef04960916b86d98dd7a8c506ef63e167afa90d"
+    },
+    "solve_equation": {
+      "annotation": "data/datasets/robodojo_open_8/solve-equation.json",
+      "annotation_sha256": "fd1a68a92ebfb574ed4e4a67267592bd077d374ba5704421bf216847112b1e28",
+      "episode": 0,
+      "total_frames": 186,
+      "source_kind": "video_annotation",
+      "split": null,
+      "source_task_id": "solve-equation",
+      "runtime_available": false,
+      "official_page_sha256": "d64dddb4c974af51a1f536d9dbd3f03debb5c6b43d86c1a799d7711a239f9268"
+    },
+    "stack_blocks_by_language": {
+      "annotation": "data/datasets/robodojo_open_8/stack-blocks-by-language.json",
+      "annotation_sha256": "2daf6876baf12a8e58cc808395061b7f2ecdd37ff082491d32592f423acc60bd",
+      "episode": 0,
+      "total_frames": 281,
+      "source_kind": "video_annotation",
+      "split": null,
+      "source_task_id": "stack-blocks-by-language",
+      "runtime_available": false,
+      "official_page_sha256": "697cf1ee8a37dae75eb623955fa26977a65a194a2c1da417f52d0e91f94bcb97"
+    },
+    "store_tools_in_toolbox": {
+      "annotation": "data/datasets/robodojo_open_8/store-tools-in-toolbox.json",
+      "annotation_sha256": "aeb805c7d4910a11c6b4f36fab14e31f72c2331e17dc086f3c52ecf0a64e0d8c",
+      "episode": 0,
+      "total_frames": 555,
+      "source_kind": "video_annotation",
+      "split": null,
+      "source_task_id": "store-tools-in-toolbox",
+      "runtime_available": false,
+      "official_page_sha256": "1d1a2ed1fb2104afc7c123a69a0dfeb49b7f09c6ee812d1ff52550e700b06813"
+    }
+  },
+  "native_trajectory_dataset": null,
+  "effectiveness": "NOT_EVALUATED",
+  "builder_source_sha256": "1d1a4f2f1a9838fa8b58a70f222482c73b574395f7b210a49aeea6ac6cc6f61c"
+}

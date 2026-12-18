@@ -1,0 +1,511 @@
+{
+  "records": [
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the roller"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the roller"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "primitive_id": "balance_roller/released/0",
+      "released_step": {
+        "dependency": "coupled",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the roller",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the roller"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 73,
+                "kind": "close",
+                "start": 60
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 73,
+                  "kind": "close",
+                  "start": 60
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "af8b05378ffe559d6bb6e646cd6221d8459f6b17013d4310bdb7086b04fe2f83"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 60,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__balance_roller__clean__8::visual-cycle:left:0",
+            "pixel_xy": [
+              163.58,
+              223.99
+            ],
+            "referring_expression": "the roller",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the roller",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the roller"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 73,
+                "kind": "close",
+                "start": 60
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 73,
+                  "kind": "close",
+                  "start": 60
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "af8b05378ffe559d6bb6e646cd6221d8459f6b17013d4310bdb7086b04fe2f83"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 60,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__balance_roller__clean__8::visual-cycle:right:0",
+            "pixel_xy": [
+              263.73,
+              228.42
+            ],
+            "referring_expression": "the roller",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__balance_roller__clean__8/native-stage-0",
+        "step_id": "58e7bb31def4b88610b33c0f3efd197f29cf5de40632f2657f43a8180336a812"
+      },
+      "released_wam_condition": "Collaborate with both arms to pick up the roller.",
+      "skill_id": "bicoord__balance_roller__clean__8/native-stage-0",
+      "skill_instruction": "Pick up the roller.",
+      "skill_name": "acquire_objects",
+      "source_interval": [
+        0,
+        73
+      ],
+      "type": "grasp",
+      "v4_primitive": "Grasp"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the roller"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the roller"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "position_goal": "reach the placement position",
+      "primitive_id": "balance_roller/released/1",
+      "released_step": {
+        "dependency": "coupled",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the block",
+            "target": "the roller",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the block",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the roller"
+          },
+          "destination": {
+            "category": "block",
+            "instance_id": "semantic-reference:block",
+            "referring_expression": "the block"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 73,
+                "kind": "close",
+                "start": 60
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 73,
+                  "kind": "close",
+                  "start": 60
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "af8b05378ffe559d6bb6e646cd6221d8459f6b17013d4310bdb7086b04fe2f83"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 60,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__balance_roller__clean__8::visual-cycle:left:0",
+            "pixel_xy": [
+              163.58,
+              223.99
+            ],
+            "referring_expression": "the roller",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the block",
+            "target": "the roller",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the block",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the roller"
+          },
+          "destination": {
+            "category": "block",
+            "instance_id": "semantic-reference:block",
+            "referring_expression": "the block"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 73,
+                "kind": "close",
+                "start": 60
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 73,
+                  "kind": "close",
+                  "start": 60
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "af8b05378ffe559d6bb6e646cd6221d8459f6b17013d4310bdb7086b04fe2f83"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 60,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__balance_roller__clean__8::visual-cycle:right:0",
+            "pixel_xy": [
+              263.73,
+              228.42
+            ],
+            "referring_expression": "the roller",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__balance_roller__clean__8/native-stage-1",
+        "step_id": "46839b5414c350eb032c7bcab6cec13c20c404f125c89df14e21deafd7056fca"
+      },
+      "released_wam_condition": "Collaborate with both arms to place the roller stably on the block and release hands.",
+      "skill_id": "bicoord__balance_roller__clean__8/native-stage-1",
+      "skill_instruction": "Place the roller stably on the block and release hands.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        74,
+        123
+      ],
+      "type": "move",
+      "v4_primitive": "Carry"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the roller"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the roller"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "placement_relation": "on the block",
+      "primitive_id": "balance_roller/released/2",
+      "released_step": {
+        "dependency": "coupled",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "on the block",
+            "reference": "the block",
+            "target": "the roller",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the block",
+            "effect_description": "on the block",
+            "placement_relation": "on the block",
+            "target": "the roller"
+          },
+          "destination": {
+            "category": "block",
+            "instance_id": "semantic-reference:block",
+            "referring_expression": "the block"
+          },
+          "effect_description": "on the block",
+          "placement_relation": "on the block",
+          "primitive": "Place",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 73,
+                "kind": "close",
+                "start": 60
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 73,
+                  "kind": "close",
+                  "start": 60
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "af8b05378ffe559d6bb6e646cd6221d8459f6b17013d4310bdb7086b04fe2f83"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 60,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__balance_roller__clean__8::visual-cycle:left:0",
+            "pixel_xy": [
+              163.58,
+              223.99
+            ],
+            "referring_expression": "the roller",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "on the block",
+            "reference": "the block",
+            "target": "the roller",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the block",
+            "effect_description": "on the block",
+            "placement_relation": "on the block",
+            "target": "the roller"
+          },
+          "destination": {
+            "category": "block",
+            "instance_id": "semantic-reference:block",
+            "referring_expression": "the block"
+          },
+          "effect_description": "on the block",
+          "placement_relation": "on the block",
+          "primitive": "Place",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 73,
+                "kind": "close",
+                "start": 60
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 73,
+                  "kind": "close",
+                  "start": 60
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "af8b05378ffe559d6bb6e646cd6221d8459f6b17013d4310bdb7086b04fe2f83"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 60,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__balance_roller__clean__8::visual-cycle:right:0",
+            "pixel_xy": [
+              263.73,
+              228.42
+            ],
+            "referring_expression": "the roller",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__balance_roller__clean__8/native-stage-1",
+        "step_id": "24eca774a156e1cf56335aa8ed5ee7ebc8027d34bd81c5f9ec4d5b3f1b447ad1"
+      },
+      "released_wam_condition": "Collaborate with both arms to place the roller stably on the block and release hands.",
+      "skill_id": "bicoord__balance_roller__clean__8/native-stage-1",
+      "skill_instruction": "Place the roller stably on the block and release hands.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        124,
+        147
+      ],
+      "type": "place",
+      "v4_primitive": "Place"
+    }
+  ],
+  "object_registry": [
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 73,
+          "kind": "close",
+          "start": 60
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 73,
+            "kind": "close",
+            "start": 60
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "af8b05378ffe559d6bb6e646cd6221d8459f6b17013d4310bdb7086b04fe2f83"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 60,
+      "instance_id": "visual-cycle:left:0",
+      "instance_uid": "bicoord__balance_roller__clean__8::visual-cycle:left:0",
+      "pixel_xy": [
+        163.58,
+        223.99
+      ],
+      "referring_expression": "the roller",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 73,
+          "kind": "close",
+          "start": 60
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 73,
+            "kind": "close",
+            "start": 60
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "af8b05378ffe559d6bb6e646cd6221d8459f6b17013d4310bdb7086b04fe2f83"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 60,
+      "instance_id": "visual-cycle:right:0",
+      "instance_uid": "bicoord__balance_roller__clean__8::visual-cycle:right:0",
+      "pixel_xy": [
+        263.73,
+        228.42
+      ],
+      "referring_expression": "the roller",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "category": "block",
+      "instance_id": "semantic-reference:block",
+      "referring_expression": "the block"
+    }
+  ],
+  "source_episode": "data/datasets/bicoord_source/balance_roller/demo_clean/data/episode8.hdf5",
+  "instruction": "Pick up the roller Then Place the roller stably on the block and release hands.",
+  "actor_attributes": {},
+  "sources": [
+    {
+      "path": "data/datasets/bicoord_source/balance_roller/demo_clean/data/episode8.hdf5",
+      "sha256": "af8b05378ffe559d6bb6e646cd6221d8459f6b17013d4310bdb7086b04fe2f83"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+memory: train_awam/data/prior_memory_robodojo
+checkpoint: ckpts/primitive9_balance_ab_20261120/last.pt
+checkpoint_sha256: aa52cc80fd31749e784c782efefbaef628b3e3f2eda99c11c8a3b79890e452f7
+stats: train_wam/configs/data/normalization_robodojo.json
+stats_sha256: fdf8334cdfe02be5b1e2ffd982f95c10a286f5e9a5bceccf7b23fa646f6388c0
+model_base: ckpts
+deployment_config: train_awam/configs/robodojo/deployment.json
+policy_seed: 42
+inference_steps: 10

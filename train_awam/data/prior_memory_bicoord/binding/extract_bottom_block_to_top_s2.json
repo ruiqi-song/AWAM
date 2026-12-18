@@ -1,0 +1,687 @@
+{
+  "records": [
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "extract_bottom_block_to_top/released/mixed/0",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the left block",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the left block"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 87,
+                "kind": "close",
+                "start": 74
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 87,
+                  "kind": "close",
+                  "start": 74
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "11733404e46dfef848739237de3065baf50dce5459cfe56f213ebdea6b3efe4e"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 74,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__extract_bottom_block_to_top__clean__13::visual-cycle:left:0",
+            "pixel_xy": [
+              151.87,
+              65.31
+            ],
+            "referring_expression": "the left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the right block",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the right block"
+          },
+          "controller": "right",
+          "primitive": "Carry",
+          "target": {
+            "category": "block",
+            "instance_id": "semantic-reference:right_block",
+            "referring_expression": "the right block"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__extract_bottom_block_to_top__clean__13/native-stage-0",
+        "step_id": "79a8bbdf5b78bb0495c8f76234cba21bae50233ede57951bc76197885f5532c2"
+      },
+      "released_wam_condition": "Extract the bottom block out with the left arm, and lift up the middle block with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__extract_bottom_block_to_top__clean__13/native-stage-0",
+      "skill_instruction": "Lift up middle block and extract bottom block out.",
+      "skill_name": "arrange_objects",
+      "source_interval": [
+        0,
+        109
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Carry",
+        "Grasp"
+      ]
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the left block"
+        },
+        "right_object": {
+          "category": "block",
+          "instance_id": "semantic-reference:right_block",
+          "referring_expression": "the right block"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "position_goal": "reach the placement position",
+      "primitive_id": "extract_bottom_block_to_top/released/1",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the upper block",
+            "target": "the left block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the upper block",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the left block"
+          },
+          "destination": {
+            "category": "block",
+            "instance_id": "semantic-reference:upper_block",
+            "referring_expression": "the upper block"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 87,
+                "kind": "close",
+                "start": 74
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 87,
+                  "kind": "close",
+                  "start": 74
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "11733404e46dfef848739237de3065baf50dce5459cfe56f213ebdea6b3efe4e"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 74,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__extract_bottom_block_to_top__clean__13::visual-cycle:left:0",
+            "pixel_xy": [
+              151.87,
+              65.31
+            ],
+            "referring_expression": "the left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the black platform",
+            "target": "the right block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the black platform",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the right block"
+          },
+          "destination": {
+            "category": "platform",
+            "instance_id": "semantic-reference:black_platform",
+            "referring_expression": "the black platform"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "category": "block",
+            "instance_id": "semantic-reference:right_block",
+            "referring_expression": "the right block"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__extract_bottom_block_to_top__clean__13/native-stage-1",
+        "step_id": "ec034304c39bda0e4722a9c383b9d67cf40199624f6b637ec3c3b88139a0df28"
+      },
+      "released_wam_condition": "Lift up the bottom block to the height of the original top block with the left arm, and place the middle block on the top of black platform with the right arm.",
+      "skill_id": "bicoord__extract_bottom_block_to_top__clean__13/native-stage-1",
+      "skill_instruction": "Put down middle block and lift up bottom block.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        110,
+        118
+      ],
+      "type": "move",
+      "v4_primitive": "Carry"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the left block"
+        },
+        "right_object": {
+          "category": "block",
+          "instance_id": "semantic-reference:right_block",
+          "referring_expression": "the right block"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "position_goal": "reach the placement position",
+      "primitive_id": "extract_bottom_block_to_top/released/2",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the upper block",
+            "target": "the left block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the upper block",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the left block"
+          },
+          "destination": {
+            "category": "block",
+            "instance_id": "semantic-reference:upper_block",
+            "referring_expression": "the upper block"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 87,
+                "kind": "close",
+                "start": 74
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 87,
+                  "kind": "close",
+                  "start": 74
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "11733404e46dfef848739237de3065baf50dce5459cfe56f213ebdea6b3efe4e"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 74,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__extract_bottom_block_to_top__clean__13::visual-cycle:left:0",
+            "pixel_xy": [
+              151.87,
+              65.31
+            ],
+            "referring_expression": "the left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the black platform",
+            "target": "the right block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the black platform",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the right block"
+          },
+          "destination": {
+            "category": "platform",
+            "instance_id": "semantic-reference:black_platform",
+            "referring_expression": "the black platform"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "category": "block",
+            "instance_id": "semantic-reference:right_block",
+            "referring_expression": "the right block"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__extract_bottom_block_to_top__clean__13/native-stage-1",
+        "step_id": "ec034304c39bda0e4722a9c383b9d67cf40199624f6b637ec3c3b88139a0df28"
+      },
+      "released_wam_condition": "Lift up the bottom block to the height of the original top block with the left arm, and place the middle block on the top of black platform with the right arm.",
+      "skill_id": "bicoord__extract_bottom_block_to_top__clean__13/native-stage-1",
+      "skill_instruction": "Put down middle block and lift up bottom block.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        119,
+        125
+      ],
+      "type": "move",
+      "v4_primitive": "Carry"
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "extract_bottom_block_to_top/released/mixed/3",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the upper block",
+            "target": "the left block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the upper block",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the left block"
+          },
+          "destination": {
+            "category": "block",
+            "instance_id": "semantic-reference:upper_block",
+            "referring_expression": "the upper block"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 87,
+                "kind": "close",
+                "start": 74
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 87,
+                  "kind": "close",
+                  "start": 74
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "11733404e46dfef848739237de3065baf50dce5459cfe56f213ebdea6b3efe4e"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 74,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__extract_bottom_block_to_top__clean__13::visual-cycle:left:0",
+            "pixel_xy": [
+              151.87,
+              65.31
+            ],
+            "referring_expression": "the left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "on top of the black platform",
+            "reference": "the black platform",
+            "target": "the right block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the black platform",
+            "effect_description": "on top of the black platform",
+            "placement_relation": "on top of the black platform",
+            "target": "the right block"
+          },
+          "destination": {
+            "category": "platform",
+            "instance_id": "semantic-reference:black_platform",
+            "referring_expression": "the black platform"
+          },
+          "effect_description": "on top of the black platform",
+          "placement_relation": "on top of the black platform",
+          "primitive": "Place",
+          "target": {
+            "category": "block",
+            "instance_id": "semantic-reference:right_block",
+            "referring_expression": "the right block"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__extract_bottom_block_to_top__clean__13/native-stage-1",
+        "step_id": "acda09a0ded28ba3f39e69f0aa2935e07cfaea29d6429841f84e689c2fa99223"
+      },
+      "released_wam_condition": "Lift up the bottom block to the height of the original top block with the left arm, and place the middle block on the top of black platform with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__extract_bottom_block_to_top__clean__13/native-stage-1",
+      "skill_instruction": "Put down middle block and lift up bottom block.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        126,
+        143
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Carry",
+        "Place"
+      ]
+    },
+    {
+      "arguments": {
+        "arm": "left",
+        "object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the left block"
+        },
+        "target": {
+          "category": "block",
+          "instance_id": "semantic-reference:upper_block",
+          "referring_expression": "the upper block"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "single_arm",
+      "position_goal": "reach the placement position",
+      "primitive_id": "extract_bottom_block_to_top/released/4",
+      "released_step": {
+        "dependency": "none",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the upper block",
+            "target": "the left block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the upper block",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the left block"
+          },
+          "destination": {
+            "category": "block",
+            "instance_id": "semantic-reference:upper_block",
+            "referring_expression": "the upper block"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 87,
+                "kind": "close",
+                "start": 74
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 87,
+                  "kind": "close",
+                  "start": 74
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "11733404e46dfef848739237de3065baf50dce5459cfe56f213ebdea6b3efe4e"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 74,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__extract_bottom_block_to_top__clean__13::visual-cycle:left:0",
+            "pixel_xy": [
+              151.87,
+              65.31
+            ],
+            "referring_expression": "the left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": null,
+        "schema_version": "4.0",
+        "skill_id": "bicoord__extract_bottom_block_to_top__clean__13/native-stage-2",
+        "step_id": "3fe71217c50b8aae39b3ed213b690d3ef6d73d9baae8e26b296511817695c137"
+      },
+      "released_wam_condition": "Put the bottom block on top with the left arm.",
+      "skill_id": "bicoord__extract_bottom_block_to_top__clean__13/native-stage-2",
+      "skill_instruction": "Put the bottom block on top.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        144,
+        157
+      ],
+      "type": "move",
+      "v4_primitive": "Carry"
+    },
+    {
+      "arguments": {
+        "arm": "left",
+        "object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the left block"
+        },
+        "target": {
+          "category": "block",
+          "instance_id": "semantic-reference:upper_block",
+          "referring_expression": "the upper block"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "single_arm",
+      "placement_relation": "on top of the upper block",
+      "primitive_id": "extract_bottom_block_to_top/released/5",
+      "released_step": {
+        "dependency": "none",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "on top of the upper block",
+            "reference": "the upper block",
+            "target": "the left block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the upper block",
+            "effect_description": "on top of the upper block",
+            "placement_relation": "on top of the upper block",
+            "target": "the left block"
+          },
+          "destination": {
+            "category": "block",
+            "instance_id": "semantic-reference:upper_block",
+            "referring_expression": "the upper block"
+          },
+          "effect_description": "on top of the upper block",
+          "placement_relation": "on top of the upper block",
+          "primitive": "Place",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 87,
+                "kind": "close",
+                "start": 74
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 87,
+                  "kind": "close",
+                  "start": 74
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "11733404e46dfef848739237de3065baf50dce5459cfe56f213ebdea6b3efe4e"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 74,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__extract_bottom_block_to_top__clean__13::visual-cycle:left:0",
+            "pixel_xy": [
+              151.87,
+              65.31
+            ],
+            "referring_expression": "the left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": null,
+        "schema_version": "4.0",
+        "skill_id": "bicoord__extract_bottom_block_to_top__clean__13/native-stage-2",
+        "step_id": "a1bf0d25714c56651f0d075fcc34388a7cc4407bfbb886c757b9170add978752"
+      },
+      "released_wam_condition": "Put the bottom block on top with the left arm.",
+      "skill_id": "bicoord__extract_bottom_block_to_top__clean__13/native-stage-2",
+      "skill_instruction": "Put the bottom block on top.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        158,
+        180
+      ],
+      "type": "place",
+      "v4_primitive": "Place"
+    }
+  ],
+  "object_registry": [
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 87,
+          "kind": "close",
+          "start": 74
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 87,
+            "kind": "close",
+            "start": 74
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "11733404e46dfef848739237de3065baf50dce5459cfe56f213ebdea6b3efe4e"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 74,
+      "instance_id": "visual-cycle:left:0",
+      "instance_uid": "bicoord__extract_bottom_block_to_top__clean__13::visual-cycle:left:0",
+      "pixel_xy": [
+        151.87,
+        65.31
+      ],
+      "referring_expression": "the left block",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "category": "block",
+      "instance_id": "semantic-reference:right_block",
+      "referring_expression": "the right block"
+    },
+    {
+      "category": "block",
+      "instance_id": "semantic-reference:upper_block",
+      "referring_expression": "the upper block"
+    },
+    {
+      "category": "platform",
+      "instance_id": "semantic-reference:black_platform",
+      "referring_expression": "the black platform"
+    }
+  ],
+  "source_episode": "data/datasets/bicoord_source/extract_bottom_block_to_top/demo_clean/data/episode13.hdf5",
+  "instruction": "Lift up middle block and extract bottom block out Then Put down middle block and lift up bottom block Then Put the bottom block on top.",
+  "actor_attributes": {},
+  "sources": [
+    {
+      "path": "data/datasets/bicoord_source/extract_bottom_block_to_top/demo_clean/data/episode13.hdf5",
+      "sha256": "11733404e46dfef848739237de3065baf50dce5459cfe56f213ebdea6b3efe4e"
+    }
+  ]
+}

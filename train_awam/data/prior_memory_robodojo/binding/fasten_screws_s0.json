@@ -1,0 +1,2020 @@
+{
+  "task": "fasten_screws",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Insert and tighten each screw into the nut of the same color.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__fasten_screws__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+  "skills": [
+    {
+      "skill_name": "place_objects",
+      "start_frame": 0,
+      "end_frame": 170,
+      "arguments": {
+        "constraint": "with matching colors",
+        "destination": "onto the blue screw",
+        "objects": "the blue nut"
+      },
+      "instruction": "Place the blue nut onto the blue screw with matching colors."
+    },
+    {
+      "skill_name": "twist_objects",
+      "start_frame": 171,
+      "end_frame": 473,
+      "arguments": {
+        "object": "the blue nut",
+        "state": "until tightened onto the blue screw"
+      },
+      "instruction": "Twist the blue nut until tightened onto the blue screw."
+    },
+    {
+      "skill_name": "place_objects",
+      "start_frame": 474,
+      "end_frame": 673,
+      "arguments": {
+        "constraint": "with matching colors",
+        "destination": "onto the white screw",
+        "objects": "the white nut"
+      },
+      "instruction": "Place the white nut onto the white screw with matching colors."
+    },
+    {
+      "skill_name": "twist_objects",
+      "start_frame": 674,
+      "end_frame": 979,
+      "arguments": {
+        "object": "the white nut",
+        "state": "until tightened onto the white screw"
+      },
+      "instruction": "Twist the white nut until tightened onto the white screw."
+    },
+    {
+      "skill_name": "place_objects",
+      "start_frame": 980,
+      "end_frame": 1179,
+      "arguments": {
+        "constraint": "with matching colors",
+        "destination": "onto the red screw",
+        "objects": "the red nut"
+      },
+      "instruction": "Place the red nut onto the red screw with matching colors."
+    },
+    {
+      "skill_name": "twist_objects",
+      "start_frame": 1180,
+      "end_frame": 1457,
+      "arguments": {
+        "object": "the red nut",
+        "state": "until tightened onto the red screw"
+      },
+      "instruction": "Twist the red nut until tightened onto the red screw."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 1458,
+      "end_frame": 1509,
+      "arguments": {},
+      "instruction": ""
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "fasten_screws",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        38
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          84
+        ],
+        "right": [
+          0,
+          38
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 84,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 38,
+          "arguments": {
+            "target": "the blue nut",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the blue nut"
+        }
+      },
+      "instruction": "Grasp the blue nut with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the blue nut"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the blue nut"
+        }
+      }
+    },
+    {
+      "task": "fasten_screws",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        39,
+        84
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          84
+        ],
+        "right": [
+          39,
+          84
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 84,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 39,
+          "end_frame": 84,
+          "arguments": {
+            "placement_relation": "in the middle of the table",
+            "target": "the blue nut",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Place",
+          "object": "the blue nut",
+          "reference": "in the middle of the table"
+        }
+      },
+      "instruction": "Place the blue nut in the middle of the table with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Place",
+          "object": "the blue nut",
+          "reference": "in the middle of the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Place",
+          "object": "the blue nut",
+          "reference": "in the middle of the table"
+        }
+      }
+    },
+    {
+      "task": "fasten_screws",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        85,
+        131
+      ],
+      "source_segments": {
+        "left": [
+          85,
+          131
+        ],
+        "right": [
+          85,
+          131
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 85,
+          "end_frame": 131,
+          "arguments": {
+            "target": "the blue nut",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 85,
+          "end_frame": 131,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the blue nut"
+        }
+      },
+      "instruction": "Grasp the blue nut with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the blue nut"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the blue nut"
+        }
+      }
+    },
+    {
+      "task": "fasten_screws",
+      "episode": 0,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        132,
+        170
+      ],
+      "source_segments": {
+        "left": [
+          132,
+          170
+        ],
+        "right": [
+          132,
+          586
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 132,
+          "end_frame": 170,
+          "arguments": {
+            "placement_relation": "onto the blue screw",
+            "target": "the blue nut",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 132,
+          "end_frame": 586,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the blue nut",
+          "reference": "onto the blue screw"
+        }
+      },
+      "instruction": "Precisely place the blue nut onto the blue screw with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the blue nut",
+          "reference": "onto the blue screw"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the blue nut",
+          "reference": "onto the blue screw"
+        }
+      }
+    },
+    {
+      "task": "fasten_screws",
+      "episode": 0,
+      "split": "train",
+      "card": 5,
+      "interval": [
+        171,
+        224
+      ],
+      "source_segments": {
+        "left": [
+          171,
+          224
+        ],
+        "right": [
+          132,
+          586
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Twist",
+          "start_frame": 171,
+          "end_frame": 224,
+          "arguments": {
+            "axis_reference": "the blue screw",
+            "direction": "clockwise",
+            "goal_condition": "about 100 degrees",
+            "target": "the blue nut",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 132,
+          "end_frame": 586,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Twist",
+          "object": "the blue nut",
+          "reference": "the blue screw",
+          "direction": "clockwise"
+        }
+      },
+      "instruction": "Twist the blue nut clockwise around the axis of the blue screw with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Twist",
+          "object": "the blue nut",
+          "reference": "the blue screw",
+          "direction": "clockwise"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Twist",
+          "object": "the blue nut",
+          "reference": "the blue screw",
+          "direction": "clockwise"
+        }
+      }
+    },
+    {
+      "task": "fasten_screws",
+      "episode": 0,
+      "split": "train",
+      "card": 6,
+      "interval": [
+        225,
+        286
+      ],
+      "source_segments": {
+        "left": [
+          225,
+          286
+        ],
+        "right": [
+          132,
+          586
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Twist",
+          "start_frame": 225,
+          "end_frame": 286,
+          "arguments": {
+            "axis_reference": "the blue screw",
+            "direction": "clockwise",
+            "goal_condition": "about 100 degrees",
+            "target": "the blue nut",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 132,
+          "end_frame": 586,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Twist",
+          "object": "the blue nut",
+          "reference": "the blue screw",
+          "direction": "clockwise"
+        }
+      },
+      "instruction": "Twist the blue nut clockwise around the axis of the blue screw with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Twist",
+          "object": "the blue nut",
+          "reference": "the blue screw",
+          "direction": "clockwise"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Twist",
+          "object": "the blue nut",
+          "reference": "the blue screw",
+          "direction": "clockwise"
+        }
+      }
+    },
+    {
+      "task": "fasten_screws",
+      "episode": 0,
+      "split": "train",
+      "card": 7,
+      "interval": [
+        287,
+        348
+      ],
+      "source_segments": {
+        "left": [
+          287,
+          348
+        ],
+        "right": [
+          132,
+          586
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Twist",
+          "start_frame": 287,
+          "end_frame": 348,
+          "arguments": {
+            "axis_reference": "the blue screw",
+            "direction": "clockwise",
+            "goal_condition": "about 100 degrees",
+            "target": "the blue nut",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 132,
+          "end_frame": 586,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Twist",
+          "object": "the blue nut",
+          "reference": "the blue screw",
+          "direction": "clockwise"
+        }
+      },
+      "instruction": "Twist the blue nut clockwise around the axis of the blue screw with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Twist",
+          "object": "the blue nut",
+          "reference": "the blue screw",
+          "direction": "clockwise"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Twist",
+          "object": "the blue nut",
+          "reference": "the blue screw",
+          "direction": "clockwise"
+        }
+      }
+    },
+    {
+      "task": "fasten_screws",
+      "episode": 0,
+      "split": "train",
+      "card": 8,
+      "interval": [
+        349,
+        409
+      ],
+      "source_segments": {
+        "left": [
+          349,
+          409
+        ],
+        "right": [
+          132,
+          586
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Twist",
+          "start_frame": 349,
+          "end_frame": 409,
+          "arguments": {
+            "axis_reference": "the blue screw",
+            "direction": "clockwise",
+            "goal_condition": "about 100 degrees",
+            "target": "the blue nut",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 132,
+          "end_frame": 586,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Twist",
+          "object": "the blue nut",
+          "reference": "the blue screw",
+          "direction": "clockwise"
+        }
+      },
+      "instruction": "Twist the blue nut clockwise around the axis of the blue screw with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Twist",
+          "object": "the blue nut",
+          "reference": "the blue screw",
+          "direction": "clockwise"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Twist",
+          "object": "the blue nut",
+          "reference": "the blue screw",
+          "direction": "clockwise"
+        }
+      }
+    },
+    {
+      "task": "fasten_screws",
+      "episode": 0,
+      "split": "train",
+      "card": 9,
+      "interval": [
+        410,
+        473
+      ],
+      "source_segments": {
+        "left": [
+          410,
+          473
+        ],
+        "right": [
+          132,
+          586
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Twist",
+          "start_frame": 410,
+          "end_frame": 473,
+          "arguments": {
+            "axis_reference": "the blue screw",
+            "direction": "clockwise",
+            "goal_condition": "about 100 degrees",
+            "target": "the blue nut",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 132,
+          "end_frame": 586,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Twist",
+          "object": "the blue nut",
+          "reference": "the blue screw",
+          "direction": "clockwise"
+        }
+      },
+      "instruction": "Twist the blue nut clockwise around the axis of the blue screw with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Twist",
+          "object": "the blue nut",
+          "reference": "the blue screw",
+          "direction": "clockwise"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Twist",
+          "object": "the blue nut",
+          "reference": "the blue screw",
+          "direction": "clockwise"
+        }
+      }
+    },
+    {
+      "task": "fasten_screws",
+      "episode": 0,
+      "split": "train",
+      "card": 10,
+      "interval": [
+        474,
+        544
+      ],
+      "source_segments": {
+        "left": [
+          474,
+          544
+        ],
+        "right": [
+          132,
+          586
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 474,
+          "end_frame": 544,
+          "arguments": {
+            "target": "the white nut",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 132,
+          "end_frame": 586,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the white nut"
+        }
+      },
+      "instruction": "Grasp the white nut with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the white nut"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the white nut"
+        }
+      }
+    },
+    {
+      "task": "fasten_screws",
+      "episode": 0,
+      "split": "train",
+      "card": 11,
+      "interval": [
+        545,
+        586
+      ],
+      "source_segments": {
+        "left": [
+          545,
+          586
+        ],
+        "right": [
+          132,
+          586
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 545,
+          "end_frame": 586,
+          "arguments": {
+            "placement_relation": "in the middle of the table",
+            "target": "the white nut",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 132,
+          "end_frame": 586,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Place",
+          "object": "the white nut",
+          "reference": "in the middle of the table"
+        }
+      },
+      "instruction": "Place the white nut in the middle of the table with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Place",
+          "object": "the white nut",
+          "reference": "in the middle of the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Place",
+          "object": "the white nut",
+          "reference": "in the middle of the table"
+        }
+      }
+    },
+    {
+      "task": "fasten_screws",
+      "episode": 0,
+      "split": "train",
+      "card": 12,
+      "interval": [
+        587,
+        633
+      ],
+      "source_segments": {
+        "left": [
+          587,
+          633
+        ],
+        "right": [
+          587,
+          633
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 587,
+          "end_frame": 633,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 587,
+          "end_frame": 633,
+          "arguments": {
+            "target": "the white nut",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the white nut"
+        }
+      },
+      "instruction": "Grasp the white nut with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the white nut"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the white nut"
+        }
+      }
+    },
+    {
+      "task": "fasten_screws",
+      "episode": 0,
+      "split": "train",
+      "card": 13,
+      "interval": [
+        634,
+        673
+      ],
+      "source_segments": {
+        "left": [
+          634,
+          979
+        ],
+        "right": [
+          634,
+          673
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 634,
+          "end_frame": 979,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 634,
+          "end_frame": 673,
+          "arguments": {
+            "placement_relation": "onto the white screw",
+            "target": "the white nut",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the white nut",
+          "reference": "onto the white screw"
+        }
+      },
+      "instruction": "Precisely place the white nut onto the white screw with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the white nut",
+          "reference": "onto the white screw"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the white nut",
+          "reference": "onto the white screw"
+        }
+      }
+    },
+    {
+      "task": "fasten_screws",
+      "episode": 0,
+      "split": "train",
+      "card": 14,
+      "interval": [
+        674,
+        725
+      ],
+      "source_segments": {
+        "left": [
+          634,
+          979
+        ],
+        "right": [
+          674,
+          725
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 634,
+          "end_frame": 979,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Twist",
+          "start_frame": 674,
+          "end_frame": 725,
+          "arguments": {
+            "axis_reference": "the white screw",
+            "direction": "clockwise",
+            "goal_condition": "about 100 degrees",
+            "target": "the white nut",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Twist",
+          "object": "the white nut",
+          "reference": "the white screw",
+          "direction": "clockwise"
+        }
+      },
+      "instruction": "Twist the white nut clockwise around the axis of the white screw with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Twist",
+          "object": "the white nut",
+          "reference": "the white screw",
+          "direction": "clockwise"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Twist",
+          "object": "the white nut",
+          "reference": "the white screw",
+          "direction": "clockwise"
+        }
+      }
+    },
+    {
+      "task": "fasten_screws",
+      "episode": 0,
+      "split": "train",
+      "card": 15,
+      "interval": [
+        726,
+        787
+      ],
+      "source_segments": {
+        "left": [
+          634,
+          979
+        ],
+        "right": [
+          726,
+          787
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 634,
+          "end_frame": 979,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Twist",
+          "start_frame": 726,
+          "end_frame": 787,
+          "arguments": {
+            "axis_reference": "the white screw",
+            "direction": "clockwise",
+            "goal_condition": "about 100 degrees",
+            "target": "the white nut",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Twist",
+          "object": "the white nut",
+          "reference": "the white screw",
+          "direction": "clockwise"
+        }
+      },
+      "instruction": "Twist the white nut clockwise around the axis of the white screw with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Twist",
+          "object": "the white nut",
+          "reference": "the white screw",
+          "direction": "clockwise"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Twist",
+          "object": "the white nut",
+          "reference": "the white screw",
+          "direction": "clockwise"
+        }
+      }
+    },
+    {
+      "task": "fasten_screws",
+      "episode": 0,
+      "split": "train",
+      "card": 16,
+      "interval": [
+        788,
+        849
+      ],
+      "source_segments": {
+        "left": [
+          634,
+          979
+        ],
+        "right": [
+          788,
+          849
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 634,
+          "end_frame": 979,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Twist",
+          "start_frame": 788,
+          "end_frame": 849,
+          "arguments": {
+            "axis_reference": "the white screw",
+            "direction": "clockwise",
+            "goal_condition": "about 100 degrees",
+            "target": "the white nut",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Twist",
+          "object": "the white nut",
+          "reference": "the white screw",
+          "direction": "clockwise"
+        }
+      },
+      "instruction": "Twist the white nut clockwise around the axis of the white screw with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Twist",
+          "object": "the white nut",
+          "reference": "the white screw",
+          "direction": "clockwise"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Twist",
+          "object": "the white nut",
+          "reference": "the white screw",
+          "direction": "clockwise"
+        }
+      }
+    },
+    {
+      "task": "fasten_screws",
+      "episode": 0,
+      "split": "train",
+      "card": 17,
+      "interval": [
+        850,
+        914
+      ],
+      "source_segments": {
+        "left": [
+          634,
+          979
+        ],
+        "right": [
+          850,
+          914
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 634,
+          "end_frame": 979,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Twist",
+          "start_frame": 850,
+          "end_frame": 914,
+          "arguments": {
+            "axis_reference": "the white screw",
+            "direction": "clockwise",
+            "goal_condition": "about 100 degrees",
+            "target": "the white nut",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Twist",
+          "object": "the white nut",
+          "reference": "the white screw",
+          "direction": "clockwise"
+        }
+      },
+      "instruction": "Twist the white nut clockwise around the axis of the white screw with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Twist",
+          "object": "the white nut",
+          "reference": "the white screw",
+          "direction": "clockwise"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Twist",
+          "object": "the white nut",
+          "reference": "the white screw",
+          "direction": "clockwise"
+        }
+      }
+    },
+    {
+      "task": "fasten_screws",
+      "episode": 0,
+      "split": "train",
+      "card": 18,
+      "interval": [
+        915,
+        979
+      ],
+      "source_segments": {
+        "left": [
+          634,
+          979
+        ],
+        "right": [
+          915,
+          979
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 634,
+          "end_frame": 979,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Twist",
+          "start_frame": 915,
+          "end_frame": 979,
+          "arguments": {
+            "axis_reference": "the white screw",
+            "direction": "clockwise",
+            "goal_condition": "about 100 degrees",
+            "target": "the white nut",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Twist",
+          "object": "the white nut",
+          "reference": "the white screw",
+          "direction": "clockwise"
+        }
+      },
+      "instruction": "Twist the white nut clockwise around the axis of the white screw with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Twist",
+          "object": "the white nut",
+          "reference": "the white screw",
+          "direction": "clockwise"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Twist",
+          "object": "the white nut",
+          "reference": "the white screw",
+          "direction": "clockwise"
+        }
+      }
+    },
+    {
+      "task": "fasten_screws",
+      "episode": 0,
+      "split": "train",
+      "card": 19,
+      "interval": [
+        980,
+        1047
+      ],
+      "source_segments": {
+        "left": [
+          980,
+          1047
+        ],
+        "right": [
+          980,
+          1047
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 980,
+          "end_frame": 1047,
+          "arguments": {
+            "target": "the red nut",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 980,
+          "end_frame": 1047,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the red nut"
+        }
+      },
+      "instruction": "Grasp the red nut with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the red nut"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the red nut"
+        }
+      }
+    },
+    {
+      "task": "fasten_screws",
+      "episode": 0,
+      "split": "train",
+      "card": 20,
+      "interval": [
+        1048,
+        1091
+      ],
+      "source_segments": {
+        "left": [
+          1048,
+          1091
+        ],
+        "right": [
+          1048,
+          1091
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 1048,
+          "end_frame": 1091,
+          "arguments": {
+            "placement_relation": "in the middle of the table",
+            "target": "the red nut",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 1048,
+          "end_frame": 1091,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Place",
+          "object": "the red nut",
+          "reference": "in the middle of the table"
+        }
+      },
+      "instruction": "Place the red nut in the middle of the table with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Place",
+          "object": "the red nut",
+          "reference": "in the middle of the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Place",
+          "object": "the red nut",
+          "reference": "in the middle of the table"
+        }
+      }
+    },
+    {
+      "task": "fasten_screws",
+      "episode": 0,
+      "split": "train",
+      "card": 21,
+      "interval": [
+        1092,
+        1139
+      ],
+      "source_segments": {
+        "left": [
+          1092,
+          1139
+        ],
+        "right": [
+          1092,
+          1139
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 1092,
+          "end_frame": 1139,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 1092,
+          "end_frame": 1139,
+          "arguments": {
+            "target": "the red nut",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the red nut"
+        }
+      },
+      "instruction": "Grasp the red nut with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the red nut"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the red nut"
+        }
+      }
+    },
+    {
+      "task": "fasten_screws",
+      "episode": 0,
+      "split": "train",
+      "card": 22,
+      "interval": [
+        1140,
+        1179
+      ],
+      "source_segments": {
+        "left": [
+          1140,
+          1509
+        ],
+        "right": [
+          1140,
+          1179
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 1140,
+          "end_frame": 1509,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 1140,
+          "end_frame": 1179,
+          "arguments": {
+            "placement_relation": "onto the red screw",
+            "target": "the red nut",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the red nut",
+          "reference": "onto the red screw"
+        }
+      },
+      "instruction": "Precisely place the red nut onto the red screw with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the red nut",
+          "reference": "onto the red screw"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the red nut",
+          "reference": "onto the red screw"
+        }
+      }
+    },
+    {
+      "task": "fasten_screws",
+      "episode": 0,
+      "split": "train",
+      "card": 23,
+      "interval": [
+        1180,
+        1212
+      ],
+      "source_segments": {
+        "left": [
+          1140,
+          1509
+        ],
+        "right": [
+          1180,
+          1212
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 1140,
+          "end_frame": 1509,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Twist",
+          "start_frame": 1180,
+          "end_frame": 1212,
+          "arguments": {
+            "axis_reference": "the red screw",
+            "direction": "clockwise",
+            "goal_condition": "about 100 degrees",
+            "target": "the red nut",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Twist",
+          "object": "the red nut",
+          "reference": "the red screw",
+          "direction": "clockwise"
+        }
+      },
+      "instruction": "Twist the red nut clockwise around the axis of the red screw with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Twist",
+          "object": "the red nut",
+          "reference": "the red screw",
+          "direction": "clockwise"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Twist",
+          "object": "the red nut",
+          "reference": "the red screw",
+          "direction": "clockwise"
+        }
+      }
+    },
+    {
+      "task": "fasten_screws",
+      "episode": 0,
+      "split": "train",
+      "card": 24,
+      "interval": [
+        1213,
+        1273
+      ],
+      "source_segments": {
+        "left": [
+          1140,
+          1509
+        ],
+        "right": [
+          1213,
+          1273
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 1140,
+          "end_frame": 1509,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Twist",
+          "start_frame": 1213,
+          "end_frame": 1273,
+          "arguments": {
+            "axis_reference": "the red screw",
+            "direction": "clockwise",
+            "goal_condition": "about 100 degrees",
+            "target": "the red nut",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Twist",
+          "object": "the red nut",
+          "reference": "the red screw",
+          "direction": "clockwise"
+        }
+      },
+      "instruction": "Twist the red nut clockwise around the axis of the red screw with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Twist",
+          "object": "the red nut",
+          "reference": "the red screw",
+          "direction": "clockwise"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Twist",
+          "object": "the red nut",
+          "reference": "the red screw",
+          "direction": "clockwise"
+        }
+      }
+    },
+    {
+      "task": "fasten_screws",
+      "episode": 0,
+      "split": "train",
+      "card": 25,
+      "interval": [
+        1274,
+        1333
+      ],
+      "source_segments": {
+        "left": [
+          1140,
+          1509
+        ],
+        "right": [
+          1274,
+          1333
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 1140,
+          "end_frame": 1509,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Twist",
+          "start_frame": 1274,
+          "end_frame": 1333,
+          "arguments": {
+            "axis_reference": "the red screw",
+            "direction": "clockwise",
+            "goal_condition": "about 100 degrees",
+            "target": "the red nut",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Twist",
+          "object": "the red nut",
+          "reference": "the red screw",
+          "direction": "clockwise"
+        }
+      },
+      "instruction": "Twist the red nut clockwise around the axis of the red screw with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Twist",
+          "object": "the red nut",
+          "reference": "the red screw",
+          "direction": "clockwise"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Twist",
+          "object": "the red nut",
+          "reference": "the red screw",
+          "direction": "clockwise"
+        }
+      }
+    },
+    {
+      "task": "fasten_screws",
+      "episode": 0,
+      "split": "train",
+      "card": 26,
+      "interval": [
+        1334,
+        1395
+      ],
+      "source_segments": {
+        "left": [
+          1140,
+          1509
+        ],
+        "right": [
+          1334,
+          1395
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 1140,
+          "end_frame": 1509,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Twist",
+          "start_frame": 1334,
+          "end_frame": 1395,
+          "arguments": {
+            "axis_reference": "the red screw",
+            "direction": "clockwise",
+            "goal_condition": "about 100 degrees",
+            "target": "the red nut",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Twist",
+          "object": "the red nut",
+          "reference": "the red screw",
+          "direction": "clockwise"
+        }
+      },
+      "instruction": "Twist the red nut clockwise around the axis of the red screw with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Twist",
+          "object": "the red nut",
+          "reference": "the red screw",
+          "direction": "clockwise"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Twist",
+          "object": "the red nut",
+          "reference": "the red screw",
+          "direction": "clockwise"
+        }
+      }
+    },
+    {
+      "task": "fasten_screws",
+      "episode": 0,
+      "split": "train",
+      "card": 27,
+      "interval": [
+        1396,
+        1457
+      ],
+      "source_segments": {
+        "left": [
+          1140,
+          1509
+        ],
+        "right": [
+          1396,
+          1457
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 1140,
+          "end_frame": 1509,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Twist",
+          "start_frame": 1396,
+          "end_frame": 1457,
+          "arguments": {
+            "axis_reference": "the red screw",
+            "direction": "clockwise",
+            "goal_condition": "about 100 degrees",
+            "target": "the red nut",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Twist",
+          "object": "the red nut",
+          "reference": "the red screw",
+          "direction": "clockwise"
+        }
+      },
+      "instruction": "Twist the red nut clockwise around the axis of the red screw with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Twist",
+          "object": "the red nut",
+          "reference": "the red screw",
+          "direction": "clockwise"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fasten_screws__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e76bf8515c0d024e26bb7ae16f60e2113038610f30f2c65d2dfa566d3e98576d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Twist",
+          "object": "the red nut",
+          "reference": "the red screw",
+          "direction": "clockwise"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "the blue nut",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "the red nut",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_2",
+      "referring_expression": "the white nut",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

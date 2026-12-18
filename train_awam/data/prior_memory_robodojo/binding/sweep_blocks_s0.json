@@ -1,0 +1,492 @@
+{
+  "task": "sweep_blocks",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Pick up the broom, hand it over to the right hand, then use the dustpan to sweep the blocks.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__sweep_blocks__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "76a5abad16a88680402feb4d41b463b676d7ff9e444534e8799f60986086b6df",
+  "skills": [
+    {
+      "skill_name": "acquire_objects",
+      "start_frame": 0,
+      "end_frame": 72,
+      "arguments": {
+        "objects": "the broom",
+        "arm": "left"
+      },
+      "instruction": "Pick up the broom with the left arm."
+    },
+    {
+      "skill_name": "handover",
+      "start_frame": 73,
+      "end_frame": 183,
+      "arguments": {
+        "target": "the broom",
+        "giver_arm": "left",
+        "receiver_arm": "right"
+      },
+      "instruction": "Pass the broom from the left arm to the right arm, releasing it only after the receiving arm holds it."
+    },
+    {
+      "skill_name": "acquire_objects",
+      "start_frame": 184,
+      "end_frame": 377,
+      "arguments": {
+        "objects": "the dustpan",
+        "arm": "left"
+      },
+      "instruction": "Pick up the dustpan with the left arm."
+    },
+    {
+      "skill_name": "use_tool",
+      "start_frame": 378,
+      "end_frame": 674,
+      "arguments": {
+        "effect": "sweep",
+        "goal": "into the dustpan",
+        "target": "the blocks",
+        "tool": "broom"
+      },
+      "instruction": "Use the broom to sweep the blocks into the dustpan."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 675,
+      "end_frame": 701,
+      "arguments": {},
+      "instruction": ""
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "sweep_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        72
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          72
+        ],
+        "right": [
+          0,
+          72
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 72,
+          "arguments": {
+            "target": "the broom",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 72,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the broom"
+        }
+      },
+      "instruction": "Grasp the broom with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the broom"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__sweep_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "76a5abad16a88680402feb4d41b463b676d7ff9e444534e8799f60986086b6df",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__sweep_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "76a5abad16a88680402feb4d41b463b676d7ff9e444534e8799f60986086b6df",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the broom"
+        }
+      }
+    },
+    {
+      "task": "sweep_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        73,
+        183
+      ],
+      "source_segments": {
+        "left": [
+          73,
+          183
+        ],
+        "right": [
+          73,
+          183
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Handover",
+          "start_frame": 73,
+          "end_frame": 183,
+          "arguments": {
+            "target": "the broom",
+            "giver_arm": "left",
+            "receiver_arm": "right",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Handover",
+          "start_frame": 73,
+          "end_frame": 183,
+          "arguments": {
+            "target": "the broom",
+            "giver_arm": "left",
+            "receiver_arm": "right",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the broom",
+          "giver_arm": "left",
+          "receiver_arm": "right"
+        }
+      },
+      "instruction": "Pass the broom from the left arm to the right arm, releasing it only after the receiving arm holds it.",
+      "mode": "handover",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the broom",
+          "giver_arm": "left",
+          "receiver_arm": "right"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__sweep_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "76a5abad16a88680402feb4d41b463b676d7ff9e444534e8799f60986086b6df",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__sweep_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "76a5abad16a88680402feb4d41b463b676d7ff9e444534e8799f60986086b6df",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the broom",
+          "giver_arm": "left",
+          "receiver_arm": "right"
+        }
+      }
+    },
+    {
+      "task": "sweep_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        184,
+        321
+      ],
+      "source_segments": {
+        "left": [
+          184,
+          321
+        ],
+        "right": [
+          184,
+          377
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 184,
+          "end_frame": 321,
+          "arguments": {
+            "target": "the dustpan",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Hold",
+          "start_frame": 184,
+          "end_frame": 377,
+          "arguments": {
+            "hold_relation": "keeping it positioned to collect the blocks",
+            "target": "the broom",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the dustpan"
+        },
+        "right": {
+          "primitive": "Hold",
+          "object": "the broom",
+          "reference": "in position to receive the blocks"
+        }
+      },
+      "instruction": "Grasp the dustpan with the left arm, and hold the broom in position to receive the blocks with the right arm.",
+      "mode": "parallel_roles",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the dustpan"
+        },
+        "right": {
+          "primitive": "Hold",
+          "object": "the broom",
+          "reference": "in position to receive the blocks"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__sweep_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "76a5abad16a88680402feb4d41b463b676d7ff9e444534e8799f60986086b6df",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__sweep_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "76a5abad16a88680402feb4d41b463b676d7ff9e444534e8799f60986086b6df",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the dustpan"
+        },
+        "right": {
+          "primitive": "Hold",
+          "object": "the broom",
+          "reference": "in position to receive the blocks"
+        }
+      }
+    },
+    {
+      "task": "sweep_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        322,
+        377
+      ],
+      "source_segments": {
+        "left": [
+          322,
+          377
+        ],
+        "right": [
+          184,
+          377
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Carry",
+          "start_frame": 322,
+          "end_frame": 377,
+          "arguments": {
+            "destination": "to the left side of the blocks on the table",
+            "target": "the dustpan",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Hold",
+          "start_frame": 184,
+          "end_frame": 377,
+          "arguments": {
+            "hold_relation": "keeping it positioned to collect the blocks",
+            "target": "the broom",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Carry",
+          "object": "the dustpan",
+          "reference": "to the left side of the blocks on the table"
+        },
+        "right": {
+          "primitive": "Hold",
+          "object": "the broom",
+          "reference": "in position to receive the blocks"
+        }
+      },
+      "instruction": "Move the dustpan to the left side of the blocks on the table with the left arm, and hold the broom in position to receive the blocks with the right arm.",
+      "mode": "parallel_roles",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Carry",
+          "object": "the dustpan",
+          "reference": "to the left side of the blocks on the table"
+        },
+        "right": {
+          "primitive": "Hold",
+          "object": "the broom",
+          "reference": "in position to receive the blocks"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__sweep_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "76a5abad16a88680402feb4d41b463b676d7ff9e444534e8799f60986086b6df",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__sweep_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "76a5abad16a88680402feb4d41b463b676d7ff9e444534e8799f60986086b6df",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Carry",
+          "object": "the dustpan",
+          "reference": "to the left side of the blocks on the table"
+        },
+        "right": {
+          "primitive": "Hold",
+          "object": "the broom",
+          "reference": "in position to receive the blocks"
+        }
+      }
+    },
+    {
+      "task": "sweep_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 5,
+      "interval": [
+        378,
+        674
+      ],
+      "source_segments": {
+        "left": [
+          378,
+          674
+        ],
+        "right": [
+          378,
+          674
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Hold",
+          "start_frame": 378,
+          "end_frame": 674,
+          "arguments": {
+            "hold_relation": "keeping it positioned to collect the blocks",
+            "target": "the dustpan",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Use_tool",
+          "start_frame": 378,
+          "end_frame": 674,
+          "arguments": {
+            "effect": "sweep",
+            "goal": "into the dustpan",
+            "target": "blocks",
+            "tool": "the broom",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Hold",
+          "object": "the dustpan",
+          "reference": "in position to receive the blocks"
+        },
+        "right": {
+          "primitive": "Use_tool",
+          "object": "the broom",
+          "reference": "the blocks",
+          "effect": "sweep",
+          "goal": "into the dustpan"
+        }
+      },
+      "instruction": "Hold the dustpan in position to receive the blocks with the left arm, and use the broom with the right arm to sweep the blocks into the dustpan.",
+      "mode": "parallel_roles",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Hold",
+          "object": "the dustpan",
+          "reference": "in position to receive the blocks"
+        },
+        "right": {
+          "primitive": "Use_tool",
+          "object": "the broom",
+          "reference": "the blocks",
+          "effect": "sweep",
+          "goal": "into the dustpan"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__sweep_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "76a5abad16a88680402feb4d41b463b676d7ff9e444534e8799f60986086b6df",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__sweep_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "76a5abad16a88680402feb4d41b463b676d7ff9e444534e8799f60986086b6df",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Hold",
+          "object": "the dustpan",
+          "reference": "in position to receive the blocks"
+        },
+        "right": {
+          "primitive": "Use_tool",
+          "object": "the broom",
+          "reference": "the blocks",
+          "effect": "sweep",
+          "goal": "into the dustpan"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "the broom",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "the dustpan",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

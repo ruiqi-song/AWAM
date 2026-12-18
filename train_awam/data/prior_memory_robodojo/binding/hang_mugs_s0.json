@@ -1,0 +1,451 @@
+{
+  "task": "hang_mugs",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Hang all the mugs on the mug rack.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__hang_mugs__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "19ed4a24db9fa8fb64809f30a68d342a87d42515b2d2de964ff58b8426bdec95",
+  "skills": [
+    {
+      "skill_name": "place_objects",
+      "start_frame": 0,
+      "end_frame": 489,
+      "arguments": {
+        "constraint": "with their handles on rack hooks",
+        "destination": "on the mug rack",
+        "objects": "all mugs on the table"
+      },
+      "instruction": "Place all mugs on the table on the mug rack with their handles on rack hooks."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 490,
+      "end_frame": 511,
+      "arguments": {},
+      "instruction": ""
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "hang_mugs",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        83
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          321
+        ],
+        "right": [
+          0,
+          83
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 321,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 83,
+          "arguments": {
+            "target": "a mug",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a mug"
+        }
+      },
+      "instruction": "Grasp a mug with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a mug"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__hang_mugs__arx_x5__0.annotation.json",
+      "annotation_sha256": "19ed4a24db9fa8fb64809f30a68d342a87d42515b2d2de964ff58b8426bdec95",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__hang_mugs__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "19ed4a24db9fa8fb64809f30a68d342a87d42515b2d2de964ff58b8426bdec95",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "a mug"
+        }
+      }
+    },
+    {
+      "task": "hang_mugs",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        84,
+        179
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          321
+        ],
+        "right": [
+          84,
+          179
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 321,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 84,
+          "end_frame": 179,
+          "arguments": {
+            "placement_relation": "on the mug rack",
+            "target": "the mug",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the mug",
+          "reference": "on the mug rack"
+        }
+      },
+      "instruction": "Precisely place the mug on the mug rack with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the mug",
+          "reference": "on the mug rack"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__hang_mugs__arx_x5__0.annotation.json",
+      "annotation_sha256": "19ed4a24db9fa8fb64809f30a68d342a87d42515b2d2de964ff58b8426bdec95",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__hang_mugs__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "19ed4a24db9fa8fb64809f30a68d342a87d42515b2d2de964ff58b8426bdec95",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the mug",
+          "reference": "on the mug rack"
+        }
+      }
+    },
+    {
+      "task": "hang_mugs",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        180,
+        239
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          321
+        ],
+        "right": [
+          180,
+          239
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 321,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 180,
+          "end_frame": 239,
+          "arguments": {
+            "target": "a mug",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a mug"
+        }
+      },
+      "instruction": "Grasp a mug with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a mug"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__hang_mugs__arx_x5__0.annotation.json",
+      "annotation_sha256": "19ed4a24db9fa8fb64809f30a68d342a87d42515b2d2de964ff58b8426bdec95",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__hang_mugs__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "19ed4a24db9fa8fb64809f30a68d342a87d42515b2d2de964ff58b8426bdec95",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "a mug"
+        }
+      }
+    },
+    {
+      "task": "hang_mugs",
+      "episode": 0,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        240,
+        321
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          321
+        ],
+        "right": [
+          240,
+          321
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 321,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 240,
+          "end_frame": 321,
+          "arguments": {
+            "placement_relation": "on the mug rack",
+            "target": "the mug",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the mug",
+          "reference": "on the mug rack"
+        }
+      },
+      "instruction": "Precisely place the mug on the mug rack with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the mug",
+          "reference": "on the mug rack"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__hang_mugs__arx_x5__0.annotation.json",
+      "annotation_sha256": "19ed4a24db9fa8fb64809f30a68d342a87d42515b2d2de964ff58b8426bdec95",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__hang_mugs__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "19ed4a24db9fa8fb64809f30a68d342a87d42515b2d2de964ff58b8426bdec95",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the mug",
+          "reference": "on the mug rack"
+        }
+      }
+    },
+    {
+      "task": "hang_mugs",
+      "episode": 0,
+      "split": "train",
+      "card": 5,
+      "interval": [
+        322,
+        397
+      ],
+      "source_segments": {
+        "left": [
+          322,
+          397
+        ],
+        "right": [
+          322,
+          397
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 322,
+          "end_frame": 397,
+          "arguments": {
+            "target": "a mug",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 322,
+          "end_frame": 397,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a mug"
+        }
+      },
+      "instruction": "Grasp a mug with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a mug"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__hang_mugs__arx_x5__0.annotation.json",
+      "annotation_sha256": "19ed4a24db9fa8fb64809f30a68d342a87d42515b2d2de964ff58b8426bdec95",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__hang_mugs__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "19ed4a24db9fa8fb64809f30a68d342a87d42515b2d2de964ff58b8426bdec95",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "a mug"
+        }
+      }
+    },
+    {
+      "task": "hang_mugs",
+      "episode": 0,
+      "split": "train",
+      "card": 6,
+      "interval": [
+        398,
+        489
+      ],
+      "source_segments": {
+        "left": [
+          398,
+          489
+        ],
+        "right": [
+          398,
+          511
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 398,
+          "end_frame": 489,
+          "arguments": {
+            "placement_relation": "on the mug rack",
+            "target": "the mug",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 398,
+          "end_frame": 511,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the mug",
+          "reference": "on the mug rack"
+        }
+      },
+      "instruction": "Precisely place the mug on the mug rack with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the mug",
+          "reference": "on the mug rack"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__hang_mugs__arx_x5__0.annotation.json",
+      "annotation_sha256": "19ed4a24db9fa8fb64809f30a68d342a87d42515b2d2de964ff58b8426bdec95",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__hang_mugs__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "19ed4a24db9fa8fb64809f30a68d342a87d42515b2d2de964ff58b8426bdec95",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the mug",
+          "reference": "on the mug rack"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "a mug",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "the mug",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

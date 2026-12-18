@@ -1,0 +1,149 @@
+{
+  "schema": "awam-fixed-episode-panel/v1",
+  "selection": "fixed-no-reselection",
+  "dataset_manifest_sha256": "379ce388e612dc95ff371b730b3643bc026f0d8b7d996a80b22012a88c9d1c7d",
+  "source_run": "outputs/robodojo_primitive_9",
+  "selection_policy": "one existing held-out development episode per task; no train fallback or confirmation",
+  "tasks": {
+    "arrange_largest_number": {
+      "episode_id": "arrange_largest_number_e001",
+      "split": "development"
+    },
+    "build_tower": {
+      "episode_id": "build_tower_e011",
+      "split": "development"
+    },
+    "classify_objects": {
+      "episode_id": "classify_objects_e015",
+      "split": "development"
+    },
+    "cover_blocks": {
+      "episode_id": "cover_blocks_e005",
+      "split": "development"
+    },
+    "deposit_coin": {
+      "episode_id": "deposit_coin_e019",
+      "split": "development"
+    },
+    "dlc": {
+      "episode_id": "dlc_e015",
+      "split": "development"
+    },
+    "fasten_screws": {
+      "episode_id": "fasten_screws_e001",
+      "split": "development"
+    },
+    "fill_egg_holder": {
+      "episode_id": "fill_egg_holder_e001",
+      "split": "development"
+    },
+    "fill_pen_holder": {
+      "episode_id": "fill_pen_holder_e002",
+      "split": "development"
+    },
+    "fold_clothes": {
+      "episode_id": "fold_clothes_e010",
+      "split": "development"
+    },
+    "hang_mugs": {
+      "episode_id": "hang_mugs_e007",
+      "split": "development"
+    },
+    "imitate_sorting_sequence": {
+      "episode_id": "imitate_sorting_sequence_e011",
+      "split": "development"
+    },
+    "insert_key": {
+      "episode_id": "insert_key_e025",
+      "split": "development"
+    },
+    "insert_tubes": {
+      "episode_id": "insert_tubes_e002",
+      "split": "development"
+    },
+    "make_kong": {
+      "episode_id": "make_kong_e011",
+      "split": "development"
+    },
+    "make_toast": {
+      "episode_id": "make_toast_e000",
+      "split": "development"
+    },
+    "match_and_pick_from_conveyor": {
+      "episode_id": "match_and_pick_from_conveyor_e004",
+      "split": "development"
+    },
+    "organize_table": {
+      "episode_id": "organize_table_e013",
+      "split": "development"
+    },
+    "pack_objects_into_box": {
+      "episode_id": "pack_objects_into_box_e017",
+      "split": "development"
+    },
+    "play_Xylophone": {
+      "episode_id": "play_Xylophone_e020",
+      "split": "development"
+    },
+    "play_stacking_toy": {
+      "episode_id": "play_stacking_toy_e011",
+      "split": "development"
+    },
+    "play_tic_tac_toe": {
+      "episode_id": "play_tic_tac_toe_e009",
+      "split": "development"
+    },
+    "plug_in_charger": {
+      "episode_id": "plug_in_charger_e009",
+      "split": "development"
+    },
+    "pour_balls_into_vase": {
+      "episode_id": "pour_balls_into_vase_e016",
+      "split": "development"
+    },
+    "pour_liquid_into_cup": {
+      "episode_id": "pour_liquid_into_cup_e007",
+      "split": "development"
+    },
+    "press_by_number": {
+      "episode_id": "press_by_number_e002",
+      "split": "development"
+    },
+    "push_T": {
+      "episode_id": "push_T_e000",
+      "split": "development"
+    },
+    "put_bottles_into_dustbin": {
+      "episode_id": "put_bottles_into_dustbin_e004",
+      "split": "development"
+    },
+    "sort_nesting_dolls_by_size": {
+      "episode_id": "sort_nesting_dolls_by_size_e029",
+      "split": "development"
+    },
+    "stack_blocks": {
+      "episode_id": "stack_blocks_e004",
+      "split": "development"
+    },
+    "stack_bowls": {
+      "episode_id": "stack_bowls_e000",
+      "split": "development"
+    },
+    "store_laptop_and_headphones": {
+      "episode_id": "store_laptop_and_headphones_e009",
+      "split": "development"
+    },
+    "swap_T": {
+      "episode_id": "swap_T_e015",
+      "split": "development"
+    },
+    "swap_blocks": {
+      "episode_id": "swap_blocks_e011",
+      "split": "development"
+    },
+    "sweep_blocks": {
+      "episode_id": "sweep_blocks_e011",
+      "split": "development"
+    }
+  }
+}

@@ -1,0 +1,351 @@
+{
+  "task": "pour_balls_into_vase",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Pour all the balls from the cup into the vase.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__pour_balls_into_vase__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "21c938c2ae60d0078f0e1eddeb1f19c2c3f1495c31397b397f2425ec8e310490",
+  "skills": [
+    {
+      "skill_name": "acquire_objects",
+      "start_frame": 0,
+      "end_frame": 67,
+      "arguments": {
+        "objects": "the cup",
+        "arm": "right"
+      },
+      "instruction": "Pick up the cup with the right arm."
+    },
+    {
+      "skill_name": "handover",
+      "start_frame": 68,
+      "end_frame": 190,
+      "arguments": {
+        "target": "the cup",
+        "giver_arm": "right",
+        "receiver_arm": "left"
+      },
+      "instruction": "Pass the cup from the right arm to the left arm, releasing it only after the receiving arm holds it."
+    },
+    {
+      "skill_name": "pour_contents",
+      "start_frame": 191,
+      "end_frame": 319,
+      "arguments": {
+        "receiver": "the vase",
+        "source": "the cup",
+        "transfer_goal": "place the cup on the table"
+      },
+      "instruction": "Pour the balls from the cup into the vase and place the cup on the table."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 320,
+      "end_frame": 354,
+      "arguments": {},
+      "instruction": ""
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "pour_balls_into_vase",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        67
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          67
+        ],
+        "right": [
+          0,
+          67
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 67,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 67,
+          "arguments": {
+            "target": "the cup on the table",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the cup on the table"
+        }
+      },
+      "instruction": "Grasp the cup on the table with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the cup on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__pour_balls_into_vase__arx_x5__0.annotation.json",
+      "annotation_sha256": "21c938c2ae60d0078f0e1eddeb1f19c2c3f1495c31397b397f2425ec8e310490",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__pour_balls_into_vase__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "21c938c2ae60d0078f0e1eddeb1f19c2c3f1495c31397b397f2425ec8e310490",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the cup on the table"
+        }
+      }
+    },
+    {
+      "task": "pour_balls_into_vase",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        68,
+        190
+      ],
+      "source_segments": {
+        "left": [
+          68,
+          190
+        ],
+        "right": [
+          68,
+          190
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Handover",
+          "start_frame": 68,
+          "end_frame": 190,
+          "arguments": {
+            "target": "the cup",
+            "giver_arm": "right",
+            "receiver_arm": "left",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Handover",
+          "start_frame": 68,
+          "end_frame": 190,
+          "arguments": {
+            "target": "the cup",
+            "giver_arm": "right",
+            "receiver_arm": "left",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the cup",
+          "giver_arm": "right",
+          "receiver_arm": "left"
+        }
+      },
+      "instruction": "Pass the cup from the right arm to the left arm, releasing it only after the receiving arm holds it.",
+      "mode": "handover",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the cup",
+          "giver_arm": "right",
+          "receiver_arm": "left"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__pour_balls_into_vase__arx_x5__0.annotation.json",
+      "annotation_sha256": "21c938c2ae60d0078f0e1eddeb1f19c2c3f1495c31397b397f2425ec8e310490",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__pour_balls_into_vase__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "21c938c2ae60d0078f0e1eddeb1f19c2c3f1495c31397b397f2425ec8e310490",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the cup",
+          "giver_arm": "right",
+          "receiver_arm": "left"
+        }
+      }
+    },
+    {
+      "task": "pour_balls_into_vase",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        191,
+        259
+      ],
+      "source_segments": {
+        "left": [
+          191,
+          259
+        ],
+        "right": [
+          191,
+          259
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Pour",
+          "start_frame": 191,
+          "end_frame": 259,
+          "arguments": {
+            "receiver_container": "the vase",
+            "source": "the cup",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 191,
+          "end_frame": 259,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Pour",
+          "object": "the cup",
+          "reference": "the vase"
+        }
+      },
+      "instruction": "Pour the balls from the cup into the vase with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Pour",
+          "object": "the cup",
+          "reference": "the vase"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__pour_balls_into_vase__arx_x5__0.annotation.json",
+      "annotation_sha256": "21c938c2ae60d0078f0e1eddeb1f19c2c3f1495c31397b397f2425ec8e310490",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__pour_balls_into_vase__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "21c938c2ae60d0078f0e1eddeb1f19c2c3f1495c31397b397f2425ec8e310490",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Pour",
+          "object": "the cup",
+          "reference": "the vase"
+        }
+      }
+    },
+    {
+      "task": "pour_balls_into_vase",
+      "episode": 0,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        260,
+        319
+      ],
+      "source_segments": {
+        "left": [
+          260,
+          319
+        ],
+        "right": [
+          260,
+          354
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 260,
+          "end_frame": 319,
+          "arguments": {
+            "placement_relation": "on the table",
+            "target": "the cup",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 260,
+          "end_frame": 354,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Place",
+          "object": "the cup",
+          "reference": "on the table"
+        }
+      },
+      "instruction": "Place the cup on the table with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Place",
+          "object": "the cup",
+          "reference": "on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__pour_balls_into_vase__arx_x5__0.annotation.json",
+      "annotation_sha256": "21c938c2ae60d0078f0e1eddeb1f19c2c3f1495c31397b397f2425ec8e310490",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__pour_balls_into_vase__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "21c938c2ae60d0078f0e1eddeb1f19c2c3f1495c31397b397f2425ec8e310490",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Place",
+          "object": "the cup",
+          "reference": "on the table"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "the cup",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "the cup on the table",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "source": "outputs/bicoord_controller_review_20261126/memory_before",
+  "scope": "BiCoord excludes Observe; retain Reset/Recover and static support/identity prerequisites",
+  "effectiveness": "NOT_RUN"
+}

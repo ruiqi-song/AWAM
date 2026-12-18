@@ -1,0 +1,657 @@
+{
+  "task": "fill_egg_holder",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Place the four eggs from the basket into the egg holder, then close the lid.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__fill_egg_holder__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "801f6af9d8591135687090fd5073cf39063f2647bfa8584fd7ba2d184518b0e7",
+  "skills": [
+    {
+      "skill_name": "place_objects",
+      "start_frame": 0,
+      "end_frame": 428,
+      "arguments": {
+        "constraint": "one egg in each compartment",
+        "destination": "into the egg holder",
+        "objects": "the eggs"
+      },
+      "instruction": "Place the eggs into the egg holder one egg in each compartment."
+    },
+    {
+      "skill_name": "close_object",
+      "start_frame": 429,
+      "end_frame": 487,
+      "arguments": {
+        "target": "the egg holder"
+      },
+      "instruction": "Close the egg holder completely."
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "fill_egg_holder",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        46
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          487
+        ],
+        "right": [
+          0,
+          46
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 487,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 46,
+          "arguments": {
+            "target": "an egg in the basket",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "an egg in the basket"
+        }
+      },
+      "instruction": "Grasp an egg in the basket with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "an egg in the basket"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fill_egg_holder__arx_x5__0.annotation.json",
+      "annotation_sha256": "801f6af9d8591135687090fd5073cf39063f2647bfa8584fd7ba2d184518b0e7",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fill_egg_holder__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "801f6af9d8591135687090fd5073cf39063f2647bfa8584fd7ba2d184518b0e7",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "an egg in the basket"
+        }
+      }
+    },
+    {
+      "task": "fill_egg_holder",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        47,
+        121
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          487
+        ],
+        "right": [
+          47,
+          121
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 487,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 47,
+          "end_frame": 121,
+          "arguments": {
+            "placement_relation": "into the first hole in the egg holder",
+            "target": "the egg",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the egg",
+          "reference": "into the first hole in the egg holder"
+        }
+      },
+      "instruction": "Precisely place the egg into the first hole in the egg holder with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the egg",
+          "reference": "into the first hole in the egg holder"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fill_egg_holder__arx_x5__0.annotation.json",
+      "annotation_sha256": "801f6af9d8591135687090fd5073cf39063f2647bfa8584fd7ba2d184518b0e7",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fill_egg_holder__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "801f6af9d8591135687090fd5073cf39063f2647bfa8584fd7ba2d184518b0e7",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the egg",
+          "reference": "into the first hole in the egg holder"
+        }
+      }
+    },
+    {
+      "task": "fill_egg_holder",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        122,
+        170
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          487
+        ],
+        "right": [
+          122,
+          170
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 487,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 122,
+          "end_frame": 170,
+          "arguments": {
+            "target": "an egg in the basket",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "an egg in the basket"
+        }
+      },
+      "instruction": "Grasp an egg in the basket with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "an egg in the basket"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fill_egg_holder__arx_x5__0.annotation.json",
+      "annotation_sha256": "801f6af9d8591135687090fd5073cf39063f2647bfa8584fd7ba2d184518b0e7",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fill_egg_holder__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "801f6af9d8591135687090fd5073cf39063f2647bfa8584fd7ba2d184518b0e7",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "an egg in the basket"
+        }
+      }
+    },
+    {
+      "task": "fill_egg_holder",
+      "episode": 0,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        171,
+        228
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          487
+        ],
+        "right": [
+          171,
+          228
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 487,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 171,
+          "end_frame": 228,
+          "arguments": {
+            "placement_relation": "into the second hole in the egg holder",
+            "target": "the egg",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the egg",
+          "reference": "into the second hole in the egg holder"
+        }
+      },
+      "instruction": "Precisely place the egg into the second hole in the egg holder with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the egg",
+          "reference": "into the second hole in the egg holder"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fill_egg_holder__arx_x5__0.annotation.json",
+      "annotation_sha256": "801f6af9d8591135687090fd5073cf39063f2647bfa8584fd7ba2d184518b0e7",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fill_egg_holder__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "801f6af9d8591135687090fd5073cf39063f2647bfa8584fd7ba2d184518b0e7",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the egg",
+          "reference": "into the second hole in the egg holder"
+        }
+      }
+    },
+    {
+      "task": "fill_egg_holder",
+      "episode": 0,
+      "split": "train",
+      "card": 5,
+      "interval": [
+        229,
+        277
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          487
+        ],
+        "right": [
+          229,
+          277
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 487,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 229,
+          "end_frame": 277,
+          "arguments": {
+            "target": "an egg in the basket",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "an egg in the basket"
+        }
+      },
+      "instruction": "Grasp an egg in the basket with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "an egg in the basket"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fill_egg_holder__arx_x5__0.annotation.json",
+      "annotation_sha256": "801f6af9d8591135687090fd5073cf39063f2647bfa8584fd7ba2d184518b0e7",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fill_egg_holder__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "801f6af9d8591135687090fd5073cf39063f2647bfa8584fd7ba2d184518b0e7",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "an egg in the basket"
+        }
+      }
+    },
+    {
+      "task": "fill_egg_holder",
+      "episode": 0,
+      "split": "train",
+      "card": 6,
+      "interval": [
+        278,
+        331
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          487
+        ],
+        "right": [
+          278,
+          331
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 487,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 278,
+          "end_frame": 331,
+          "arguments": {
+            "placement_relation": "into the third hole in the egg holder",
+            "target": "the egg",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the egg",
+          "reference": "into the third hole in the egg holder"
+        }
+      },
+      "instruction": "Precisely place the egg into the third hole in the egg holder with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the egg",
+          "reference": "into the third hole in the egg holder"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fill_egg_holder__arx_x5__0.annotation.json",
+      "annotation_sha256": "801f6af9d8591135687090fd5073cf39063f2647bfa8584fd7ba2d184518b0e7",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fill_egg_holder__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "801f6af9d8591135687090fd5073cf39063f2647bfa8584fd7ba2d184518b0e7",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the egg",
+          "reference": "into the third hole in the egg holder"
+        }
+      }
+    },
+    {
+      "task": "fill_egg_holder",
+      "episode": 0,
+      "split": "train",
+      "card": 7,
+      "interval": [
+        332,
+        371
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          487
+        ],
+        "right": [
+          332,
+          371
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 487,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 332,
+          "end_frame": 371,
+          "arguments": {
+            "target": "an egg in the basket",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "an egg in the basket"
+        }
+      },
+      "instruction": "Grasp an egg in the basket with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "an egg in the basket"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fill_egg_holder__arx_x5__0.annotation.json",
+      "annotation_sha256": "801f6af9d8591135687090fd5073cf39063f2647bfa8584fd7ba2d184518b0e7",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fill_egg_holder__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "801f6af9d8591135687090fd5073cf39063f2647bfa8584fd7ba2d184518b0e7",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "an egg in the basket"
+        }
+      }
+    },
+    {
+      "task": "fill_egg_holder",
+      "episode": 0,
+      "split": "train",
+      "card": 8,
+      "interval": [
+        372,
+        428
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          487
+        ],
+        "right": [
+          372,
+          428
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 487,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 372,
+          "end_frame": 428,
+          "arguments": {
+            "placement_relation": "into the fourth hole in the egg holder",
+            "target": "the egg",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the egg",
+          "reference": "into the fourth hole in the egg holder"
+        }
+      },
+      "instruction": "Precisely place the egg into the fourth hole in the egg holder with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the egg",
+          "reference": "into the fourth hole in the egg holder"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fill_egg_holder__arx_x5__0.annotation.json",
+      "annotation_sha256": "801f6af9d8591135687090fd5073cf39063f2647bfa8584fd7ba2d184518b0e7",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fill_egg_holder__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "801f6af9d8591135687090fd5073cf39063f2647bfa8584fd7ba2d184518b0e7",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the egg",
+          "reference": "into the fourth hole in the egg holder"
+        }
+      }
+    },
+    {
+      "task": "fill_egg_holder",
+      "episode": 0,
+      "split": "train",
+      "card": 9,
+      "interval": [
+        429,
+        487
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          487
+        ],
+        "right": [
+          429,
+          487
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 487,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Close",
+          "start_frame": 429,
+          "end_frame": 487,
+          "arguments": {
+            "target": "the egg holder",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Close",
+          "object": "the egg holder"
+        }
+      },
+      "instruction": "Close the egg holder completely with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Close",
+          "object": "the egg holder"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fill_egg_holder__arx_x5__0.annotation.json",
+      "annotation_sha256": "801f6af9d8591135687090fd5073cf39063f2647bfa8584fd7ba2d184518b0e7",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fill_egg_holder__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "801f6af9d8591135687090fd5073cf39063f2647bfa8584fd7ba2d184518b0e7",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Close",
+          "object": "the egg holder"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "an egg in the basket",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "the egg",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_2",
+      "referring_expression": "the egg holder",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

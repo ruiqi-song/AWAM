@@ -1,0 +1,250 @@
+{
+  "task": "pour_liquid_into_cup",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Pour the liquid from the bottle into the cup.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__pour_liquid_into_cup__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "895767db19792bb98a9a2f94ee4540eabc48b1fa401008598bdf1fa611782b85",
+  "skills": [
+    {
+      "skill_name": "acquire_objects",
+      "start_frame": 0,
+      "end_frame": 35,
+      "arguments": {
+        "objects": "the bottle",
+        "arm": "left"
+      },
+      "instruction": "Pick up the bottle with the left arm."
+    },
+    {
+      "skill_name": "pour_contents",
+      "start_frame": 36,
+      "end_frame": 175,
+      "arguments": {
+        "receiver": "the cup",
+        "source": "the bottle",
+        "transfer_goal": "put the bottle on the table"
+      },
+      "instruction": "Pour the liquid from the bottle into the cup and put the bottle on the table."
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "pour_liquid_into_cup",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        35
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          35
+        ],
+        "right": [
+          0,
+          175
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 35,
+          "arguments": {
+            "target": "the bottle",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 175,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the bottle"
+        }
+      },
+      "instruction": "Grasp the bottle with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the bottle"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__pour_liquid_into_cup__arx_x5__0.annotation.json",
+      "annotation_sha256": "895767db19792bb98a9a2f94ee4540eabc48b1fa401008598bdf1fa611782b85",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__pour_liquid_into_cup__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "895767db19792bb98a9a2f94ee4540eabc48b1fa401008598bdf1fa611782b85",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the bottle"
+        }
+      }
+    },
+    {
+      "task": "pour_liquid_into_cup",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        36,
+        120
+      ],
+      "source_segments": {
+        "left": [
+          36,
+          120
+        ],
+        "right": [
+          0,
+          175
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Pour",
+          "start_frame": 36,
+          "end_frame": 120,
+          "arguments": {
+            "receiver_container": "the cup",
+            "source": "the bottle",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 175,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Pour",
+          "object": "the bottle",
+          "reference": "the cup"
+        }
+      },
+      "instruction": "Pour the liquid from the bottle into the cup with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Pour",
+          "object": "the bottle",
+          "reference": "the cup"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__pour_liquid_into_cup__arx_x5__0.annotation.json",
+      "annotation_sha256": "895767db19792bb98a9a2f94ee4540eabc48b1fa401008598bdf1fa611782b85",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__pour_liquid_into_cup__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "895767db19792bb98a9a2f94ee4540eabc48b1fa401008598bdf1fa611782b85",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Pour",
+          "object": "the bottle",
+          "reference": "the cup"
+        }
+      }
+    },
+    {
+      "task": "pour_liquid_into_cup",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        121,
+        175
+      ],
+      "source_segments": {
+        "left": [
+          121,
+          175
+        ],
+        "right": [
+          0,
+          175
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 121,
+          "end_frame": 175,
+          "arguments": {
+            "placement_relation": "on the table",
+            "target": "the bottle",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 175,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Place",
+          "object": "the bottle",
+          "reference": "on the table"
+        }
+      },
+      "instruction": "Place the bottle on the table with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Place",
+          "object": "the bottle",
+          "reference": "on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__pour_liquid_into_cup__arx_x5__0.annotation.json",
+      "annotation_sha256": "895767db19792bb98a9a2f94ee4540eabc48b1fa401008598bdf1fa611782b85",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__pour_liquid_into_cup__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "895767db19792bb98a9a2f94ee4540eabc48b1fa401008598bdf1fa611782b85",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Place",
+          "object": "the bottle",
+          "reference": "on the table"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "the bottle",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

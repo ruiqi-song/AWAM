@@ -1,0 +1,318 @@
+{
+  "actor_attributes": {},
+  "instruction": "Divide the existing block tower into two smaller towers by color, without any tower collapsing.",
+  "object_registry": [
+    {
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+      "instance_id": "semantic-role:300a79d75cb2b33d2469",
+      "referring_expression": "the first block"
+    },
+    {
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+      "instance_id": "semantic-role:e1bff9cecce2035ce51f",
+      "referring_expression": "the second block"
+    },
+    {
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+      "instance_id": "semantic-role:98776912fa86d5261443",
+      "referring_expression": "the block"
+    },
+    {
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+      "instance_id": "semantic-role:7465ef909750d998fb82",
+      "referring_expression": "the left outlined square"
+    },
+    {
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+      "instance_id": "semantic-role:e035d2e900e7183aa8c5",
+      "referring_expression": "the right outlined square"
+    },
+    {
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+      "instance_id": "semantic-role:0cc51c7f066215923d53",
+      "referring_expression": "the third block"
+    },
+    {
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+      "instance_id": "semantic-role:0568f60df01f8d722dc8",
+      "referring_expression": "the fourth block"
+    }
+  ],
+  "records": [
+    {
+      "arguments": {
+        "left_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:300a79d75cb2b33d2469",
+          "referring_expression": "the first block"
+        },
+        "right_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:e1bff9cecce2035ce51f",
+          "referring_expression": "the second block"
+        }
+      },
+      "binding_provider": "corrected_train_source_semantic_role",
+      "primitive_id": "divide_block_tower/corrected/0",
+      "released_step": {
+        "dependency": "parallel",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "controller": "left",
+          "instruction_template": "grasp.pick_up/v1",
+          "primitive": "Grasp",
+          "target": "the first block",
+          "termination_contract": {
+            "end": "stable control established",
+            "excludes": [
+              "destination transport"
+            ],
+            "goal": "establish stable control",
+            "start": "goal-directed acquisition approach"
+          }
+        },
+        "local_execution_goal": "Pick up the first block with the left arm and pick up the second block with the right arm.",
+        "ontology": "primitivewam-v11-control-goal-ontology/v3",
+        "right": {
+          "controller": "right",
+          "instruction_template": "grasp.pick_up/v1",
+          "primitive": "Grasp",
+          "target": "the second block",
+          "termination_contract": {
+            "end": "stable control established",
+            "excludes": [
+              "destination transport"
+            ],
+            "goal": "establish stable control",
+            "start": "goal-directed acquisition approach"
+          }
+        },
+        "schema_version": "11.0",
+        "step_id": "fc7d30245df87396dec4411907f5b29596ae610c6c3e7d3d2e960ac6095b62b6"
+      },
+      "released_wam_condition": "Pick up the first block with the left arm and pick up the second block with the right arm.",
+      "source_interval": [
+        0,
+        96
+      ],
+      "type": "Grasp+Grasp"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:98776912fa86d5261443",
+          "referring_expression": "the block"
+        },
+        "left_reference": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:7465ef909750d998fb82",
+          "referring_expression": "the left outlined square"
+        },
+        "right_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:98776912fa86d5261443",
+          "referring_expression": "the block"
+        },
+        "right_reference": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:e035d2e900e7183aa8c5",
+          "referring_expression": "the right outlined square"
+        }
+      },
+      "binding_provider": "corrected_train_source_semantic_role",
+      "primitive_id": "divide_block_tower/corrected/1",
+      "released_step": {
+        "dependency": "parallel",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "destination": "the left outlined square",
+          "instruction_template": "place.target_relation/v2",
+          "placement_relation": {
+            "instruction": "inside the left outlined square"
+          },
+          "primitive": "Place",
+          "reference_relation": "inside",
+          "target": "the block",
+          "termination_contract": {
+            "end": "final relation, release, and stabilization established",
+            "excludes": [
+              "independent intermediate transport"
+            ],
+            "goal": "establish the final relation, release, and stabilize",
+            "start": "final-destination transport after stable control"
+          }
+        },
+        "local_execution_goal": "Place the block inside the left outlined square with the left arm and place the block inside the right outlined square with the right arm.",
+        "ontology": "primitivewam-v11-control-goal-ontology/v3",
+        "right": {
+          "destination": "the right outlined square",
+          "instruction_template": "place.target_relation/v2",
+          "placement_relation": {
+            "instruction": "inside the right outlined square"
+          },
+          "primitive": "Place",
+          "reference_relation": "inside",
+          "target": "the block",
+          "termination_contract": {
+            "end": "final relation, release, and stabilization established",
+            "excludes": [
+              "independent intermediate transport"
+            ],
+            "goal": "establish the final relation, release, and stabilize",
+            "start": "final-destination transport after stable control"
+          }
+        },
+        "schema_version": "11.0",
+        "step_id": "e9b05cdd8adf4eb84c07f8c10f8027ec4df3469b4ef59ae76c6bafc801604bbe"
+      },
+      "released_wam_condition": "Place the block inside the left outlined square with the left arm and place the block inside the right outlined square with the right arm.",
+      "source_interval": [
+        97,
+        162
+      ],
+      "type": "Place+Place"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:0cc51c7f066215923d53",
+          "referring_expression": "the third block"
+        },
+        "right_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:0568f60df01f8d722dc8",
+          "referring_expression": "the fourth block"
+        }
+      },
+      "binding_provider": "corrected_train_source_semantic_role",
+      "primitive_id": "divide_block_tower/corrected/2",
+      "released_step": {
+        "dependency": "parallel",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "controller": "left",
+          "instruction_template": "grasp.pick_up/v1",
+          "primitive": "Grasp",
+          "target": "the third block",
+          "termination_contract": {
+            "end": "stable control established",
+            "excludes": [
+              "destination transport"
+            ],
+            "goal": "establish stable control",
+            "start": "goal-directed acquisition approach"
+          }
+        },
+        "local_execution_goal": "Pick up the third block with the left arm and pick up the fourth block with the right arm.",
+        "ontology": "primitivewam-v11-control-goal-ontology/v3",
+        "right": {
+          "controller": "right",
+          "instruction_template": "grasp.pick_up/v1",
+          "primitive": "Grasp",
+          "target": "the fourth block",
+          "termination_contract": {
+            "end": "stable control established",
+            "excludes": [
+              "destination transport"
+            ],
+            "goal": "establish stable control",
+            "start": "goal-directed acquisition approach"
+          }
+        },
+        "schema_version": "11.0",
+        "step_id": "5cf0089d92c7d4258f2387480dcf989b2c759c848aebf119fbd229ce7f684a0a"
+      },
+      "released_wam_condition": "Pick up the third block with the left arm and pick up the fourth block with the right arm.",
+      "source_interval": [
+        163,
+        274
+      ],
+      "type": "Grasp+Grasp"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:98776912fa86d5261443",
+          "referring_expression": "the block"
+        },
+        "left_reference": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:300a79d75cb2b33d2469",
+          "referring_expression": "the first block"
+        },
+        "right_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:98776912fa86d5261443",
+          "referring_expression": "the block"
+        },
+        "right_reference": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:e1bff9cecce2035ce51f",
+          "referring_expression": "the second block"
+        }
+      },
+      "binding_provider": "corrected_train_source_semantic_role",
+      "primitive_id": "divide_block_tower/corrected/3",
+      "released_step": {
+        "dependency": "parallel",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "destination": "the first block",
+          "instruction_template": "place.target_relation/v2",
+          "placement_relation": {
+            "instruction": "on top of the first block"
+          },
+          "primitive": "Place",
+          "reference_relation": "on top of",
+          "target": "the block",
+          "termination_contract": {
+            "end": "final relation, release, and stabilization established",
+            "excludes": [
+              "independent intermediate transport"
+            ],
+            "goal": "establish the final relation, release, and stabilize",
+            "start": "final-destination transport after stable control"
+          }
+        },
+        "local_execution_goal": "Place the block on top of the first block with the left arm and place the block on top of the second block with the right arm.",
+        "ontology": "primitivewam-v11-control-goal-ontology/v3",
+        "right": {
+          "destination": "the second block",
+          "instruction_template": "place.target_relation/v2",
+          "placement_relation": {
+            "instruction": "on top of the second block"
+          },
+          "primitive": "Place",
+          "reference_relation": "on top of",
+          "target": "the block",
+          "termination_contract": {
+            "end": "final relation, release, and stabilization established",
+            "excludes": [
+              "independent intermediate transport"
+            ],
+            "goal": "establish the final relation, release, and stabilize",
+            "start": "final-destination transport after stable control"
+          }
+        },
+        "schema_version": "11.0",
+        "step_id": "d154a0599be29a6e5c085777fe55b3e03f8e4e75a61910c12e8f06190daaf900"
+      },
+      "released_wam_condition": "Place the block on top of the first block with the left arm and place the block on top of the second block with the right arm.",
+      "source_interval": [
+        275,
+        354
+      ],
+      "type": "Place+Place"
+    }
+  ],
+  "source_episode": 0,
+  "sources": [
+    {
+      "path": "data/datasets/primitivewam_13/samples.jsonl",
+      "sha256": "15211a596108aa4f6c670837eddc2b8ef697f856725c3553e25234c34e6b56a7"
+    }
+  ]
+}

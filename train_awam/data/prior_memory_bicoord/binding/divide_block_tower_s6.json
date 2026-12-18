@@ -1,0 +1,1157 @@
+{
+  "records": [
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the upper-left block"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the upper-right block"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "primitive_id": "divide_block_tower/released/0",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the upper-left block",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the upper-left block"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 85,
+                "kind": "close",
+                "start": 72
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 85,
+                  "kind": "close",
+                  "start": 72
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "7c6f22fdc9cc4035bd4e009ad9b3a7da60dae24b02928140dac5ba3ed6032cda"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 72,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__divide_block_tower__clean__48::visual-cycle:left:0",
+            "pixel_xy": [
+              132.19,
+              24.32
+            ],
+            "referring_expression": "the upper-left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the upper-right block",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the upper-right block"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 85,
+                "kind": "close",
+                "start": 72
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 85,
+                  "kind": "close",
+                  "start": 72
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "7c6f22fdc9cc4035bd4e009ad9b3a7da60dae24b02928140dac5ba3ed6032cda"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 72,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__divide_block_tower__clean__48::visual-cycle:right:0",
+            "pixel_xy": [
+              166.74,
+              45.83
+            ],
+            "referring_expression": "the upper-right block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__divide_block_tower__clean__48/native-stage-0",
+        "step_id": "5b5b2d224074bafe5ffc4f3d06c588986d280bc44931392ec2fa30f5722661cd"
+      },
+      "released_wam_condition": "Pick up the first block with the left arm, and pick up the second block with the right arm.",
+      "skill_id": "bicoord__divide_block_tower__clean__48/native-stage-0",
+      "skill_instruction": "Pick up the top two blocks.",
+      "skill_name": "acquire_objects",
+      "source_interval": [
+        0,
+        85
+      ],
+      "type": "grasp",
+      "v4_primitive": "Grasp"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the upper-left block"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the upper-right block"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "position_goal": "reach the placement position",
+      "primitive_id": "divide_block_tower/released/1",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the left outlined square",
+            "target": "the upper-left block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the left outlined square",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the upper-left block"
+          },
+          "destination": {
+            "category": "square",
+            "instance_id": "semantic-reference:left_outlined_square",
+            "referring_expression": "the left outlined square"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 85,
+                "kind": "close",
+                "start": 72
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 85,
+                  "kind": "close",
+                  "start": 72
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "7c6f22fdc9cc4035bd4e009ad9b3a7da60dae24b02928140dac5ba3ed6032cda"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 72,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__divide_block_tower__clean__48::visual-cycle:left:0",
+            "pixel_xy": [
+              132.19,
+              24.32
+            ],
+            "referring_expression": "the upper-left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the right outlined square",
+            "target": "the upper-right block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the right outlined square",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the upper-right block"
+          },
+          "destination": {
+            "category": "square",
+            "instance_id": "semantic-reference:right_outlined_square",
+            "referring_expression": "the right outlined square"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 85,
+                "kind": "close",
+                "start": 72
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 85,
+                  "kind": "close",
+                  "start": 72
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "7c6f22fdc9cc4035bd4e009ad9b3a7da60dae24b02928140dac5ba3ed6032cda"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 72,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__divide_block_tower__clean__48::visual-cycle:right:0",
+            "pixel_xy": [
+              166.74,
+              45.83
+            ],
+            "referring_expression": "the upper-right block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__divide_block_tower__clean__48/native-stage-1",
+        "step_id": "fc22778bcede1bef3cb16abc03f5df9c584a95a3634063252ddfe232e9604a01"
+      },
+      "released_wam_condition": "Place the block you are picking in the left sign with the left arm, and place the block you are picking in the right sign with the right arm.",
+      "skill_id": "bicoord__divide_block_tower__clean__48/native-stage-1",
+      "skill_instruction": "Place the top two blocks in the correct signs.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        86,
+        143
+      ],
+      "type": "move",
+      "v4_primitive": "Carry"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the upper-left block"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the upper-right block"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "placement_relation": "inside the left outlined square",
+      "primitive_id": "divide_block_tower/released/2",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "inside the left outlined square",
+            "reference": "the left outlined square",
+            "target": "the upper-left block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the left outlined square",
+            "effect_description": "inside the left outlined square",
+            "placement_relation": "inside the left outlined square",
+            "target": "the upper-left block"
+          },
+          "destination": {
+            "category": "square",
+            "instance_id": "semantic-reference:left_outlined_square",
+            "referring_expression": "the left outlined square"
+          },
+          "effect_description": "inside the left outlined square",
+          "placement_relation": "inside the left outlined square",
+          "primitive": "Place",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 85,
+                "kind": "close",
+                "start": 72
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 85,
+                  "kind": "close",
+                  "start": 72
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "7c6f22fdc9cc4035bd4e009ad9b3a7da60dae24b02928140dac5ba3ed6032cda"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 72,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__divide_block_tower__clean__48::visual-cycle:left:0",
+            "pixel_xy": [
+              132.19,
+              24.32
+            ],
+            "referring_expression": "the upper-left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "inside the right outlined square",
+            "reference": "the right outlined square",
+            "target": "the upper-right block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the right outlined square",
+            "effect_description": "inside the right outlined square",
+            "placement_relation": "inside the right outlined square",
+            "target": "the upper-right block"
+          },
+          "destination": {
+            "category": "square",
+            "instance_id": "semantic-reference:right_outlined_square",
+            "referring_expression": "the right outlined square"
+          },
+          "effect_description": "inside the right outlined square",
+          "placement_relation": "inside the right outlined square",
+          "primitive": "Place",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 85,
+                "kind": "close",
+                "start": 72
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 85,
+                  "kind": "close",
+                  "start": 72
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "7c6f22fdc9cc4035bd4e009ad9b3a7da60dae24b02928140dac5ba3ed6032cda"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 72,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__divide_block_tower__clean__48::visual-cycle:right:0",
+            "pixel_xy": [
+              166.74,
+              45.83
+            ],
+            "referring_expression": "the upper-right block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__divide_block_tower__clean__48/native-stage-1",
+        "step_id": "1876e0d18ca3e56563239d9399b2e67baf457a11e2bd5777ad1173164de3d33e"
+      },
+      "released_wam_condition": "Place the block you are picking in the left sign with the left arm, and place the block you are picking in the right sign with the right arm.",
+      "skill_id": "bicoord__divide_block_tower__clean__48/native-stage-1",
+      "skill_instruction": "Place the top two blocks in the correct signs.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        144,
+        161
+      ],
+      "type": "place",
+      "v4_primitive": "Place"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:1",
+          "referring_expression": "the lower-left block"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:1",
+          "referring_expression": "the lower-right block"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "primitive_id": "divide_block_tower/released/3",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the lower-left block",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the lower-left block"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 263,
+                "kind": "close",
+                "start": 250
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 263,
+                  "kind": "close",
+                  "start": 250
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "7c6f22fdc9cc4035bd4e009ad9b3a7da60dae24b02928140dac5ba3ed6032cda"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 250,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__divide_block_tower__clean__48::visual-cycle:left:1",
+            "pixel_xy": [
+              135.42,
+              60.28
+            ],
+            "referring_expression": "the lower-left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the lower-right block",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the lower-right block"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 263,
+                "kind": "close",
+                "start": 250
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 263,
+                  "kind": "close",
+                  "start": 250
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "7c6f22fdc9cc4035bd4e009ad9b3a7da60dae24b02928140dac5ba3ed6032cda"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 250,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__divide_block_tower__clean__48::visual-cycle:right:1",
+            "pixel_xy": [
+              166.29,
+              78.07
+            ],
+            "referring_expression": "the lower-right block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__divide_block_tower__clean__48/native-stage-2",
+        "step_id": "6d3c787a52acbfd6264c0cca45d0e275914e4e07fb2da316b654da6c16f4e6d7"
+      },
+      "released_wam_condition": "Pick up the third block with the left arm, and pick up the fourth block with the right arm.",
+      "skill_id": "bicoord__divide_block_tower__clean__48/native-stage-2",
+      "skill_instruction": "Pick up the remained two blocks.",
+      "skill_name": "acquire_objects",
+      "source_interval": [
+        162,
+        263
+      ],
+      "type": "grasp",
+      "v4_primitive": "Grasp"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:1",
+          "referring_expression": "the lower-left block"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:1",
+          "referring_expression": "the lower-right block"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "position_goal": "reach the placement position",
+      "primitive_id": "divide_block_tower/released/4",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the first block",
+            "target": "the lower-left block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the first block",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the lower-left block"
+          },
+          "destination": {
+            "category": "block",
+            "instance_id": "semantic-reference:first_block",
+            "referring_expression": "the first block"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 263,
+                "kind": "close",
+                "start": 250
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 263,
+                  "kind": "close",
+                  "start": 250
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "7c6f22fdc9cc4035bd4e009ad9b3a7da60dae24b02928140dac5ba3ed6032cda"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 250,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__divide_block_tower__clean__48::visual-cycle:left:1",
+            "pixel_xy": [
+              135.42,
+              60.28
+            ],
+            "referring_expression": "the lower-left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the second block",
+            "target": "the lower-right block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the second block",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the lower-right block"
+          },
+          "destination": {
+            "category": "block",
+            "instance_id": "semantic-reference:second_block",
+            "referring_expression": "the second block"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 263,
+                "kind": "close",
+                "start": 250
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 263,
+                  "kind": "close",
+                  "start": 250
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "7c6f22fdc9cc4035bd4e009ad9b3a7da60dae24b02928140dac5ba3ed6032cda"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 250,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__divide_block_tower__clean__48::visual-cycle:right:1",
+            "pixel_xy": [
+              166.29,
+              78.07
+            ],
+            "referring_expression": "the lower-right block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__divide_block_tower__clean__48/native-stage-3",
+        "step_id": "6be1cdb6e94d187fd0679c0f6bf69dfe69070d902bd3485c8fc1dbc51485285b"
+      },
+      "released_wam_condition": "Place the block you are picking on the block in the left sign with the left arm, and place the block you are picking on the block in the right sign with the right arm.",
+      "skill_id": "bicoord__divide_block_tower__clean__48/native-stage-3",
+      "skill_instruction": "Place the remained two blocks on the corresponding blocks.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        264,
+        327
+      ],
+      "type": "move",
+      "v4_primitive": "Carry"
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "divide_block_tower/released/mixed/5",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the first block",
+            "target": "the lower-left block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the first block",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the lower-left block"
+          },
+          "destination": {
+            "category": "block",
+            "instance_id": "semantic-reference:first_block",
+            "referring_expression": "the first block"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 263,
+                "kind": "close",
+                "start": 250
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 263,
+                  "kind": "close",
+                  "start": 250
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "7c6f22fdc9cc4035bd4e009ad9b3a7da60dae24b02928140dac5ba3ed6032cda"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 250,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__divide_block_tower__clean__48::visual-cycle:left:1",
+            "pixel_xy": [
+              135.42,
+              60.28
+            ],
+            "referring_expression": "the lower-left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "on top of the second block",
+            "reference": "the second block",
+            "target": "the lower-right block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the second block",
+            "effect_description": "on top of the second block",
+            "placement_relation": "on top of the second block",
+            "target": "the lower-right block"
+          },
+          "destination": {
+            "category": "block",
+            "instance_id": "semantic-reference:second_block",
+            "referring_expression": "the second block"
+          },
+          "effect_description": "on top of the second block",
+          "placement_relation": "on top of the second block",
+          "primitive": "Place",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 263,
+                "kind": "close",
+                "start": 250
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 263,
+                  "kind": "close",
+                  "start": 250
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "7c6f22fdc9cc4035bd4e009ad9b3a7da60dae24b02928140dac5ba3ed6032cda"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 250,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__divide_block_tower__clean__48::visual-cycle:right:1",
+            "pixel_xy": [
+              166.29,
+              78.07
+            ],
+            "referring_expression": "the lower-right block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__divide_block_tower__clean__48/native-stage-3",
+        "step_id": "50d267e449a8da687b21c78dcc4d97686378de6b64d2f2137512babd7cf57049"
+      },
+      "released_wam_condition": "Place the block you are picking on the block in the left sign with the left arm, and place the block you are picking on the block in the right sign with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__divide_block_tower__clean__48/native-stage-3",
+      "skill_instruction": "Place the remained two blocks on the corresponding blocks.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        328,
+        329
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Carry",
+        "Place"
+      ]
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:1",
+          "referring_expression": "the lower-left block"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:1",
+          "referring_expression": "the lower-right block"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "placement_relation": "on top of the first block",
+      "primitive_id": "divide_block_tower/released/6",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "on top of the first block",
+            "reference": "the first block",
+            "target": "the lower-left block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the first block",
+            "effect_description": "on top of the first block",
+            "placement_relation": "on top of the first block",
+            "target": "the lower-left block"
+          },
+          "destination": {
+            "category": "block",
+            "instance_id": "semantic-reference:first_block",
+            "referring_expression": "the first block"
+          },
+          "effect_description": "on top of the first block",
+          "placement_relation": "on top of the first block",
+          "primitive": "Place",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 263,
+                "kind": "close",
+                "start": 250
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 263,
+                  "kind": "close",
+                  "start": 250
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "7c6f22fdc9cc4035bd4e009ad9b3a7da60dae24b02928140dac5ba3ed6032cda"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 250,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__divide_block_tower__clean__48::visual-cycle:left:1",
+            "pixel_xy": [
+              135.42,
+              60.28
+            ],
+            "referring_expression": "the lower-left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "on top of the second block",
+            "reference": "the second block",
+            "target": "the lower-right block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the second block",
+            "effect_description": "on top of the second block",
+            "placement_relation": "on top of the second block",
+            "target": "the lower-right block"
+          },
+          "destination": {
+            "category": "block",
+            "instance_id": "semantic-reference:second_block",
+            "referring_expression": "the second block"
+          },
+          "effect_description": "on top of the second block",
+          "placement_relation": "on top of the second block",
+          "primitive": "Place",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 263,
+                "kind": "close",
+                "start": 250
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 263,
+                  "kind": "close",
+                  "start": 250
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "7c6f22fdc9cc4035bd4e009ad9b3a7da60dae24b02928140dac5ba3ed6032cda"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 250,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__divide_block_tower__clean__48::visual-cycle:right:1",
+            "pixel_xy": [
+              166.29,
+              78.07
+            ],
+            "referring_expression": "the lower-right block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__divide_block_tower__clean__48/native-stage-3",
+        "step_id": "5cda482f9ceb5a8104322e35977655911714acb1d0964ddb7f65c58bb7a929d3"
+      },
+      "released_wam_condition": "Place the block you are picking on the block in the left sign with the left arm, and place the block you are picking on the block in the right sign with the right arm.",
+      "skill_id": "bicoord__divide_block_tower__clean__48/native-stage-3",
+      "skill_instruction": "Place the remained two blocks on the corresponding blocks.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        330,
+        352
+      ],
+      "type": "place",
+      "v4_primitive": "Place"
+    }
+  ],
+  "object_registry": [
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 85,
+          "kind": "close",
+          "start": 72
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 85,
+            "kind": "close",
+            "start": 72
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "7c6f22fdc9cc4035bd4e009ad9b3a7da60dae24b02928140dac5ba3ed6032cda"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 72,
+      "instance_id": "visual-cycle:left:0",
+      "instance_uid": "bicoord__divide_block_tower__clean__48::visual-cycle:left:0",
+      "pixel_xy": [
+        132.19,
+        24.32
+      ],
+      "referring_expression": "the upper-left block",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 85,
+          "kind": "close",
+          "start": 72
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 85,
+            "kind": "close",
+            "start": 72
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "7c6f22fdc9cc4035bd4e009ad9b3a7da60dae24b02928140dac5ba3ed6032cda"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 72,
+      "instance_id": "visual-cycle:right:0",
+      "instance_uid": "bicoord__divide_block_tower__clean__48::visual-cycle:right:0",
+      "pixel_xy": [
+        166.74,
+        45.83
+      ],
+      "referring_expression": "the upper-right block",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "category": "square",
+      "instance_id": "semantic-reference:left_outlined_square",
+      "referring_expression": "the left outlined square"
+    },
+    {
+      "category": "square",
+      "instance_id": "semantic-reference:right_outlined_square",
+      "referring_expression": "the right outlined square"
+    },
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 263,
+          "kind": "close",
+          "start": 250
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 263,
+            "kind": "close",
+            "start": 250
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "7c6f22fdc9cc4035bd4e009ad9b3a7da60dae24b02928140dac5ba3ed6032cda"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 250,
+      "instance_id": "visual-cycle:left:1",
+      "instance_uid": "bicoord__divide_block_tower__clean__48::visual-cycle:left:1",
+      "pixel_xy": [
+        135.42,
+        60.28
+      ],
+      "referring_expression": "the lower-left block",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 263,
+          "kind": "close",
+          "start": 250
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 263,
+            "kind": "close",
+            "start": 250
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "7c6f22fdc9cc4035bd4e009ad9b3a7da60dae24b02928140dac5ba3ed6032cda"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 250,
+      "instance_id": "visual-cycle:right:1",
+      "instance_uid": "bicoord__divide_block_tower__clean__48::visual-cycle:right:1",
+      "pixel_xy": [
+        166.29,
+        78.07
+      ],
+      "referring_expression": "the lower-right block",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "category": "block",
+      "instance_id": "semantic-reference:first_block",
+      "referring_expression": "the first block"
+    },
+    {
+      "category": "block",
+      "instance_id": "semantic-reference:second_block",
+      "referring_expression": "the second block"
+    }
+  ],
+  "source_episode": "data/datasets/bicoord_source/divide_block_tower/demo_clean/data/episode48.hdf5",
+  "instruction": "Pick up the top two blocks Then Place the top two blocks in the correct signs Then Pick up the remained two blocks Then Place the remained two blocks on the corresponding blocks.",
+  "actor_attributes": {},
+  "sources": [
+    {
+      "path": "data/datasets/bicoord_source/divide_block_tower/demo_clean/data/episode48.hdf5",
+      "sha256": "7c6f22fdc9cc4035bd4e009ad9b3a7da60dae24b02928140dac5ba3ed6032cda"
+    }
+  ]
+}

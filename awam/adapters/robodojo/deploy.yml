@@ -1,0 +1,30 @@
+policy_name: AWAM
+protocol: ws
+host: localhost
+port: 18750
+bench_name: RoboDojo
+task_name: arrange_largest_number
+env_cfg_type: arx_x5
+action_type: joint
+eval_batch: false
+request_timeout_s: 900
+wam_checkpoint: ckpts/primitive9_balance_ab_20261120/last.pt
+normalization: train_wam/configs/data/normalization_robodojo.json
+wan_model_base: ckpts
+deployment_config: train_awam/configs/robodojo/deployment.json
+wam_device: cuda:0
+policy_seed: 42
+inference_steps: 10
+record_physical_head: false
+stage2_checkpoint: null
+physical_review_enabled: false
+physical_review:
+  max_failure: 0.4
+  max_collision: 0.1
+  min_confidence: 0.5
+max_physical_decisions: 200
+online_memory_root: null
+memory_learning_turns: 16
+planner_config: api.yaml
+planner_memory: train_awam/data/prior_memory_robodojo
+output_dir: outputs/robodojo_official/policy

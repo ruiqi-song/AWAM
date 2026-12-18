@@ -1,0 +1,493 @@
+{
+  "task": "make_kong",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Wait for the opponent to discard a tile, then declare a kong with the matching tiles.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__make_kong__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "2744e57267e50b2988441d686fc875f0ceb32c75953b969a9820d7f127f0af7d",
+  "skills": [
+    {
+      "skill_name": "observe",
+      "start_frame": 0,
+      "end_frame": 58,
+      "arguments": {},
+      "instruction": "Observe."
+    },
+    {
+      "skill_name": "push_objects",
+      "start_frame": 59,
+      "end_frame": 214,
+      "arguments": {
+        "destination": "over so they lie flat",
+        "objects": "the 3 matched tiles"
+      },
+      "instruction": "Push the 3 matched tiles over so they lie flat."
+    },
+    {
+      "skill_name": "place_objects",
+      "start_frame": 215,
+      "end_frame": 381,
+      "arguments": {
+        "constraint": "upright beside the existing mahjong tiles",
+        "destination": "on the rightmost side",
+        "objects": "one mahjong tile from the stack"
+      },
+      "instruction": "Place one mahjong tile from the stack on the rightmost side upright beside the existing mahjong tiles."
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "make_kong",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        59,
+        95
+      ],
+      "source_segments": {
+        "left": [
+          59,
+          95
+        ],
+        "right": [
+          59,
+          155
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Push",
+          "start_frame": 59,
+          "end_frame": 95,
+          "arguments": {
+            "push_goal": "over so it lies flat",
+            "target": "the first matched tile",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 59,
+          "end_frame": 155,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Push",
+          "object": "the first matched tile",
+          "reference": "over so it lies flat"
+        }
+      },
+      "instruction": "Push the first matched tile over with the left arm so that it lies flat.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Push",
+          "object": "the first matched tile",
+          "reference": "over so it lies flat"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__make_kong__arx_x5__0.annotation.json",
+      "annotation_sha256": "2744e57267e50b2988441d686fc875f0ceb32c75953b969a9820d7f127f0af7d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__make_kong__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "2744e57267e50b2988441d686fc875f0ceb32c75953b969a9820d7f127f0af7d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Push",
+          "object": "the first matched tile",
+          "reference": "over so it lies flat"
+        }
+      }
+    },
+    {
+      "task": "make_kong",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        96,
+        155
+      ],
+      "source_segments": {
+        "left": [
+          96,
+          155
+        ],
+        "right": [
+          59,
+          155
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Push",
+          "start_frame": 96,
+          "end_frame": 155,
+          "arguments": {
+            "push_goal": "over so it lies flat",
+            "target": "the second matched tile",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 59,
+          "end_frame": 155,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Push",
+          "object": "the second matched tile",
+          "reference": "over so it lies flat"
+        }
+      },
+      "instruction": "Push the second matched tile over with the left arm so that it lies flat.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Push",
+          "object": "the second matched tile",
+          "reference": "over so it lies flat"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__make_kong__arx_x5__0.annotation.json",
+      "annotation_sha256": "2744e57267e50b2988441d686fc875f0ceb32c75953b969a9820d7f127f0af7d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__make_kong__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "2744e57267e50b2988441d686fc875f0ceb32c75953b969a9820d7f127f0af7d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Push",
+          "object": "the second matched tile",
+          "reference": "over so it lies flat"
+        }
+      }
+    },
+    {
+      "task": "make_kong",
+      "episode": 0,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        156,
+        214
+      ],
+      "source_segments": {
+        "left": [
+          156,
+          214
+        ],
+        "right": [
+          156,
+          214
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 156,
+          "end_frame": 214,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Push",
+          "start_frame": 156,
+          "end_frame": 214,
+          "arguments": {
+            "push_goal": "over so it lies flat",
+            "target": "the third matched tile",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Push",
+          "object": "the third matched tile",
+          "reference": "over so it lies flat"
+        }
+      },
+      "instruction": "Push the third matched tile over with the right arm so that it lies flat.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Push",
+          "object": "the third matched tile",
+          "reference": "over so it lies flat"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__make_kong__arx_x5__0.annotation.json",
+      "annotation_sha256": "2744e57267e50b2988441d686fc875f0ceb32c75953b969a9820d7f127f0af7d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__make_kong__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "2744e57267e50b2988441d686fc875f0ceb32c75953b969a9820d7f127f0af7d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Push",
+          "object": "the third matched tile",
+          "reference": "over so it lies flat"
+        }
+      }
+    },
+    {
+      "task": "make_kong",
+      "episode": 0,
+      "split": "train",
+      "card": 5,
+      "interval": [
+        215,
+        244
+      ],
+      "source_segments": {
+        "left": [
+          215,
+          244
+        ],
+        "right": [
+          215,
+          244
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 215,
+          "end_frame": 244,
+          "arguments": {
+            "target": "a mahjong tile on the stack",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 215,
+          "end_frame": 244,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a mahjong tile on the stack"
+        }
+      },
+      "instruction": "Grasp a mahjong tile on the stack with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a mahjong tile on the stack"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__make_kong__arx_x5__0.annotation.json",
+      "annotation_sha256": "2744e57267e50b2988441d686fc875f0ceb32c75953b969a9820d7f127f0af7d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__make_kong__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "2744e57267e50b2988441d686fc875f0ceb32c75953b969a9820d7f127f0af7d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "a mahjong tile on the stack"
+        }
+      }
+    },
+    {
+      "task": "make_kong",
+      "episode": 0,
+      "split": "train",
+      "card": 6,
+      "interval": [
+        245,
+        331
+      ],
+      "source_segments": {
+        "left": [
+          245,
+          331
+        ],
+        "right": [
+          245,
+          331
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Handover",
+          "start_frame": 245,
+          "end_frame": 331,
+          "arguments": {
+            "target": "the mahjong tile",
+            "giver_arm": "left",
+            "receiver_arm": "right",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Handover",
+          "start_frame": 245,
+          "end_frame": 331,
+          "arguments": {
+            "target": "the mahjong tile",
+            "giver_arm": "left",
+            "receiver_arm": "right",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the mahjong tile",
+          "giver_arm": "left",
+          "receiver_arm": "right"
+        }
+      },
+      "instruction": "Pass the mahjong tile from the left arm to the right arm, releasing it only after the receiving arm holds it.",
+      "mode": "handover",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the mahjong tile",
+          "giver_arm": "left",
+          "receiver_arm": "right"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__make_kong__arx_x5__0.annotation.json",
+      "annotation_sha256": "2744e57267e50b2988441d686fc875f0ceb32c75953b969a9820d7f127f0af7d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__make_kong__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "2744e57267e50b2988441d686fc875f0ceb32c75953b969a9820d7f127f0af7d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "dual_arm": {
+          "primitive": "Handover",
+          "object": "the mahjong tile",
+          "giver_arm": "left",
+          "receiver_arm": "right"
+        }
+      }
+    },
+    {
+      "task": "make_kong",
+      "episode": 0,
+      "split": "train",
+      "card": 7,
+      "interval": [
+        332,
+        381
+      ],
+      "source_segments": {
+        "left": [
+          332,
+          381
+        ],
+        "right": [
+          332,
+          381
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 332,
+          "end_frame": 381,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 332,
+          "end_frame": 381,
+          "arguments": {
+            "placement_relation": "on the rightmost side",
+            "target": "the mahjong tile",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the mahjong tile",
+          "reference": "on the rightmost side"
+        }
+      },
+      "instruction": "Precisely place the mahjong tile on the rightmost side with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the mahjong tile",
+          "reference": "on the rightmost side"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__make_kong__arx_x5__0.annotation.json",
+      "annotation_sha256": "2744e57267e50b2988441d686fc875f0ceb32c75953b969a9820d7f127f0af7d",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__make_kong__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "2744e57267e50b2988441d686fc875f0ceb32c75953b969a9820d7f127f0af7d",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the mahjong tile",
+          "reference": "on the rightmost side"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "a mahjong tile on the stack",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "the first matched tile",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_2",
+      "referring_expression": "the mahjong tile",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_3",
+      "referring_expression": "the second matched tile",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_4",
+      "referring_expression": "the third matched tile",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

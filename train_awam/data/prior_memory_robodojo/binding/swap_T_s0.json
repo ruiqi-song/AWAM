@@ -1,0 +1,582 @@
+{
+  "task": "swap_T",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Pick up the two T-shaped blocks, swap their positions, and place them back with the correct orientations.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__swap_T__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "bef47895fc72033a061499b63913cc1e62ec0077cfe0ca3b9763e4783019ae24",
+  "skills": [
+    {
+      "skill_name": "place_objects",
+      "start_frame": 0,
+      "end_frame": 238,
+      "arguments": {
+        "constraint": "precisely",
+        "destination": "in each other's original positions(exchanged)",
+        "objects": "the red T-shaped block and the blue T-shaped block"
+      },
+      "instruction": "Place the red T-shaped block and the blue T-shaped block in each other's original positions(exchanged) precisely."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 239,
+      "end_frame": 271,
+      "arguments": {},
+      "instruction": ""
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "swap_T",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        37
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          37
+        ],
+        "right": [
+          0,
+          63
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 37,
+          "arguments": {
+            "target": "the red T-shaped block",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 63,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the red T-shaped block"
+        }
+      },
+      "instruction": "Grasp the red T-shaped block with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the red T-shaped block"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__swap_T__arx_x5__0.annotation.json",
+      "annotation_sha256": "bef47895fc72033a061499b63913cc1e62ec0077cfe0ca3b9763e4783019ae24",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__swap_T__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "bef47895fc72033a061499b63913cc1e62ec0077cfe0ca3b9763e4783019ae24",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the red T-shaped block"
+        }
+      }
+    },
+    {
+      "task": "swap_T",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        38,
+        63
+      ],
+      "source_segments": {
+        "left": [
+          38,
+          63
+        ],
+        "right": [
+          0,
+          63
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Carry",
+          "start_frame": 38,
+          "end_frame": 63,
+          "arguments": {
+            "destination": "clear of the original position",
+            "target": "the red T-shaped block",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 63,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Carry",
+          "object": "the red T-shaped block",
+          "reference": "clear of the original position"
+        }
+      },
+      "instruction": "Move the red T-shaped block clear of the original position with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Carry",
+          "object": "the red T-shaped block",
+          "reference": "clear of the original position"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__swap_T__arx_x5__0.annotation.json",
+      "annotation_sha256": "bef47895fc72033a061499b63913cc1e62ec0077cfe0ca3b9763e4783019ae24",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__swap_T__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "bef47895fc72033a061499b63913cc1e62ec0077cfe0ca3b9763e4783019ae24",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Carry",
+          "object": "the red T-shaped block",
+          "reference": "clear of the original position"
+        }
+      }
+    },
+    {
+      "task": "swap_T",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        64,
+        100
+      ],
+      "source_segments": {
+        "left": [
+          64,
+          125
+        ],
+        "right": [
+          64,
+          100
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Hold",
+          "start_frame": 64,
+          "end_frame": 125,
+          "arguments": {
+            "hold_relation": "keep it clear off the table",
+            "target": "the red T-shaped block",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 64,
+          "end_frame": 100,
+          "arguments": {
+            "target": "the blue T-shaped block",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Hold",
+          "object": "the red T-shaped block",
+          "reference": "keep it clear off the table"
+        },
+        "right": {
+          "primitive": "Grasp",
+          "object": "the blue T-shaped block"
+        }
+      },
+      "instruction": "Hold the red T-shaped block keep it clear off the table with the left arm, and grasp the blue T-shaped block with the right arm.",
+      "mode": "parallel_roles",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Hold",
+          "object": "the red T-shaped block",
+          "reference": "keep it clear off the table"
+        },
+        "right": {
+          "primitive": "Grasp",
+          "object": "the blue T-shaped block"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__swap_T__arx_x5__0.annotation.json",
+      "annotation_sha256": "bef47895fc72033a061499b63913cc1e62ec0077cfe0ca3b9763e4783019ae24",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__swap_T__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "bef47895fc72033a061499b63913cc1e62ec0077cfe0ca3b9763e4783019ae24",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Hold",
+          "object": "the red T-shaped block",
+          "reference": "keep it clear off the table"
+        },
+        "right": {
+          "primitive": "Grasp",
+          "object": "the blue T-shaped block"
+        }
+      }
+    },
+    {
+      "task": "swap_T",
+      "episode": 0,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        101,
+        125
+      ],
+      "source_segments": {
+        "left": [
+          64,
+          125
+        ],
+        "right": [
+          101,
+          125
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Hold",
+          "start_frame": 64,
+          "end_frame": 125,
+          "arguments": {
+            "hold_relation": "keep it clear off the table",
+            "target": "the red T-shaped block",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Carry",
+          "start_frame": 101,
+          "end_frame": 125,
+          "arguments": {
+            "destination": "clear of the original position",
+            "target": "the blue T-shaped block",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Hold",
+          "object": "the red T-shaped block",
+          "reference": "keep it clear off the table"
+        },
+        "right": {
+          "primitive": "Carry",
+          "object": "the blue T-shaped block",
+          "reference": "clear of the original position"
+        }
+      },
+      "instruction": "Hold the red T-shaped block keep it clear off the table with the left arm, and move the blue T-shaped block clear of the original position with the right arm.",
+      "mode": "parallel_roles",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Hold",
+          "object": "the red T-shaped block",
+          "reference": "keep it clear off the table"
+        },
+        "right": {
+          "primitive": "Carry",
+          "object": "the blue T-shaped block",
+          "reference": "clear of the original position"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__swap_T__arx_x5__0.annotation.json",
+      "annotation_sha256": "bef47895fc72033a061499b63913cc1e62ec0077cfe0ca3b9763e4783019ae24",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__swap_T__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "bef47895fc72033a061499b63913cc1e62ec0077cfe0ca3b9763e4783019ae24",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Hold",
+          "object": "the red T-shaped block",
+          "reference": "keep it clear off the table"
+        },
+        "right": {
+          "primitive": "Carry",
+          "object": "the blue T-shaped block",
+          "reference": "clear of the original position"
+        }
+      }
+    },
+    {
+      "task": "swap_T",
+      "episode": 0,
+      "split": "train",
+      "card": 5,
+      "interval": [
+        126,
+        164
+      ],
+      "source_segments": {
+        "left": [
+          126,
+          164
+        ],
+        "right": [
+          126,
+          200
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 126,
+          "end_frame": 164,
+          "arguments": {
+            "placement_relation": "in the blue T-shaped block's original position",
+            "target": "the red T-shaped block",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Hold",
+          "start_frame": 126,
+          "end_frame": 200,
+          "arguments": {
+            "hold_relation": "keep it clear off the table",
+            "target": "the blue T-shaped block",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the red T-shaped block",
+          "reference": "in the blue T-shaped block's original position"
+        },
+        "right": {
+          "primitive": "Hold",
+          "object": "the blue T-shaped block",
+          "reference": "keep it clear off the table"
+        }
+      },
+      "instruction": "Precisely place the red T-shaped block in the blue T-shaped block's original position with the left arm, and hold the blue T-shaped block keep it clear off the table with the right arm.",
+      "mode": "parallel_roles",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the red T-shaped block",
+          "reference": "in the blue T-shaped block's original position"
+        },
+        "right": {
+          "primitive": "Hold",
+          "object": "the blue T-shaped block",
+          "reference": "keep it clear off the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__swap_T__arx_x5__0.annotation.json",
+      "annotation_sha256": "bef47895fc72033a061499b63913cc1e62ec0077cfe0ca3b9763e4783019ae24",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__swap_T__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "bef47895fc72033a061499b63913cc1e62ec0077cfe0ca3b9763e4783019ae24",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the red T-shaped block",
+          "reference": "in the blue T-shaped block's original position"
+        },
+        "right": {
+          "primitive": "Hold",
+          "object": "the blue T-shaped block",
+          "reference": "keep it clear off the table"
+        }
+      }
+    },
+    {
+      "task": "swap_T",
+      "episode": 0,
+      "split": "train",
+      "card": 6,
+      "interval": [
+        165,
+        200
+      ],
+      "source_segments": {
+        "left": [
+          165,
+          200
+        ],
+        "right": [
+          126,
+          200
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 165,
+          "end_frame": 200,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Hold",
+          "start_frame": 126,
+          "end_frame": 200,
+          "arguments": {
+            "hold_relation": "keep it clear off the table",
+            "target": "the blue T-shaped block",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Hold",
+          "object": "the blue T-shaped block",
+          "reference": "keep it clear off the table"
+        }
+      },
+      "instruction": "Hold the blue T-shaped block keep it clear off the table with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Hold",
+          "object": "the blue T-shaped block",
+          "reference": "keep it clear off the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__swap_T__arx_x5__0.annotation.json",
+      "annotation_sha256": "bef47895fc72033a061499b63913cc1e62ec0077cfe0ca3b9763e4783019ae24",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__swap_T__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "bef47895fc72033a061499b63913cc1e62ec0077cfe0ca3b9763e4783019ae24",
+      "executable_capability": false,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Hold",
+          "object": "the blue T-shaped block",
+          "reference": "keep it clear off the table"
+        }
+      },
+      "capability_support_status": "UNSUPPORTED_INSUFFICIENT_EXPERT_EPISODES"
+    },
+    {
+      "task": "swap_T",
+      "episode": 0,
+      "split": "train",
+      "card": 7,
+      "interval": [
+        201,
+        238
+      ],
+      "source_segments": {
+        "left": [
+          201,
+          271
+        ],
+        "right": [
+          201,
+          238
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 201,
+          "end_frame": 271,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 201,
+          "end_frame": 238,
+          "arguments": {
+            "placement_relation": "in the red T-shaped block's original position",
+            "target": "the blue T-shaped block",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the blue T-shaped block",
+          "reference": "in the red T-shaped block's original position"
+        }
+      },
+      "instruction": "Precisely place the blue T-shaped block in the red T-shaped block's original position with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the blue T-shaped block",
+          "reference": "in the red T-shaped block's original position"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__swap_T__arx_x5__0.annotation.json",
+      "annotation_sha256": "bef47895fc72033a061499b63913cc1e62ec0077cfe0ca3b9763e4783019ae24",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__swap_T__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "bef47895fc72033a061499b63913cc1e62ec0077cfe0ca3b9763e4783019ae24",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the blue T-shaped block",
+          "reference": "in the red T-shaped block's original position"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": false,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "the blue T-shaped block",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "the red T-shaped block",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

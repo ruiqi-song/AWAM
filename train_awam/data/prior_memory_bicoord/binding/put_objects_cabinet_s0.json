@@ -1,0 +1,516 @@
+{
+  "records": [
+    {
+      "type": "Grasp+Grasp",
+      "primitive_id": "put_objects_cabinet/v12/0",
+      "arguments": {
+        "left_object": {
+          "instance_id": "semantic-role:e158b7d507b6394d2d4a",
+          "referring_expression": "the first object",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "right_object": {
+          "instance_id": "semantic-role:44bd21b53c16c6acf5c1",
+          "referring_expression": "the cabinet handle",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        }
+      },
+      "released_step": {
+        "dependency": "parallel",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "controller": "left",
+          "instruction_template": "grasp.pick_up/v1",
+          "primitive": "Grasp",
+          "target": "the first object",
+          "termination_contract": {
+            "end": "stable control established",
+            "excludes": [
+              "destination transport"
+            ],
+            "goal": "establish stable control",
+            "start": "goal-directed acquisition approach"
+          }
+        },
+        "local_execution_goal": "Pick up the first object with the left arm and pick up the cabinet handle with the right arm.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "controller": "right",
+          "instruction_template": "grasp.pick_up/v1",
+          "primitive": "Grasp",
+          "target": "the cabinet handle",
+          "termination_contract": {
+            "end": "stable control established",
+            "excludes": [
+              "destination transport"
+            ],
+            "goal": "establish stable control",
+            "start": "goal-directed acquisition approach"
+          }
+        },
+        "schema_version": "12.0",
+        "step_id": "fc7353986bd0a06d367ec10887385d6190fd6694fb79b48ad8a7c9402eec4c8f"
+      },
+      "released_wam_condition": "Pick up the first object with the left arm and pick up the cabinet handle with the right arm.",
+      "source_interval": [
+        0,
+        73
+      ],
+      "binding_provider": "v12_train_semantic_roles_not_privileged_physics"
+    },
+    {
+      "type": "Place+Pull",
+      "primitive_id": "put_objects_cabinet/v12/1",
+      "arguments": {
+        "left_object": {
+          "instance_id": "semantic-role:e158b7d507b6394d2d4a",
+          "referring_expression": "the first object",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "left_reference": {
+          "instance_id": "semantic-role:4f08f2fb307648e97a82",
+          "referring_expression": "the cabinet",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "right_object": {
+          "instance_id": "semantic-role:44bd21b53c16c6acf5c1",
+          "referring_expression": "the cabinet handle",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        }
+      },
+      "released_step": {
+        "dependency": "parallel",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "destination": "the cabinet",
+          "instruction_template": "place.target_relation/v2",
+          "placement_relation": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "instance_uid": "bicoord__put_objects_cabinet__clean__0/relation/into_the_cabinet",
+            "referring_expression": "into the cabinet"
+          },
+          "primitive": "Place",
+          "reference_relation": "into",
+          "target": "the first object",
+          "termination_contract": {
+            "end": "final relation, release, and stabilization established",
+            "excludes": [
+              "independent intermediate transport"
+            ],
+            "goal": "establish the final relation, release, and stabilize",
+            "start": "final-destination transport after stable control"
+          }
+        },
+        "local_execution_goal": "Place the first object into the cabinet with the left arm and pull the cabinet handle to open the cabinet with the right arm.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "effector": "right",
+          "instruction_template": "pull.directed_effect/v1",
+          "primitive": "Pull",
+          "pull_goal": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "referring_expression": "to open the cabinet"
+          },
+          "target": "the cabinet handle",
+          "termination_contract": {
+            "end": "the declared pull effect or open state is established",
+            "excludes": [
+              "target acquisition",
+              "generic arm motion"
+            ],
+            "goal": "produce the grounded directed opening effect on the target",
+            "start": "controlled effector begins the directed pulling interaction"
+          },
+          "tool": null
+        },
+        "schema_version": "12.0",
+        "step_id": "92b109b6af0f7dbf068373d8bc57aa9f0e28005cc22c61e466613787cca05679"
+      },
+      "released_wam_condition": "Place the first object into the cabinet with the left arm and pull the cabinet handle to open the cabinet with the right arm.",
+      "source_interval": [
+        74,
+        161
+      ],
+      "binding_provider": "v12_train_semantic_roles_not_privileged_physics"
+    },
+    {
+      "type": "Place+Hold",
+      "primitive_id": "put_objects_cabinet/v12/2",
+      "arguments": {
+        "left_object": {
+          "instance_id": "semantic-role:e158b7d507b6394d2d4a",
+          "referring_expression": "the first object",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "left_reference": {
+          "instance_id": "semantic-role:4f08f2fb307648e97a82",
+          "referring_expression": "the cabinet",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "right_object": {
+          "instance_id": "semantic-role:44bd21b53c16c6acf5c1",
+          "referring_expression": "the cabinet handle",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "right_reference": {
+          "instance_id": "semantic-role:5ffccaa4dbfdd963e69f",
+          "referring_expression": "keep still",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        }
+      },
+      "released_step": {
+        "dependency": "asymmetric",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "destination": "the cabinet",
+          "instruction_template": "place.target_relation/v2",
+          "placement_relation": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "instance_uid": "bicoord__put_objects_cabinet__clean__0/relation/into_the_cabinet",
+            "referring_expression": "into the cabinet"
+          },
+          "primitive": "Place",
+          "reference_relation": "into",
+          "target": "the first object",
+          "termination_contract": {
+            "end": "final relation, release, and stabilization established",
+            "excludes": [
+              "independent intermediate transport"
+            ],
+            "goal": "establish the final relation, release, and stabilize",
+            "start": "final-destination transport after stable control"
+          }
+        },
+        "local_execution_goal": "Place the first object into the cabinet with the left arm while you hold the cabinet handle with the right arm.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "hold_interval": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "referring_expression": "until completion of: Place all two objects into the cabinet"
+          },
+          "hold_relation": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "referring_expression": "keep still"
+          },
+          "instruction_template": "hold.target/v2",
+          "primitive": "Hold",
+          "target": "the cabinet handle",
+          "termination_contract": {
+            "end": "declared wait condition ends",
+            "excludes": [
+              "short internal pauses"
+            ],
+            "goal": "maintain an independently required relation",
+            "start": "required relation established"
+          }
+        },
+        "schema_version": "12.0",
+        "step_id": "5aecbe4ef4659b58df967fbaeb561835ed82a1d4935062ae3ec3020c28e46508"
+      },
+      "released_wam_condition": "Place the first object into the cabinet with the left arm while you hold the cabinet handle with the right arm.",
+      "source_interval": [
+        162,
+        241
+      ],
+      "binding_provider": "v12_train_semantic_roles_not_privileged_physics"
+    },
+    {
+      "type": "Grasp+Hold",
+      "primitive_id": "put_objects_cabinet/v12/3",
+      "arguments": {
+        "left_object": {
+          "instance_id": "semantic-role:f6d740b55c142008d48f",
+          "referring_expression": "the second object",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "right_object": {
+          "instance_id": "semantic-role:44bd21b53c16c6acf5c1",
+          "referring_expression": "the cabinet handle",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "right_reference": {
+          "instance_id": "semantic-role:5ffccaa4dbfdd963e69f",
+          "referring_expression": "keep still",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        }
+      },
+      "released_step": {
+        "dependency": "asymmetric",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "controller": "left",
+          "instruction_template": "grasp.pick_up/v1",
+          "primitive": "Grasp",
+          "target": "the second object",
+          "termination_contract": {
+            "end": "stable control established",
+            "excludes": [
+              "destination transport"
+            ],
+            "goal": "establish stable control",
+            "start": "goal-directed acquisition approach"
+          }
+        },
+        "local_execution_goal": "Pick up the second object with the left arm while you hold the cabinet handle with the right arm.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "hold_interval": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "referring_expression": "until completion of: Place all two objects into the cabinet"
+          },
+          "hold_relation": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "referring_expression": "keep still"
+          },
+          "instruction_template": "hold.target/v2",
+          "primitive": "Hold",
+          "target": "the cabinet handle",
+          "termination_contract": {
+            "end": "declared wait condition ends",
+            "excludes": [
+              "short internal pauses"
+            ],
+            "goal": "maintain an independently required relation",
+            "start": "required relation established"
+          }
+        },
+        "schema_version": "12.0",
+        "step_id": "80b847380ba0efa049adcee7220c4df974be0fdf90ca5215ccf6584c9a5d0d17"
+      },
+      "released_wam_condition": "Pick up the second object with the left arm while you hold the cabinet handle with the right arm.",
+      "source_interval": [
+        242,
+        316
+      ],
+      "binding_provider": "v12_train_semantic_roles_not_privileged_physics"
+    },
+    {
+      "type": "Place+Hold",
+      "primitive_id": "put_objects_cabinet/v12/4",
+      "arguments": {
+        "left_object": {
+          "instance_id": "semantic-role:f6d740b55c142008d48f",
+          "referring_expression": "the second object",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "left_reference": {
+          "instance_id": "semantic-role:4f08f2fb307648e97a82",
+          "referring_expression": "the cabinet",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "right_object": {
+          "instance_id": "semantic-role:44bd21b53c16c6acf5c1",
+          "referring_expression": "the cabinet handle",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "right_reference": {
+          "instance_id": "semantic-role:5ffccaa4dbfdd963e69f",
+          "referring_expression": "keep still",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        }
+      },
+      "released_step": {
+        "dependency": "asymmetric",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "destination": "the cabinet",
+          "instruction_template": "place.target_relation/v2",
+          "placement_relation": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "instance_uid": "bicoord__put_objects_cabinet__clean__0/relation/into_the_cabinet",
+            "referring_expression": "into the cabinet"
+          },
+          "primitive": "Place",
+          "reference_relation": "into",
+          "target": "the second object",
+          "termination_contract": {
+            "end": "final relation, release, and stabilization established",
+            "excludes": [
+              "independent intermediate transport"
+            ],
+            "goal": "establish the final relation, release, and stabilize",
+            "start": "final-destination transport after stable control"
+          }
+        },
+        "local_execution_goal": "Place the second object into the cabinet with the left arm while you hold the cabinet handle with the right arm.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "hold_interval": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "referring_expression": "until completion of: Place all two objects into the cabinet"
+          },
+          "hold_relation": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "referring_expression": "keep still"
+          },
+          "instruction_template": "hold.target/v2",
+          "primitive": "Hold",
+          "target": "the cabinet handle",
+          "termination_contract": {
+            "end": "declared wait condition ends",
+            "excludes": [
+              "short internal pauses"
+            ],
+            "goal": "maintain an independently required relation",
+            "start": "required relation established"
+          }
+        },
+        "schema_version": "12.0",
+        "step_id": "6b64fc0cde15b9163d9744a62da2ad29eaaa9994638fd95eff714e3358198ad2"
+      },
+      "released_wam_condition": "Place the second object into the cabinet with the left arm while you hold the cabinet handle with the right arm.",
+      "source_interval": [
+        317,
+        408
+      ],
+      "binding_provider": "v12_train_semantic_roles_not_privileged_physics"
+    },
+    {
+      "type": "Hold",
+      "primitive_id": "put_objects_cabinet/v12/5",
+      "arguments": {
+        "right_object": {
+          "instance_id": "semantic-role:44bd21b53c16c6acf5c1",
+          "referring_expression": "the cabinet handle",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "right_reference": {
+          "instance_id": "semantic-role:5ffccaa4dbfdd963e69f",
+          "referring_expression": "keep still",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        }
+      },
+      "released_step": {
+        "dependency": "none",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": null,
+        "local_execution_goal": "Hold the cabinet handle with the right arm.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "hold_interval": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "referring_expression": "until completion of: Place all two objects into the cabinet"
+          },
+          "hold_relation": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "referring_expression": "keep still"
+          },
+          "instruction_template": "hold.target/v2",
+          "primitive": "Hold",
+          "target": "the cabinet handle",
+          "termination_contract": {
+            "end": "declared wait condition ends",
+            "excludes": [
+              "short internal pauses"
+            ],
+            "goal": "maintain an independently required relation",
+            "start": "required relation established"
+          }
+        },
+        "schema_version": "12.0",
+        "step_id": "42e9b35feca758b539def5d26533f92dd6515881aecd7476c8a82e17b84e386d"
+      },
+      "released_wam_condition": "Hold the cabinet handle with the right arm.",
+      "source_interval": [
+        409,
+        434
+      ],
+      "binding_provider": "v12_train_semantic_roles_not_privileged_physics"
+    },
+    {
+      "type": "Push",
+      "primitive_id": "put_objects_cabinet/v12/6",
+      "arguments": {
+        "right_object": {
+          "instance_id": "semantic-role:44bd21b53c16c6acf5c1",
+          "referring_expression": "the cabinet handle",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        }
+      },
+      "released_step": {
+        "dependency": "none",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": null,
+        "local_execution_goal": "Push the cabinet handle to close the cabinet with the right arm.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "effector": "right",
+          "instruction_template": "push.directed_effect/v1",
+          "primitive": "Push",
+          "push_goal": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "referring_expression": "to close the cabinet"
+          },
+          "target": "the cabinet handle",
+          "termination_contract": {
+            "end": "the grounded push effect is established",
+            "excludes": [
+              "tool acquisition",
+              "generic tool motion"
+            ],
+            "goal": "produce the grounded directed effect on the target",
+            "start": "effector or controlled tool begins the directed interaction"
+          },
+          "tool": null
+        },
+        "schema_version": "12.0",
+        "step_id": "87043aa63a78bd92ad123f05753b57174857506c0f40ffa2a7cd86d167c237dd"
+      },
+      "released_wam_condition": "Push the cabinet handle to close the cabinet with the right arm.",
+      "source_interval": [
+        435,
+        474
+      ],
+      "binding_provider": "v12_train_semantic_roles_not_privileged_physics"
+    }
+  ],
+  "object_registry": [
+    {
+      "instance_id": "semantic-role:e158b7d507b6394d2d4a",
+      "referring_expression": "the first object",
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+    },
+    {
+      "instance_id": "semantic-role:44bd21b53c16c6acf5c1",
+      "referring_expression": "the cabinet handle",
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+    },
+    {
+      "instance_id": "semantic-role:4f08f2fb307648e97a82",
+      "referring_expression": "the cabinet",
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+    },
+    {
+      "instance_id": "semantic-role:5ffccaa4dbfdd963e69f",
+      "referring_expression": "keep still",
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+    },
+    {
+      "instance_id": "semantic-role:f6d740b55c142008d48f",
+      "referring_expression": "the second object",
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+    }
+  ],
+  "source_episode": 0,
+  "instruction": "Open the cabinet, put all specified objects into it, then close the cabinet.",
+  "actor_attributes": {},
+  "sources": [
+    {
+      "path": "data/datasets/primitivewam_12/samples.jsonl",
+      "sha256": "266489ae2e17fa2749bc42b347bfc7683f0f6b8e10bc02bce02787aa7f8f6826"
+    }
+  ]
+}

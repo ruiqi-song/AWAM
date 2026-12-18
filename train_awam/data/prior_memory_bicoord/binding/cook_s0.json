@@ -1,0 +1,490 @@
+{
+  "records": [
+    {
+      "type": "Grasp+Grasp",
+      "primitive_id": "cook/v12/0",
+      "arguments": {
+        "left_object": {
+          "instance_id": "semantic-role:2977919bc8660e249573",
+          "referring_expression": "the first piece of bread",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "right_object": {
+          "instance_id": "semantic-role:2e633da11a1376a0a5e5",
+          "referring_expression": "the skillet",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        }
+      },
+      "released_step": {
+        "dependency": "parallel",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "controller": "left",
+          "instruction_template": "grasp.pick_up/v1",
+          "primitive": "Grasp",
+          "target": "the first piece of bread",
+          "termination_contract": {
+            "end": "stable control established",
+            "excludes": [
+              "destination transport"
+            ],
+            "goal": "establish stable control",
+            "start": "goal-directed acquisition approach"
+          }
+        },
+        "local_execution_goal": "Pick up the first piece of bread with the left arm and pick up the skillet with the right arm.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "controller": "right",
+          "instruction_template": "grasp.pick_up/v1",
+          "primitive": "Grasp",
+          "target": "the skillet",
+          "termination_contract": {
+            "end": "stable control established",
+            "excludes": [
+              "destination transport"
+            ],
+            "goal": "establish stable control",
+            "start": "goal-directed acquisition approach"
+          }
+        },
+        "schema_version": "12.0",
+        "step_id": "9bbdc18c6341de58755748f0bedcaf193e38b527df497d047b519be4bb1820e3"
+      },
+      "released_wam_condition": "Pick up the first piece of bread with the left arm and pick up the skillet with the right arm.",
+      "source_interval": [
+        0,
+        68
+      ],
+      "binding_provider": "v12_train_semantic_roles_not_privileged_physics"
+    },
+    {
+      "type": "Place+Carry",
+      "primitive_id": "cook/v12/1",
+      "arguments": {
+        "left_object": {
+          "instance_id": "semantic-role:2977919bc8660e249573",
+          "referring_expression": "the first piece of bread",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "left_reference": {
+          "instance_id": "semantic-role:2e633da11a1376a0a5e5",
+          "referring_expression": "the skillet",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "right_object": {
+          "instance_id": "semantic-role:2e633da11a1376a0a5e5",
+          "referring_expression": "the skillet",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "right_reference": {
+          "instance_id": "semantic-role:798eb56763176c95f97e",
+          "referring_expression": "the red square",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        }
+      },
+      "released_step": {
+        "dependency": "parallel",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "destination": "the skillet",
+          "instruction_template": "place.target_relation/v2",
+          "placement_relation": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "instance_uid": "bicoord__cook__clean__0/relation/into_the_skillet",
+            "referring_expression": "into the skillet"
+          },
+          "primitive": "Place",
+          "reference_relation": "into",
+          "target": "the first piece of bread",
+          "termination_contract": {
+            "end": "final relation, release, and stabilization established",
+            "excludes": [
+              "independent intermediate transport"
+            ],
+            "goal": "establish the final relation, release, and stabilize",
+            "start": "final-destination transport after stable control"
+          }
+        },
+        "local_execution_goal": "Place the first piece of bread into the skillet with the left arm and move the skillet above the red square with the right arm.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "destination": "the red square",
+          "instruction_template": "carry.move_to_destination/v2",
+          "position_goal": {
+            "instruction": "reach above the red square while retaining control"
+          },
+          "primitive": "Carry",
+          "reference_relation": "above",
+          "target": "the skillet",
+          "termination_contract": {
+            "end": "intermediate destination reached with control retained",
+            "excludes": [
+              "empty-arm motion",
+              "final placement transport"
+            ],
+            "goal": "controlled transport to an independently useful intermediate destination",
+            "start": "stable control plus purposeful intermediate transport"
+          }
+        },
+        "schema_version": "12.0",
+        "step_id": "ccac903b78ba8ef9d8f3c5d491ebca8f4042729916f5d2d0405accbc6a1ddce8"
+      },
+      "released_wam_condition": "Place the first piece of bread into the skillet with the left arm and move the skillet above the red square with the right arm.",
+      "source_interval": [
+        69,
+        143
+      ],
+      "binding_provider": "v12_train_semantic_roles_not_privileged_physics"
+    },
+    {
+      "type": "Grasp+Hold",
+      "primitive_id": "cook/v12/2",
+      "arguments": {
+        "left_object": {
+          "instance_id": "semantic-role:ee287878060c38826a36",
+          "referring_expression": "the second piece of bread",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "right_object": {
+          "instance_id": "semantic-role:2e633da11a1376a0a5e5",
+          "referring_expression": "the skillet",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "right_reference": {
+          "instance_id": "semantic-role:5ffccaa4dbfdd963e69f",
+          "referring_expression": "keep still",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        }
+      },
+      "released_step": {
+        "dependency": "asymmetric",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "controller": "left",
+          "instruction_template": "grasp.pick_up/v1",
+          "primitive": "Grasp",
+          "target": "the second piece of bread",
+          "termination_contract": {
+            "end": "stable control established",
+            "excludes": [
+              "destination transport"
+            ],
+            "goal": "establish stable control",
+            "start": "goal-directed acquisition approach"
+          }
+        },
+        "local_execution_goal": "Pick up the second piece of bread with the left arm while you hold the skillet with the right arm.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "hold_interval": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "referring_expression": "until completion of: Place all pieces of bread into the skillet"
+          },
+          "hold_relation": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "referring_expression": "keep still"
+          },
+          "instruction_template": "hold.target/v2",
+          "primitive": "Hold",
+          "target": "the skillet",
+          "termination_contract": {
+            "end": "declared wait condition ends",
+            "excludes": [
+              "short internal pauses"
+            ],
+            "goal": "maintain an independently required relation",
+            "start": "required relation established"
+          }
+        },
+        "schema_version": "12.0",
+        "step_id": "eecdbda1f84d766467e2bfc7f29b787790edbe967d377937e00162d92952ec0f"
+      },
+      "released_wam_condition": "Pick up the second piece of bread with the left arm while you hold the skillet with the right arm.",
+      "source_interval": [
+        144,
+        204
+      ],
+      "binding_provider": "v12_train_semantic_roles_not_privileged_physics"
+    },
+    {
+      "type": "Place+Hold",
+      "primitive_id": "cook/v12/3",
+      "arguments": {
+        "left_object": {
+          "instance_id": "semantic-role:ee287878060c38826a36",
+          "referring_expression": "the second piece of bread",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "left_reference": {
+          "instance_id": "semantic-role:2e633da11a1376a0a5e5",
+          "referring_expression": "the skillet",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "right_object": {
+          "instance_id": "semantic-role:2e633da11a1376a0a5e5",
+          "referring_expression": "the skillet",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "right_reference": {
+          "instance_id": "semantic-role:5ffccaa4dbfdd963e69f",
+          "referring_expression": "keep still",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        }
+      },
+      "released_step": {
+        "dependency": "asymmetric",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "destination": "the skillet",
+          "instruction_template": "place.target_relation/v2",
+          "placement_relation": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "instance_uid": "bicoord__cook__clean__0/relation/into_the_skillet",
+            "referring_expression": "into the skillet"
+          },
+          "primitive": "Place",
+          "reference_relation": "into",
+          "target": "the second piece of bread",
+          "termination_contract": {
+            "end": "final relation, release, and stabilization established",
+            "excludes": [
+              "independent intermediate transport"
+            ],
+            "goal": "establish the final relation, release, and stabilize",
+            "start": "final-destination transport after stable control"
+          }
+        },
+        "local_execution_goal": "Place the second piece of bread into the skillet with the left arm while you hold the skillet with the right arm.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "hold_interval": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "referring_expression": "until completion of: Place all pieces of bread into the skillet"
+          },
+          "hold_relation": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "referring_expression": "keep still"
+          },
+          "instruction_template": "hold.target/v2",
+          "primitive": "Hold",
+          "target": "the skillet",
+          "termination_contract": {
+            "end": "declared wait condition ends",
+            "excludes": [
+              "short internal pauses"
+            ],
+            "goal": "maintain an independently required relation",
+            "start": "required relation established"
+          }
+        },
+        "schema_version": "12.0",
+        "step_id": "5d12c9bfdaf93227cd577e2fc6269d0fb4f0f621f81bc479e8c9c514a54a4581"
+      },
+      "released_wam_condition": "Place the second piece of bread into the skillet with the left arm while you hold the skillet with the right arm.",
+      "source_interval": [
+        205,
+        274
+      ],
+      "binding_provider": "v12_train_semantic_roles_not_privileged_physics"
+    },
+    {
+      "type": "Hold",
+      "primitive_id": "cook/v12/4",
+      "arguments": {
+        "right_object": {
+          "instance_id": "semantic-role:2e633da11a1376a0a5e5",
+          "referring_expression": "the skillet",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "right_reference": {
+          "instance_id": "semantic-role:5ffccaa4dbfdd963e69f",
+          "referring_expression": "keep still",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        }
+      },
+      "released_step": {
+        "dependency": "none",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": null,
+        "local_execution_goal": "Hold the skillet with the right arm.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "hold_interval": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "referring_expression": "until completion of: Place all pieces of bread into the skillet"
+          },
+          "hold_relation": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "referring_expression": "keep still"
+          },
+          "instruction_template": "hold.target/v2",
+          "primitive": "Hold",
+          "target": "the skillet",
+          "termination_contract": {
+            "end": "declared wait condition ends",
+            "excludes": [
+              "short internal pauses"
+            ],
+            "goal": "maintain an independently required relation",
+            "start": "required relation established"
+          }
+        },
+        "schema_version": "12.0",
+        "step_id": "598f5d86d793cda73ffdb35fcfe1264a1ff5560365485967028bb9e90cc749a7"
+      },
+      "released_wam_condition": "Hold the skillet with the right arm.",
+      "source_interval": [
+        275,
+        315
+      ],
+      "binding_provider": "v12_train_semantic_roles_not_privileged_physics"
+    },
+    {
+      "type": "Shake",
+      "primitive_id": "cook/v12/5",
+      "arguments": {
+        "right_object": {
+          "instance_id": "semantic-role:2e633da11a1376a0a5e5",
+          "referring_expression": "the skillet",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        }
+      },
+      "released_step": {
+        "dependency": "none",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": null,
+        "local_execution_goal": "Shake the skillet with the right arm and oscillate it up and down while retaining control.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "instruction_template": "shake.controlled_oscillation/v1",
+          "oscillation_goal": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "referring_expression": "oscillate it up and down while retaining control"
+          },
+          "primitive": "Shake",
+          "target": "the skillet",
+          "termination_contract": {
+            "end": "the declared oscillation cycle or effect is complete with control retained",
+            "excludes": [
+              "target acquisition",
+              "uncontrolled motion"
+            ],
+            "goal": "complete the declared controlled oscillation while retaining control",
+            "start": "the controlled target begins the declared oscillatory motion"
+          }
+        },
+        "schema_version": "12.0",
+        "step_id": "1d4cd683437190333054bf390e994a97ff3942d0ed28873b91fd323ffdcf75c3"
+      },
+      "released_wam_condition": "Shake the skillet with the right arm and oscillate it up and down while retaining control.",
+      "source_interval": [
+        316,
+        381
+      ],
+      "binding_provider": "v12_train_semantic_roles_not_privileged_physics"
+    },
+    {
+      "type": "Pour",
+      "primitive_id": "cook/v12/6",
+      "arguments": {
+        "right_object": {
+          "instance_id": "semantic-role:2e633da11a1376a0a5e5",
+          "referring_expression": "the skillet",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        },
+        "right_reference": {
+          "instance_id": "semantic-role:a063270ea485ea9662bf",
+          "referring_expression": "the plate",
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+        }
+      },
+      "released_step": {
+        "dependency": "none",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": null,
+        "local_execution_goal": "Pour the breads from the skillet into the plate with the right arm.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "contents": "the breads",
+          "instruction_template": "pour.contents_to_receiver/v2",
+          "primitive": "Pour",
+          "receiver_container": "the plate",
+          "source": "the skillet",
+          "termination_contract": {
+            "end": "the required contents transfer is established",
+            "excludes": [
+              "source acquisition",
+              "unverified generic tilting"
+            ],
+            "goal": "transfer the grounded contents from source to receiver",
+            "start": "controlled source begins the transfer motion"
+          },
+          "transfer_goal": {
+            "binding_provider": "same_episode_revision_plus_native_stage",
+            "binding_status": "NATIVE_STAGE_SEMANTIC_REFERENCE_BOUND",
+            "referring_expression": "transfer the breads into the plate"
+          }
+        },
+        "schema_version": "12.0",
+        "step_id": "eee09682fd85c4425e13d2c7b9f1f0aed77e9cd5fead2d58df9458c1b679688b"
+      },
+      "released_wam_condition": "Pour the breads from the skillet into the plate with the right arm.",
+      "source_interval": [
+        382,
+        455
+      ],
+      "binding_provider": "v12_train_semantic_roles_not_privileged_physics"
+    }
+  ],
+  "object_registry": [
+    {
+      "instance_id": "semantic-role:2977919bc8660e249573",
+      "referring_expression": "the first piece of bread",
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+    },
+    {
+      "instance_id": "semantic-role:2e633da11a1376a0a5e5",
+      "referring_expression": "the skillet",
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+    },
+    {
+      "instance_id": "semantic-role:798eb56763176c95f97e",
+      "referring_expression": "the red square",
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+    },
+    {
+      "instance_id": "semantic-role:ee287878060c38826a36",
+      "referring_expression": "the second piece of bread",
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+    },
+    {
+      "instance_id": "semantic-role:5ffccaa4dbfdd963e69f",
+      "referring_expression": "keep still",
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+    },
+    {
+      "instance_id": "semantic-role:a063270ea485ea9662bf",
+      "referring_expression": "the plate",
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_PHYSICAL_GROUNDING"
+    }
+  ],
+  "source_episode": 0,
+  "instruction": "Put the bread in the skillet to heat it, then pour the warmed bread onto the plate.",
+  "actor_attributes": {},
+  "sources": [
+    {
+      "path": "data/datasets/primitivewam_12/samples.jsonl",
+      "sha256": "266489ae2e17fa2749bc42b347bfc7683f0f6b8e10bc02bce02787aa7f8f6826"
+    }
+  ]
+}

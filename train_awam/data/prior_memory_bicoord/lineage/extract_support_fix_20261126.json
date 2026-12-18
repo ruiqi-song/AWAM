@@ -1,0 +1,7 @@
+{
+  "source": "outputs/bicoord_extract_support_validation_20261126/memory_before",
+  "scope": "Extract support may remain actively held during paired placement; final independent support remains required.",
+  "evidence": "outputs/bicoord_prerequisite_probe_20261126/third_status.json",
+  "effectiveness": "ONLINE_PENDING",
+  "unchanged": "Primitive bindings, other task families, Global and Prompt"
+}

@@ -1,0 +1,8 @@
+policy_name: pi05_lerobot
+task_name: null
+task_config: demo_clean
+ckpt_setting: pi05_bicoord_final
+seed: 0
+instruction_type: unseen
+checkpoint_path: null
+pi0_step: 20

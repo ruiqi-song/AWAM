@@ -1,0 +1,485 @@
+{
+  "task": "fold_clothes",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Fold the clothes neatly.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__fold_clothes__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "928a7d113e3ea70cdda555873f57f5b0a103345447118f6d6dd7fb814d2faf58",
+  "skills": [
+    {
+      "skill_name": "place_objects",
+      "start_frame": 0,
+      "end_frame": 87,
+      "arguments": {
+        "objects": "the left sleeve",
+        "destination": "over the right side",
+        "constraint": "folded flat"
+      },
+      "instruction": "Place the left sleeve over the right side folded flat."
+    },
+    {
+      "skill_name": "place_objects",
+      "start_frame": 88,
+      "end_frame": 189,
+      "arguments": {
+        "objects": "the right sleeve",
+        "destination": "over the left side",
+        "constraint": "folded flat"
+      },
+      "instruction": "Place the right sleeve over the left side folded flat."
+    },
+    {
+      "skill_name": "place_objects",
+      "start_frame": 190,
+      "end_frame": 279,
+      "arguments": {
+        "objects": "the bottom of the clothes",
+        "destination": "over the upper half",
+        "constraint": "folded flat"
+      },
+      "instruction": "Place the bottom of the clothes over the upper half folded flat."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 280,
+      "end_frame": 300,
+      "arguments": {},
+      "instruction": ""
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "fold_clothes",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        45
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          45
+        ],
+        "right": [
+          0,
+          87
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 45,
+          "arguments": {
+            "target": "the left sleeve",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 87,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the left sleeve"
+        }
+      },
+      "instruction": "Grasp the left sleeve with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the left sleeve"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fold_clothes__arx_x5__0.annotation.json",
+      "annotation_sha256": "928a7d113e3ea70cdda555873f57f5b0a103345447118f6d6dd7fb814d2faf58",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fold_clothes__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "928a7d113e3ea70cdda555873f57f5b0a103345447118f6d6dd7fb814d2faf58",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the left sleeve"
+        }
+      }
+    },
+    {
+      "task": "fold_clothes",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        46,
+        87
+      ],
+      "source_segments": {
+        "left": [
+          46,
+          87
+        ],
+        "right": [
+          0,
+          87
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 46,
+          "end_frame": 87,
+          "arguments": {
+            "target": "the left sleeve",
+            "placement_relation": "over the right side",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 87,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Place",
+          "object": "the left sleeve",
+          "reference": "over the right side"
+        }
+      },
+      "instruction": "Place the left sleeve over the right side with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Place",
+          "object": "the left sleeve",
+          "reference": "over the right side"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fold_clothes__arx_x5__0.annotation.json",
+      "annotation_sha256": "928a7d113e3ea70cdda555873f57f5b0a103345447118f6d6dd7fb814d2faf58",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fold_clothes__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "928a7d113e3ea70cdda555873f57f5b0a103345447118f6d6dd7fb814d2faf58",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Place",
+          "object": "the left sleeve",
+          "reference": "over the right side"
+        }
+      }
+    },
+    {
+      "task": "fold_clothes",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        88,
+        147
+      ],
+      "source_segments": {
+        "left": [
+          88,
+          147
+        ],
+        "right": [
+          88,
+          147
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 88,
+          "end_frame": 147,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 88,
+          "end_frame": 147,
+          "arguments": {
+            "target": "the right sleeve",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the right sleeve"
+        }
+      },
+      "instruction": "Grasp the right sleeve with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the right sleeve"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fold_clothes__arx_x5__0.annotation.json",
+      "annotation_sha256": "928a7d113e3ea70cdda555873f57f5b0a103345447118f6d6dd7fb814d2faf58",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fold_clothes__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "928a7d113e3ea70cdda555873f57f5b0a103345447118f6d6dd7fb814d2faf58",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the right sleeve"
+        }
+      }
+    },
+    {
+      "task": "fold_clothes",
+      "episode": 0,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        148,
+        189
+      ],
+      "source_segments": {
+        "left": [
+          148,
+          189
+        ],
+        "right": [
+          148,
+          189
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 148,
+          "end_frame": 189,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 148,
+          "end_frame": 189,
+          "arguments": {
+            "target": "the right sleeve",
+            "placement_relation": "over the left side",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Place",
+          "object": "the right sleeve",
+          "reference": "over the left side"
+        }
+      },
+      "instruction": "Place the right sleeve over the left side with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Place",
+          "object": "the right sleeve",
+          "reference": "over the left side"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fold_clothes__arx_x5__0.annotation.json",
+      "annotation_sha256": "928a7d113e3ea70cdda555873f57f5b0a103345447118f6d6dd7fb814d2faf58",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fold_clothes__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "928a7d113e3ea70cdda555873f57f5b0a103345447118f6d6dd7fb814d2faf58",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Place",
+          "object": "the right sleeve",
+          "reference": "over the left side"
+        }
+      }
+    },
+    {
+      "task": "fold_clothes",
+      "episode": 0,
+      "split": "train",
+      "card": 5,
+      "interval": [
+        190,
+        233
+      ],
+      "source_segments": {
+        "left": [
+          190,
+          233
+        ],
+        "right": [
+          190,
+          233
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 190,
+          "end_frame": 233,
+          "arguments": {
+            "target": "the bottom of the clothes",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 190,
+          "end_frame": 233,
+          "arguments": {
+            "target": "the bottom of the clothes",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "dual_arm": {
+          "primitive": "Grasp",
+          "object": "the bottom of the clothes"
+        }
+      },
+      "instruction": "Use both arms to grasp the bottom of the clothes.",
+      "mode": "annotation_shared_action",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "dual_arm": {
+          "primitive": "Grasp",
+          "object": "the bottom of the clothes"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fold_clothes__arx_x5__0.annotation.json",
+      "annotation_sha256": "928a7d113e3ea70cdda555873f57f5b0a103345447118f6d6dd7fb814d2faf58",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fold_clothes__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "928a7d113e3ea70cdda555873f57f5b0a103345447118f6d6dd7fb814d2faf58",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "dual_arm": {
+          "primitive": "Grasp",
+          "object": "the bottom of the clothes"
+        }
+      }
+    },
+    {
+      "task": "fold_clothes",
+      "episode": 0,
+      "split": "train",
+      "card": 6,
+      "interval": [
+        234,
+        279
+      ],
+      "source_segments": {
+        "left": [
+          234,
+          279
+        ],
+        "right": [
+          234,
+          279
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 234,
+          "end_frame": 279,
+          "arguments": {
+            "target": "the bottom of the clothes",
+            "placement_relation": "over the upper half",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 234,
+          "end_frame": 279,
+          "arguments": {
+            "target": "the bottom of the clothes",
+            "placement_relation": "over the upper half",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "dual_arm": {
+          "primitive": "Place",
+          "object": "the bottom of the clothes",
+          "reference": "over the upper half"
+        }
+      },
+      "instruction": "Use both arms to place the bottom of the clothes over the upper half.",
+      "mode": "annotation_shared_action",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "dual_arm": {
+          "primitive": "Place",
+          "object": "the bottom of the clothes",
+          "reference": "over the upper half"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fold_clothes__arx_x5__0.annotation.json",
+      "annotation_sha256": "928a7d113e3ea70cdda555873f57f5b0a103345447118f6d6dd7fb814d2faf58",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fold_clothes__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "928a7d113e3ea70cdda555873f57f5b0a103345447118f6d6dd7fb814d2faf58",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "dual_arm": {
+          "primitive": "Place",
+          "object": "the bottom of the clothes",
+          "reference": "over the upper half"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "the bottom of the clothes",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "the left sleeve",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_2",
+      "referring_expression": "the right sleeve",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+schema: train-wam-wam-sft/v1
+
+# Native WAM SFT on the accepted condition-native all-frame view.
+batch_size: 16
+num_workers: 8
+learning_rate: 1.0e-5
+lr_scheduler_type: cosine
+num_epochs: 4
+max_steps: null
+log_every: 10
+save_every: 1000
+eval_every: 1000
+eval_num_inference_steps: 10
+eval_fixed_sample_seed: 42
+validation_scope: frozen_development_task_skill_primitive_panel
+checkpoint_selection_metric: action_l2
+checkpoint_retention: best_and_last
+gradient_accumulation_steps: 1
+mixed_precision: bf16
+seed: 42
+max_grad_norm: 1.0
+weight_decay: 1.0e-2
+resume: null
+strict_pretrained_load: true
+
+sampling: null
+
+data:
+  train:
+    _target_: train_wam.data.physical_head.PhysicalHeadDataset
+    root: data/datasets/primitivewam_13
+    padding: endpoint
+    padding_in_loss: true
+    physical_head_prefix: physical_head_train
+    samples: training_all_frames.jsonl
+    index: training_all_frames_index.jsonl
+    normalization: data/datasets/primitivewam_13/normalization.json
+    pretrained_norm_stats: data/datasets/primitivewam_13/normalization.json
+    condition_cache: data/datasets/primitivewam_13/text_cache
+    encode_text_online: false
+  val:
+    _target_: train_wam.data.physical_head.PhysicalHeadDataset
+    root: data/datasets/primitivewam_13
+    padding: endpoint
+    padding_in_loss: true
+    physical_head_prefix: physical_head_val
+    samples: samples.jsonl
+    index: validation_typical_1000_index.jsonl
+    normalization: data/datasets/primitivewam_13/normalization.json
+    pretrained_norm_stats: data/datasets/primitivewam_13/normalization.json
+    condition_cache: data/datasets/primitivewam_13/text_cache
+    encode_text_online: false
+
+model:
+  _target_: train_wam.training.physical_head.create_joint_wam
+  physical_head_hidden_dim: 256
+  physical_head_loss_weight: 1.0
+  model_id: data_public/data_models/Wan2.2-TI2V-5B
+  tokenizer_model_id: data_public/data_models/Wan2.1-T2V-1.3B
+  redirect_common_files: false
+  load_text_encoder: false
+  action_dit_pretrained_path: data_public/data_models/WAM/SparseActionDiT_cond_0_4_8_12_16_20_24_28_Wan22_alphascale_1024hdim.pt
+  mot_checkpoint_mixed_attn: false
+
+wandb:
+  enabled: false
+  workspace: null
+  project: wam
+  name: awam_stage1_bicoord
+  group: null
+  mode: offline

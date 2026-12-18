@@ -1,0 +1,1030 @@
+{
+  "task": "classify_objects",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Sort the objects by category into the three baskets.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__classify_objects__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+  "skills": [
+    {
+      "skill_name": "place_objects",
+      "start_frame": 0,
+      "end_frame": 414,
+      "arguments": {
+        "constraint": "by category",
+        "destination": "into the white box",
+        "objects": "the cameras"
+      },
+      "instruction": "Place the cameras into the white box by category."
+    },
+    {
+      "skill_name": "place_objects",
+      "start_frame": 415,
+      "end_frame": 520,
+      "arguments": {
+        "constraint": "by category",
+        "destination": "into the blue box",
+        "objects": "the cars"
+      },
+      "instruction": "Place the cars into the blue box by category."
+    },
+    {
+      "skill_name": "place_objects",
+      "start_frame": 521,
+      "end_frame": 723,
+      "arguments": {
+        "constraint": "by category",
+        "destination": "into the red box",
+        "objects": "the pens"
+      },
+      "instruction": "Place the pens into the red box by category."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 724,
+      "end_frame": 746,
+      "arguments": {},
+      "instruction": ""
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "classify_objects",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        45
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          45
+        ],
+        "right": [
+          0,
+          207
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 45,
+          "arguments": {
+            "target": "a camera",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 207,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a camera"
+        }
+      },
+      "instruction": "Grasp a camera with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a camera"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__classify_objects__arx_x5__0.annotation.json",
+      "annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__classify_objects__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "a camera"
+        }
+      }
+    },
+    {
+      "task": "classify_objects",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        46,
+        90
+      ],
+      "source_segments": {
+        "left": [
+          46,
+          90
+        ],
+        "right": [
+          0,
+          207
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 46,
+          "end_frame": 90,
+          "arguments": {
+            "placement_relation": "into the white box on the left",
+            "target": "the camera",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 207,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Place",
+          "object": "the camera",
+          "reference": "into the white box on the left"
+        }
+      },
+      "instruction": "Place the camera into the white box on the left with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Place",
+          "object": "the camera",
+          "reference": "into the white box on the left"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__classify_objects__arx_x5__0.annotation.json",
+      "annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__classify_objects__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Place",
+          "object": "the camera",
+          "reference": "into the white box on the left"
+        }
+      }
+    },
+    {
+      "task": "classify_objects",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        91,
+        164
+      ],
+      "source_segments": {
+        "left": [
+          91,
+          164
+        ],
+        "right": [
+          0,
+          207
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 91,
+          "end_frame": 164,
+          "arguments": {
+            "target": "a camera",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 207,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a camera"
+        }
+      },
+      "instruction": "Grasp a camera with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a camera"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__classify_objects__arx_x5__0.annotation.json",
+      "annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__classify_objects__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "a camera"
+        }
+      }
+    },
+    {
+      "task": "classify_objects",
+      "episode": 0,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        165,
+        207
+      ],
+      "source_segments": {
+        "left": [
+          165,
+          207
+        ],
+        "right": [
+          0,
+          207
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 165,
+          "end_frame": 207,
+          "arguments": {
+            "placement_relation": "into the white box on the left",
+            "target": "the camera",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 207,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Place",
+          "object": "the camera",
+          "reference": "into the white box on the left"
+        }
+      },
+      "instruction": "Place the camera into the white box on the left with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Place",
+          "object": "the camera",
+          "reference": "into the white box on the left"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__classify_objects__arx_x5__0.annotation.json",
+      "annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__classify_objects__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Place",
+          "object": "the camera",
+          "reference": "into the white box on the left"
+        }
+      }
+    },
+    {
+      "task": "classify_objects",
+      "episode": 0,
+      "split": "train",
+      "card": 5,
+      "interval": [
+        208,
+        266
+      ],
+      "source_segments": {
+        "left": [
+          208,
+          266
+        ],
+        "right": [
+          208,
+          266
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 208,
+          "end_frame": 266,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 208,
+          "end_frame": 266,
+          "arguments": {
+            "target": "a camera",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a camera"
+        }
+      },
+      "instruction": "Grasp a camera with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a camera"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__classify_objects__arx_x5__0.annotation.json",
+      "annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__classify_objects__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "a camera"
+        }
+      }
+    },
+    {
+      "task": "classify_objects",
+      "episode": 0,
+      "split": "train",
+      "card": 6,
+      "interval": [
+        267,
+        303
+      ],
+      "source_segments": {
+        "left": [
+          267,
+          303
+        ],
+        "right": [
+          267,
+          303
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 267,
+          "end_frame": 303,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 267,
+          "end_frame": 303,
+          "arguments": {
+            "placement_relation": "in the middle of the table",
+            "target": "the camera",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Place",
+          "object": "the camera",
+          "reference": "in the middle of the table"
+        }
+      },
+      "instruction": "Place the camera in the middle of the table with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Place",
+          "object": "the camera",
+          "reference": "in the middle of the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__classify_objects__arx_x5__0.annotation.json",
+      "annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__classify_objects__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+      "executable_capability": false,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Place",
+          "object": "the camera",
+          "reference": "in the middle of the table"
+        }
+      },
+      "capability_support_status": "UNSUPPORTED_INSUFFICIENT_EXPERT_EPISODES"
+    },
+    {
+      "task": "classify_objects",
+      "episode": 0,
+      "split": "train",
+      "card": 7,
+      "interval": [
+        304,
+        368
+      ],
+      "source_segments": {
+        "left": [
+          304,
+          368
+        ],
+        "right": [
+          304,
+          368
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 304,
+          "end_frame": 368,
+          "arguments": {
+            "target": "a camera",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 304,
+          "end_frame": 368,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a camera"
+        }
+      },
+      "instruction": "Grasp a camera with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a camera"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__classify_objects__arx_x5__0.annotation.json",
+      "annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__classify_objects__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "a camera"
+        }
+      }
+    },
+    {
+      "task": "classify_objects",
+      "episode": 0,
+      "split": "train",
+      "card": 8,
+      "interval": [
+        369,
+        414
+      ],
+      "source_segments": {
+        "left": [
+          369,
+          414
+        ],
+        "right": [
+          369,
+          520
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 369,
+          "end_frame": 414,
+          "arguments": {
+            "placement_relation": "into the white box on the left",
+            "target": "the camera",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 369,
+          "end_frame": 520,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Place",
+          "object": "the camera",
+          "reference": "into the white box on the left"
+        }
+      },
+      "instruction": "Place the camera into the white box on the left with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Place",
+          "object": "the camera",
+          "reference": "into the white box on the left"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__classify_objects__arx_x5__0.annotation.json",
+      "annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__classify_objects__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Place",
+          "object": "the camera",
+          "reference": "into the white box on the left"
+        }
+      }
+    },
+    {
+      "task": "classify_objects",
+      "episode": 0,
+      "split": "train",
+      "card": 9,
+      "interval": [
+        415,
+        465
+      ],
+      "source_segments": {
+        "left": [
+          415,
+          465
+        ],
+        "right": [
+          369,
+          520
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 415,
+          "end_frame": 465,
+          "arguments": {
+            "target": "a car",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 369,
+          "end_frame": 520,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a car"
+        }
+      },
+      "instruction": "Grasp a car with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "a car"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__classify_objects__arx_x5__0.annotation.json",
+      "annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__classify_objects__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "a car"
+        }
+      }
+    },
+    {
+      "task": "classify_objects",
+      "episode": 0,
+      "split": "train",
+      "card": 10,
+      "interval": [
+        466,
+        520
+      ],
+      "source_segments": {
+        "left": [
+          466,
+          520
+        ],
+        "right": [
+          369,
+          520
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 466,
+          "end_frame": 520,
+          "arguments": {
+            "placement_relation": "into the blue box in the middle",
+            "target": "the car",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 369,
+          "end_frame": 520,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Place",
+          "object": "the car",
+          "reference": "into the blue box in the middle"
+        }
+      },
+      "instruction": "Place the car into the blue box in the middle with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Place",
+          "object": "the car",
+          "reference": "into the blue box in the middle"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__classify_objects__arx_x5__0.annotation.json",
+      "annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__classify_objects__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Place",
+          "object": "the car",
+          "reference": "into the blue box in the middle"
+        }
+      }
+    },
+    {
+      "task": "classify_objects",
+      "episode": 0,
+      "split": "train",
+      "card": 11,
+      "interval": [
+        521,
+        577
+      ],
+      "source_segments": {
+        "left": [
+          521,
+          577
+        ],
+        "right": [
+          521,
+          577
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 521,
+          "end_frame": 577,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 521,
+          "end_frame": 577,
+          "arguments": {
+            "target": "a pen",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a pen"
+        }
+      },
+      "instruction": "Grasp a pen with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a pen"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__classify_objects__arx_x5__0.annotation.json",
+      "annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__classify_objects__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "a pen"
+        }
+      }
+    },
+    {
+      "task": "classify_objects",
+      "episode": 0,
+      "split": "train",
+      "card": 12,
+      "interval": [
+        578,
+        629
+      ],
+      "source_segments": {
+        "left": [
+          578,
+          746
+        ],
+        "right": [
+          578,
+          629
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 578,
+          "end_frame": 746,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 578,
+          "end_frame": 629,
+          "arguments": {
+            "placement_relation": "into the red box on the right",
+            "target": "the pen",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Place",
+          "object": "the pen",
+          "reference": "into the red box on the right"
+        }
+      },
+      "instruction": "Place the pen into the red box on the right with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Place",
+          "object": "the pen",
+          "reference": "into the red box on the right"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__classify_objects__arx_x5__0.annotation.json",
+      "annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__classify_objects__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Place",
+          "object": "the pen",
+          "reference": "into the red box on the right"
+        }
+      }
+    },
+    {
+      "task": "classify_objects",
+      "episode": 0,
+      "split": "train",
+      "card": 13,
+      "interval": [
+        630,
+        676
+      ],
+      "source_segments": {
+        "left": [
+          578,
+          746
+        ],
+        "right": [
+          630,
+          676
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 578,
+          "end_frame": 746,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 630,
+          "end_frame": 676,
+          "arguments": {
+            "target": "a pen",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a pen"
+        }
+      },
+      "instruction": "Grasp a pen with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "a pen"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__classify_objects__arx_x5__0.annotation.json",
+      "annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__classify_objects__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "a pen"
+        }
+      }
+    },
+    {
+      "task": "classify_objects",
+      "episode": 0,
+      "split": "train",
+      "card": 14,
+      "interval": [
+        677,
+        723
+      ],
+      "source_segments": {
+        "left": [
+          578,
+          746
+        ],
+        "right": [
+          677,
+          723
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 578,
+          "end_frame": 746,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 677,
+          "end_frame": 723,
+          "arguments": {
+            "placement_relation": "into the red box on the right",
+            "target": "the pen",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Place",
+          "object": "the pen",
+          "reference": "into the red box on the right"
+        }
+      },
+      "instruction": "Place the pen into the red box on the right with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Place",
+          "object": "the pen",
+          "reference": "into the red box on the right"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__classify_objects__arx_x5__0.annotation.json",
+      "annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__classify_objects__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "e4e441f741f1c76d23e4382779d8c945b4a8a52b73cffa751eb0657f16c1a614",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Place",
+          "object": "the pen",
+          "reference": "into the red box on the right"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": false,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "a camera",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "a car",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_2",
+      "referring_expression": "a pen",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_3",
+      "referring_expression": "the camera",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_4",
+      "referring_expression": "the car",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_5",
+      "referring_expression": "the pen",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

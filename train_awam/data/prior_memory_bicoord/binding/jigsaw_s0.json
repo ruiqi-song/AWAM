@@ -1,0 +1,1644 @@
+{
+  "records": [
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the upper-left block"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the upper-right block"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "primitive_id": "jigsaw/released/0",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the upper-left block",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the upper-left block"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 66,
+                "kind": "close",
+                "start": 53
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 66,
+                  "kind": "close",
+                  "start": 53
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b2c5859f905ec816ed0ee7633d691818968a34ae837457c82413aa29bd89aa8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 53,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__jigsaw__clean__16::visual-cycle:left:0",
+            "pixel_xy": [
+              73.28,
+              110.35
+            ],
+            "referring_expression": "the upper-left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the upper-right block",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the upper-right block"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 66,
+                "kind": "close",
+                "start": 53
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 66,
+                  "kind": "close",
+                  "start": 53
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b2c5859f905ec816ed0ee7633d691818968a34ae837457c82413aa29bd89aa8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 53,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__jigsaw__clean__16::visual-cycle:right:0",
+            "pixel_xy": [
+              272.99,
+              111.36
+            ],
+            "referring_expression": "the upper-right block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__jigsaw__clean__16/native-stage-0",
+        "step_id": "5b5b2d224074bafe5ffc4f3d06c588986d280bc44931392ec2fa30f5722661cd"
+      },
+      "released_wam_condition": "Pick up an outside block on the left with the left arm, and pick up an outside block on the right with the right arm.",
+      "skill_id": "bicoord__jigsaw__clean__16/native-stage-0",
+      "skill_instruction": "Pick up two outside blocks.",
+      "skill_name": "acquire_objects",
+      "source_interval": [
+        0,
+        66
+      ],
+      "type": "grasp",
+      "v4_primitive": "Grasp"
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "jigsaw/released/mixed/1",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the middle-left grid cell",
+            "target": "the upper-left block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the middle-left grid cell",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the upper-left block"
+          },
+          "destination": {
+            "category": "cell",
+            "instance_id": "semantic-reference:middle_left_grid_cell",
+            "referring_expression": "the middle-left grid cell"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 66,
+                "kind": "close",
+                "start": 53
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 66,
+                  "kind": "close",
+                  "start": 53
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b2c5859f905ec816ed0ee7633d691818968a34ae837457c82413aa29bd89aa8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 53,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__jigsaw__clean__16::visual-cycle:left:0",
+            "pixel_xy": [
+              73.28,
+              110.35
+            ],
+            "referring_expression": "the upper-left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "maintain control of the object",
+            "reference": null,
+            "target": "the upper-right block",
+            "tool": null
+          },
+          "arguments": {
+            "effect_description": "maintain control of the object",
+            "hold_interval": "throughout the accompanying manipulation",
+            "hold_relation": "maintain control of the object",
+            "target": "the upper-right block"
+          },
+          "effect_description": "maintain control of the object",
+          "hold_interval": "throughout the accompanying manipulation",
+          "hold_relation": "maintain control of the object",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 66,
+                "kind": "close",
+                "start": 53
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 66,
+                  "kind": "close",
+                  "start": 53
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b2c5859f905ec816ed0ee7633d691818968a34ae837457c82413aa29bd89aa8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 53,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__jigsaw__clean__16::visual-cycle:right:0",
+            "pixel_xy": [
+              272.99,
+              111.36
+            ],
+            "referring_expression": "the upper-right block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__jigsaw__clean__16/native-stage-1",
+        "step_id": "04a1c4fe15a5aeaf00ac9553124e4393549afbddd367cf3560ee0d36088fc99c"
+      },
+      "released_wam_condition": "Place the block on a correct position with the left arm, and keep still with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__jigsaw__clean__16/native-stage-1",
+      "skill_instruction": "Place the first block.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        67,
+        119
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Carry",
+        "Hold"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "jigsaw/released/mixed/2",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "on the middle-left grid cell",
+            "reference": "the middle-left grid cell",
+            "target": "the upper-left block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the middle-left grid cell",
+            "effect_description": "on the middle-left grid cell",
+            "placement_relation": "on the middle-left grid cell",
+            "target": "the upper-left block"
+          },
+          "destination": {
+            "category": "cell",
+            "instance_id": "semantic-reference:middle_left_grid_cell",
+            "referring_expression": "the middle-left grid cell"
+          },
+          "effect_description": "on the middle-left grid cell",
+          "placement_relation": "on the middle-left grid cell",
+          "primitive": "Place",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 66,
+                "kind": "close",
+                "start": 53
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 66,
+                  "kind": "close",
+                  "start": 53
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b2c5859f905ec816ed0ee7633d691818968a34ae837457c82413aa29bd89aa8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 53,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__jigsaw__clean__16::visual-cycle:left:0",
+            "pixel_xy": [
+              73.28,
+              110.35
+            ],
+            "referring_expression": "the upper-left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "maintain control of the object",
+            "reference": null,
+            "target": "the upper-right block",
+            "tool": null
+          },
+          "arguments": {
+            "effect_description": "maintain control of the object",
+            "hold_interval": "throughout the accompanying manipulation",
+            "hold_relation": "maintain control of the object",
+            "target": "the upper-right block"
+          },
+          "effect_description": "maintain control of the object",
+          "hold_interval": "throughout the accompanying manipulation",
+          "hold_relation": "maintain control of the object",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 66,
+                "kind": "close",
+                "start": 53
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 66,
+                  "kind": "close",
+                  "start": 53
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b2c5859f905ec816ed0ee7633d691818968a34ae837457c82413aa29bd89aa8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 53,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__jigsaw__clean__16::visual-cycle:right:0",
+            "pixel_xy": [
+              272.99,
+              111.36
+            ],
+            "referring_expression": "the upper-right block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__jigsaw__clean__16/native-stage-1",
+        "step_id": "d82df47aa26dbbd698fced4eb48868397202f1836e4de8dcba5874af89d296d0"
+      },
+      "released_wam_condition": "Place the block on a correct position with the left arm, and keep still with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__jigsaw__clean__16/native-stage-1",
+      "skill_instruction": "Place the first block.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        120,
+        136
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Hold",
+        "Place"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "jigsaw/released/mixed/3",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the lower-left block",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the lower-left block"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 215,
+                "kind": "close",
+                "start": 202
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 215,
+                  "kind": "close",
+                  "start": 202
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b2c5859f905ec816ed0ee7633d691818968a34ae837457c82413aa29bd89aa8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 202,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__jigsaw__clean__16::visual-cycle:left:1",
+            "pixel_xy": [
+              59.85,
+              202.31
+            ],
+            "referring_expression": "the lower-left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the upper-right grid cell",
+            "target": "the upper-right block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the upper-right grid cell",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the upper-right block"
+          },
+          "destination": {
+            "category": "cell",
+            "instance_id": "semantic-reference:upper_right_grid_cell",
+            "referring_expression": "the upper-right grid cell"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 66,
+                "kind": "close",
+                "start": 53
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 66,
+                  "kind": "close",
+                  "start": 53
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b2c5859f905ec816ed0ee7633d691818968a34ae837457c82413aa29bd89aa8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 53,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__jigsaw__clean__16::visual-cycle:right:0",
+            "pixel_xy": [
+              272.99,
+              111.36
+            ],
+            "referring_expression": "the upper-right block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__jigsaw__clean__16/native-stage-2",
+        "step_id": "2ebf377e2a291b8edccdb66158cbeb19551fe7221dbb31a72cf6f37735470761"
+      },
+      "released_wam_condition": "Pick up an outside block on the left with the left arm, and place the block on a correct position with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__jigsaw__clean__16/native-stage-2",
+      "skill_instruction": "Place the second block and pick up the third block.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        137,
+        162
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Carry",
+        "Grasp"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "jigsaw/released/mixed/4",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the lower-left block",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the lower-left block"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 215,
+                "kind": "close",
+                "start": 202
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 215,
+                  "kind": "close",
+                  "start": 202
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b2c5859f905ec816ed0ee7633d691818968a34ae837457c82413aa29bd89aa8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 202,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__jigsaw__clean__16::visual-cycle:left:1",
+            "pixel_xy": [
+              59.85,
+              202.31
+            ],
+            "referring_expression": "the lower-left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the upper-right grid cell",
+            "target": "the upper-right block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the upper-right grid cell",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the upper-right block"
+          },
+          "destination": {
+            "category": "cell",
+            "instance_id": "semantic-reference:upper_right_grid_cell",
+            "referring_expression": "the upper-right grid cell"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 66,
+                "kind": "close",
+                "start": 53
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 66,
+                  "kind": "close",
+                  "start": 53
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b2c5859f905ec816ed0ee7633d691818968a34ae837457c82413aa29bd89aa8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 53,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__jigsaw__clean__16::visual-cycle:right:0",
+            "pixel_xy": [
+              272.99,
+              111.36
+            ],
+            "referring_expression": "the upper-right block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__jigsaw__clean__16/native-stage-2",
+        "step_id": "2ebf377e2a291b8edccdb66158cbeb19551fe7221dbb31a72cf6f37735470761"
+      },
+      "released_wam_condition": "Pick up an outside block on the left with the left arm, and place the block on a correct position with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__jigsaw__clean__16/native-stage-2",
+      "skill_instruction": "Place the second block and pick up the third block.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        163,
+        197
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Carry",
+        "Grasp"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "jigsaw/released/mixed/5",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the lower-left block",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the lower-left block"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 215,
+                "kind": "close",
+                "start": 202
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 215,
+                  "kind": "close",
+                  "start": 202
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b2c5859f905ec816ed0ee7633d691818968a34ae837457c82413aa29bd89aa8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 202,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__jigsaw__clean__16::visual-cycle:left:1",
+            "pixel_xy": [
+              59.85,
+              202.31
+            ],
+            "referring_expression": "the lower-left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "on the upper-right grid cell",
+            "reference": "the upper-right grid cell",
+            "target": "the upper-right block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the upper-right grid cell",
+            "effect_description": "on the upper-right grid cell",
+            "placement_relation": "on the upper-right grid cell",
+            "target": "the upper-right block"
+          },
+          "destination": {
+            "category": "cell",
+            "instance_id": "semantic-reference:upper_right_grid_cell",
+            "referring_expression": "the upper-right grid cell"
+          },
+          "effect_description": "on the upper-right grid cell",
+          "placement_relation": "on the upper-right grid cell",
+          "primitive": "Place",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 66,
+                "kind": "close",
+                "start": 53
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 66,
+                  "kind": "close",
+                  "start": 53
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b2c5859f905ec816ed0ee7633d691818968a34ae837457c82413aa29bd89aa8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 53,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__jigsaw__clean__16::visual-cycle:right:0",
+            "pixel_xy": [
+              272.99,
+              111.36
+            ],
+            "referring_expression": "the upper-right block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__jigsaw__clean__16/native-stage-2",
+        "step_id": "7df956b5879777172ca3f20ec7030d32bcc8ef29e7ea5fce725ba4cd77001e74"
+      },
+      "released_wam_condition": "Pick up an outside block on the left with the left arm, and place the block on a correct position with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__jigsaw__clean__16/native-stage-2",
+      "skill_instruction": "Place the second block and pick up the third block.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        198,
+        215
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Grasp",
+        "Place"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "jigsaw/released/mixed/6",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the central grid cell",
+            "target": "the lower-left block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the central grid cell",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the lower-left block"
+          },
+          "destination": {
+            "category": "cell",
+            "instance_id": "semantic-reference:central_grid_cell",
+            "referring_expression": "the central grid cell"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 215,
+                "kind": "close",
+                "start": 202
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 215,
+                  "kind": "close",
+                  "start": 202
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b2c5859f905ec816ed0ee7633d691818968a34ae837457c82413aa29bd89aa8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 202,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__jigsaw__clean__16::visual-cycle:left:1",
+            "pixel_xy": [
+              59.85,
+              202.31
+            ],
+            "referring_expression": "the lower-left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the lower-right block",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the lower-right block"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 307,
+                "kind": "close",
+                "start": 294
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 307,
+                  "kind": "close",
+                  "start": 294
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b2c5859f905ec816ed0ee7633d691818968a34ae837457c82413aa29bd89aa8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 294,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__jigsaw__clean__16::visual-cycle:right:1",
+            "pixel_xy": [
+              294.69,
+              203.43
+            ],
+            "referring_expression": "the lower-right block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__jigsaw__clean__16/native-stage-3",
+        "step_id": "fe93b53d12cd911aa71986fab9676063506c1062760c1958e7837ca0dc734c8d"
+      },
+      "released_wam_condition": "Place the block on a correct position with the left arm, and pick up an outside block on the right with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__jigsaw__clean__16/native-stage-3",
+      "skill_instruction": "Place the third block and pick up the fourth block.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        216,
+        224
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Carry",
+        "Grasp"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "jigsaw/released/mixed/7",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the central grid cell",
+            "target": "the lower-left block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the central grid cell",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the lower-left block"
+          },
+          "destination": {
+            "category": "cell",
+            "instance_id": "semantic-reference:central_grid_cell",
+            "referring_expression": "the central grid cell"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 215,
+                "kind": "close",
+                "start": 202
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 215,
+                  "kind": "close",
+                  "start": 202
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b2c5859f905ec816ed0ee7633d691818968a34ae837457c82413aa29bd89aa8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 202,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__jigsaw__clean__16::visual-cycle:left:1",
+            "pixel_xy": [
+              59.85,
+              202.31
+            ],
+            "referring_expression": "the lower-left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the lower-right block",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the lower-right block"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 307,
+                "kind": "close",
+                "start": 294
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 307,
+                  "kind": "close",
+                  "start": 294
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b2c5859f905ec816ed0ee7633d691818968a34ae837457c82413aa29bd89aa8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 294,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__jigsaw__clean__16::visual-cycle:right:1",
+            "pixel_xy": [
+              294.69,
+              203.43
+            ],
+            "referring_expression": "the lower-right block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__jigsaw__clean__16/native-stage-3",
+        "step_id": "fe93b53d12cd911aa71986fab9676063506c1062760c1958e7837ca0dc734c8d"
+      },
+      "released_wam_condition": "Place the block on a correct position with the left arm, and pick up an outside block on the right with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__jigsaw__clean__16/native-stage-3",
+      "skill_instruction": "Place the third block and pick up the fourth block.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        225,
+        290
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Carry",
+        "Grasp"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "jigsaw/released/mixed/8",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "on the central grid cell",
+            "reference": "the central grid cell",
+            "target": "the lower-left block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the central grid cell",
+            "effect_description": "on the central grid cell",
+            "placement_relation": "on the central grid cell",
+            "target": "the lower-left block"
+          },
+          "destination": {
+            "category": "cell",
+            "instance_id": "semantic-reference:central_grid_cell",
+            "referring_expression": "the central grid cell"
+          },
+          "effect_description": "on the central grid cell",
+          "placement_relation": "on the central grid cell",
+          "primitive": "Place",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 215,
+                "kind": "close",
+                "start": 202
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 215,
+                  "kind": "close",
+                  "start": 202
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b2c5859f905ec816ed0ee7633d691818968a34ae837457c82413aa29bd89aa8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 202,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__jigsaw__clean__16::visual-cycle:left:1",
+            "pixel_xy": [
+              59.85,
+              202.31
+            ],
+            "referring_expression": "the lower-left block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the lower-right block",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the lower-right block"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 307,
+                "kind": "close",
+                "start": 294
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 307,
+                  "kind": "close",
+                  "start": 294
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b2c5859f905ec816ed0ee7633d691818968a34ae837457c82413aa29bd89aa8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 294,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__jigsaw__clean__16::visual-cycle:right:1",
+            "pixel_xy": [
+              294.69,
+              203.43
+            ],
+            "referring_expression": "the lower-right block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__jigsaw__clean__16/native-stage-3",
+        "step_id": "61fddffd84d297f9a37bbc385304d2225304c1ad9224c978a5038617069231c0"
+      },
+      "released_wam_condition": "Place the block on a correct position with the left arm, and pick up an outside block on the right with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__jigsaw__clean__16/native-stage-3",
+      "skill_instruction": "Place the third block and pick up the fourth block.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        291,
+        307
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Grasp",
+        "Place"
+      ]
+    },
+    {
+      "arguments": {
+        "arm": "right",
+        "object": {
+          "instance_id": "visual-cycle:right:1",
+          "referring_expression": "the lower-right block"
+        },
+        "target": {
+          "category": "cell",
+          "instance_id": "semantic-reference:lower_middle_grid_cell",
+          "referring_expression": "the lower-middle grid cell"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "single_arm",
+      "position_goal": "reach the placement position",
+      "primitive_id": "jigsaw/released/9",
+      "released_step": {
+        "dependency": "none",
+        "left": null,
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the lower-middle grid cell",
+            "target": "the lower-right block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the lower-middle grid cell",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the lower-right block"
+          },
+          "destination": {
+            "category": "cell",
+            "instance_id": "semantic-reference:lower_middle_grid_cell",
+            "referring_expression": "the lower-middle grid cell"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 307,
+                "kind": "close",
+                "start": 294
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 307,
+                  "kind": "close",
+                  "start": 294
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b2c5859f905ec816ed0ee7633d691818968a34ae837457c82413aa29bd89aa8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 294,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__jigsaw__clean__16::visual-cycle:right:1",
+            "pixel_xy": [
+              294.69,
+              203.43
+            ],
+            "referring_expression": "the lower-right block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__jigsaw__clean__16/native-stage-4",
+        "step_id": "3b2b452dc1feddbde714ca868ab2a6523e2a0d0b7464270693d127ef7e192048"
+      },
+      "released_wam_condition": "Place the block on a correct position with the right arm.",
+      "skill_id": "bicoord__jigsaw__clean__16/native-stage-4",
+      "skill_instruction": "Place the fourth block.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        308,
+        316
+      ],
+      "type": "move",
+      "v4_primitive": "Carry"
+    },
+    {
+      "arguments": {
+        "arm": "right",
+        "object": {
+          "instance_id": "visual-cycle:right:1",
+          "referring_expression": "the lower-right block"
+        },
+        "target": {
+          "category": "cell",
+          "instance_id": "semantic-reference:lower_middle_grid_cell",
+          "referring_expression": "the lower-middle grid cell"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "single_arm",
+      "position_goal": "reach the placement position",
+      "primitive_id": "jigsaw/released/10",
+      "released_step": {
+        "dependency": "none",
+        "left": null,
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the lower-middle grid cell",
+            "target": "the lower-right block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the lower-middle grid cell",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the lower-right block"
+          },
+          "destination": {
+            "category": "cell",
+            "instance_id": "semantic-reference:lower_middle_grid_cell",
+            "referring_expression": "the lower-middle grid cell"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 307,
+                "kind": "close",
+                "start": 294
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 307,
+                  "kind": "close",
+                  "start": 294
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b2c5859f905ec816ed0ee7633d691818968a34ae837457c82413aa29bd89aa8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 294,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__jigsaw__clean__16::visual-cycle:right:1",
+            "pixel_xy": [
+              294.69,
+              203.43
+            ],
+            "referring_expression": "the lower-right block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__jigsaw__clean__16/native-stage-4",
+        "step_id": "3b2b452dc1feddbde714ca868ab2a6523e2a0d0b7464270693d127ef7e192048"
+      },
+      "released_wam_condition": "Place the block on a correct position with the right arm.",
+      "skill_id": "bicoord__jigsaw__clean__16/native-stage-4",
+      "skill_instruction": "Place the fourth block.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        317,
+        380
+      ],
+      "type": "move",
+      "v4_primitive": "Carry"
+    },
+    {
+      "arguments": {
+        "arm": "right",
+        "object": {
+          "instance_id": "visual-cycle:right:1",
+          "referring_expression": "the lower-right block"
+        },
+        "target": {
+          "category": "cell",
+          "instance_id": "semantic-reference:lower_middle_grid_cell",
+          "referring_expression": "the lower-middle grid cell"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "single_arm",
+      "placement_relation": "on the lower-middle grid cell",
+      "primitive_id": "jigsaw/released/11",
+      "released_step": {
+        "dependency": "none",
+        "left": null,
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "on the lower-middle grid cell",
+            "reference": "the lower-middle grid cell",
+            "target": "the lower-right block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the lower-middle grid cell",
+            "effect_description": "on the lower-middle grid cell",
+            "placement_relation": "on the lower-middle grid cell",
+            "target": "the lower-right block"
+          },
+          "destination": {
+            "category": "cell",
+            "instance_id": "semantic-reference:lower_middle_grid_cell",
+            "referring_expression": "the lower-middle grid cell"
+          },
+          "effect_description": "on the lower-middle grid cell",
+          "placement_relation": "on the lower-middle grid cell",
+          "primitive": "Place",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 307,
+                "kind": "close",
+                "start": 294
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 307,
+                  "kind": "close",
+                  "start": 294
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "b2c5859f905ec816ed0ee7633d691818968a34ae837457c82413aa29bd89aa8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 294,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__jigsaw__clean__16::visual-cycle:right:1",
+            "pixel_xy": [
+              294.69,
+              203.43
+            ],
+            "referring_expression": "the lower-right block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__jigsaw__clean__16/native-stage-4",
+        "step_id": "55f3909d41b03e177768219aabd081c16f28a00fcee6b54cbbd63b9831701b2f"
+      },
+      "released_wam_condition": "Place the block on a correct position with the right arm.",
+      "skill_id": "bicoord__jigsaw__clean__16/native-stage-4",
+      "skill_instruction": "Place the fourth block.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        381,
+        403
+      ],
+      "type": "place",
+      "v4_primitive": "Place"
+    }
+  ],
+  "object_registry": [
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 66,
+          "kind": "close",
+          "start": 53
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 66,
+            "kind": "close",
+            "start": 53
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "b2c5859f905ec816ed0ee7633d691818968a34ae837457c82413aa29bd89aa8a"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 53,
+      "instance_id": "visual-cycle:left:0",
+      "instance_uid": "bicoord__jigsaw__clean__16::visual-cycle:left:0",
+      "pixel_xy": [
+        73.28,
+        110.35
+      ],
+      "referring_expression": "the upper-left block",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 66,
+          "kind": "close",
+          "start": 53
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 66,
+            "kind": "close",
+            "start": 53
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "b2c5859f905ec816ed0ee7633d691818968a34ae837457c82413aa29bd89aa8a"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 53,
+      "instance_id": "visual-cycle:right:0",
+      "instance_uid": "bicoord__jigsaw__clean__16::visual-cycle:right:0",
+      "pixel_xy": [
+        272.99,
+        111.36
+      ],
+      "referring_expression": "the upper-right block",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "category": "cell",
+      "instance_id": "semantic-reference:middle_left_grid_cell",
+      "referring_expression": "the middle-left grid cell"
+    },
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 215,
+          "kind": "close",
+          "start": 202
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 215,
+            "kind": "close",
+            "start": 202
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "b2c5859f905ec816ed0ee7633d691818968a34ae837457c82413aa29bd89aa8a"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 202,
+      "instance_id": "visual-cycle:left:1",
+      "instance_uid": "bicoord__jigsaw__clean__16::visual-cycle:left:1",
+      "pixel_xy": [
+        59.85,
+        202.31
+      ],
+      "referring_expression": "the lower-left block",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "category": "cell",
+      "instance_id": "semantic-reference:upper_right_grid_cell",
+      "referring_expression": "the upper-right grid cell"
+    },
+    {
+      "category": "cell",
+      "instance_id": "semantic-reference:central_grid_cell",
+      "referring_expression": "the central grid cell"
+    },
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 307,
+          "kind": "close",
+          "start": 294
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 307,
+            "kind": "close",
+            "start": 294
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "b2c5859f905ec816ed0ee7633d691818968a34ae837457c82413aa29bd89aa8a"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 294,
+      "instance_id": "visual-cycle:right:1",
+      "instance_uid": "bicoord__jigsaw__clean__16::visual-cycle:right:1",
+      "pixel_xy": [
+        294.69,
+        203.43
+      ],
+      "referring_expression": "the lower-right block",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "category": "cell",
+      "instance_id": "semantic-reference:lower_middle_grid_cell",
+      "referring_expression": "the lower-middle grid cell"
+    }
+  ],
+  "source_episode": "data/datasets/bicoord_source/jigsaw/demo_clean/data/episode16.hdf5",
+  "instruction": "Pick up two outside blocks Then Place the first block Then Place the second block and pick up the third block Then Place the third block and pick up the fourth block Then Place the fourth block.",
+  "actor_attributes": {},
+  "sources": [
+    {
+      "path": "data/datasets/bicoord_source/jigsaw/demo_clean/data/episode16.hdf5",
+      "sha256": "b2c5859f905ec816ed0ee7633d691818968a34ae837457c82413aa29bd89aa8a"
+    }
+  ]
+}

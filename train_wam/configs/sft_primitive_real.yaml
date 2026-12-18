@@ -1,0 +1,62 @@
+schema: train-wam-wam-real-sft/v1
+batch_size: 16
+num_workers: 4
+learning_rate: 0.0001
+lr_scheduler_type: cosine
+num_epochs: 3
+max_steps: 13818
+log_every: 10
+save_every: 1000
+eval_every: 1000
+eval_on_epoch_end: true
+eval_num_inference_steps: 10
+eval_fixed_sample_seed: 42
+validation_scope: real_episode_heldout_losses_and_fixed_temporal_action_panel
+validation_action_panel: true
+validation_action_panel_max_per_task: 12
+strict_pretrained_load: true
+checkpoint_selection_metric: action_l2
+checkpoint_retention: best_and_last
+gradient_accumulation_steps: 1
+mixed_precision: bf16
+seed: 42
+max_grad_norm: 1.0
+weight_decay: 0.01
+resume: outputs/primitivewam/runs/real_primitive_7_sft_20261120/train/checkpoints/state/step_008000
+data:
+  train:
+    _target_: train_wam.data.real_dataset.RealPrimitiveWAMDataset
+    supervise_endpoint_padding: true
+    root: data/datasets/real_primitive_8
+    index: train_index.jsonl
+    normalization: train_wam/configs/data/normalization_real.json
+    pretrained_norm_stats: train_wam/configs/data/normalization_real.json
+    encode_text_online: false
+    condition_cache: data/datasets/real_primitive_8/text_cache
+    training_authorization: 'Explicit user authorization 2026-11-20: resume previous
+      training on real_primitive_8'
+  val:
+    supervise_endpoint_padding: false
+    _target_: train_wam.data.real_dataset.RealPrimitiveWAMDataset
+    root: data/datasets/real_primitive_8
+    index: validation_index.jsonl
+    normalization: train_wam/configs/data/normalization_real.json
+    pretrained_norm_stats: train_wam/configs/data/normalization_real.json
+    encode_text_online: false
+    condition_cache: data/datasets/real_primitive_8/text_cache
+    training_authorization: 'Explicit user authorization 2026-11-20: resume previous
+      training on real_primitive_8'
+model:
+  model_id: data_public/data_models/Wan2.2-TI2V-5B
+  tokenizer_model_id: data_public/data_models/Wan2.1-T2V-1.3B
+  redirect_common_files: false
+  load_text_encoder: false
+  action_dit_pretrained_path: data_public/data_models/WAM/SparseActionDiT_cond_0_4_8_12_16_20_24_28_Wan22_alphascale_1024hdim.pt
+  mot_checkpoint_mixed_attn: false
+wandb:
+  enabled: true
+  workspace: null
+  project: wam
+  name: real_primitive_8_resume_20261120
+  group: null
+  mode: online

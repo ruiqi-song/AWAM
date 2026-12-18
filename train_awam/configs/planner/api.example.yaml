@@ -1,0 +1,20 @@
+schema: awam-api-planner-config-v1
+planner:
+  backend: api
+  # RPent resolves provider-prefixed IDs through its native API model factory.
+  model:
+    path: openai-chat:gpt-5.6-sol
+  # A direct key is supported for local experiments. Do not commit a real key.
+  # Set OPENAI_API_KEY in the environment; do not store it here.
+  base_url: https://api.example.com/v1
+  # This OpenAI-compatible gateway rejects continued native tool-role history.
+  # The gateway implements Chat Completions max_tokens, not max_completion_tokens.
+  legacy_max_tokens: true
+  # Retry the exact same native RPent request on pre-usage gateway failures.
+  request_retries: 2
+  # Minimum retry backoff; ordinary successful turns are not delayed.
+  request_interval_seconds: 1
+  # Diagnostic only: isolate gateway rejection by exact RPent tool schema.
+  # Legacy adapter fields below are accepted for old manifests but ignored by
+  # the native RPent request path. RPent owns history, tools and model settings.
+  omit_parallel_tool_calls: false

@@ -1,0 +1,629 @@
+{
+  "records": [
+    {
+      "arguments": {
+        "arm": "right",
+        "object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the roller"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "single_arm",
+      "primitive_id": "fetch_block_with_roller/released/0",
+      "released_step": {
+        "dependency": "none",
+        "left": null,
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the roller",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the roller"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 65,
+                "kind": "close",
+                "start": 52
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 65,
+                  "kind": "close",
+                  "start": 52
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "4aa45fac57d874064c438e7125e8811ccca8a1a0c31a59fe08de8eaae0ca6e8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 52,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__fetch_block_with_roller__clean__31::visual-cycle:right:0",
+            "pixel_xy": [
+              291.49,
+              111.5
+            ],
+            "referring_expression": "the roller",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__fetch_block_with_roller__clean__31/native-stage-0",
+        "step_id": "06cc0b6bdbf2dca630ea4701a6f7afe9c98811451d6c3397e56e11b4cfe883fd"
+      },
+      "released_wam_condition": "Grab the stick and push the block that is under the table out with the stick with the right arm.",
+      "skill_id": "bicoord__fetch_block_with_roller__clean__31/native-stage-0",
+      "skill_instruction": "Use the stick to push the block that is under the table out from the under-table area.",
+      "skill_name": "arrange_objects",
+      "source_interval": [
+        0,
+        65
+      ],
+      "type": "grasp",
+      "v4_primitive": "Grasp"
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "fetch_block_with_roller/released/mixed/1",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the block",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the block"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 158,
+                "kind": "close",
+                "start": 145
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 158,
+                  "kind": "close",
+                  "start": 145
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "4aa45fac57d874064c438e7125e8811ccca8a1a0c31a59fe08de8eaae0ca6e8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 145,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__fetch_block_with_roller__clean__31::visual-cycle:left:0",
+            "pixel_xy": [
+              65.0,
+              104.57
+            ],
+            "referring_expression": "the block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "maintain control of the object",
+            "reference": null,
+            "target": "the roller",
+            "tool": null
+          },
+          "arguments": {
+            "effect_description": "maintain control of the object",
+            "hold_interval": "throughout the accompanying manipulation",
+            "hold_relation": "maintain control of the object",
+            "target": "the roller"
+          },
+          "effect_description": "maintain control of the object",
+          "hold_interval": "throughout the accompanying manipulation",
+          "hold_relation": "maintain control of the object",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 65,
+                "kind": "close",
+                "start": 52
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 65,
+                  "kind": "close",
+                  "start": 52
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "4aa45fac57d874064c438e7125e8811ccca8a1a0c31a59fe08de8eaae0ca6e8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 52,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__fetch_block_with_roller__clean__31::visual-cycle:right:0",
+            "pixel_xy": [
+              291.49,
+              111.5
+            ],
+            "referring_expression": "the roller",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__fetch_block_with_roller__clean__31/native-stage-1",
+        "step_id": "cd75faa90e5267299a017399dd4d3adca825198a9f86dd5925b571c6ff14f229"
+      },
+      "released_wam_condition": "Pick up the block and place it stably on the table surface with the left arm, and keep still with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__fetch_block_with_roller__clean__31/native-stage-1",
+      "skill_instruction": "Pick up the block to place it stably on the table surface.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        66,
+        167
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Grasp",
+        "Hold"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "fetch_block_with_roller/released/mixed/2",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the block",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the block"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 158,
+                "kind": "close",
+                "start": 145
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 158,
+                  "kind": "close",
+                  "start": 145
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "4aa45fac57d874064c438e7125e8811ccca8a1a0c31a59fe08de8eaae0ca6e8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 145,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__fetch_block_with_roller__clean__31::visual-cycle:left:0",
+            "pixel_xy": [
+              65.0,
+              104.57
+            ],
+            "referring_expression": "the block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "maintain control of the object",
+            "reference": null,
+            "target": "the roller",
+            "tool": null
+          },
+          "arguments": {
+            "effect_description": "maintain control of the object",
+            "hold_interval": "throughout the accompanying manipulation",
+            "hold_relation": "maintain control of the object",
+            "target": "the roller"
+          },
+          "effect_description": "maintain control of the object",
+          "hold_interval": "throughout the accompanying manipulation",
+          "hold_relation": "maintain control of the object",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 65,
+                "kind": "close",
+                "start": 52
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 65,
+                  "kind": "close",
+                  "start": 52
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "4aa45fac57d874064c438e7125e8811ccca8a1a0c31a59fe08de8eaae0ca6e8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 52,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__fetch_block_with_roller__clean__31::visual-cycle:right:0",
+            "pixel_xy": [
+              291.49,
+              111.5
+            ],
+            "referring_expression": "the roller",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__fetch_block_with_roller__clean__31/native-stage-1",
+        "step_id": "cd75faa90e5267299a017399dd4d3adca825198a9f86dd5925b571c6ff14f229"
+      },
+      "released_wam_condition": "Pick up the block and place it stably on the table surface with the left arm, and keep still with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__fetch_block_with_roller__clean__31/native-stage-1",
+      "skill_instruction": "Pick up the block to place it stably on the table surface.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        168,
+        198
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Grasp",
+        "Hold"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "fetch_block_with_roller/released/mixed/3",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the block",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the block"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 158,
+                "kind": "close",
+                "start": 145
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 158,
+                  "kind": "close",
+                  "start": 145
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "4aa45fac57d874064c438e7125e8811ccca8a1a0c31a59fe08de8eaae0ca6e8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 145,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__fetch_block_with_roller__clean__31::visual-cycle:left:0",
+            "pixel_xy": [
+              65.0,
+              104.57
+            ],
+            "referring_expression": "the block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "maintain control of the object",
+            "reference": null,
+            "target": "the roller",
+            "tool": null
+          },
+          "arguments": {
+            "effect_description": "maintain control of the object",
+            "hold_interval": "throughout the accompanying manipulation",
+            "hold_relation": "maintain control of the object",
+            "target": "the roller"
+          },
+          "effect_description": "maintain control of the object",
+          "hold_interval": "throughout the accompanying manipulation",
+          "hold_relation": "maintain control of the object",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 65,
+                "kind": "close",
+                "start": 52
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 65,
+                  "kind": "close",
+                  "start": 52
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "4aa45fac57d874064c438e7125e8811ccca8a1a0c31a59fe08de8eaae0ca6e8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 52,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__fetch_block_with_roller__clean__31::visual-cycle:right:0",
+            "pixel_xy": [
+              291.49,
+              111.5
+            ],
+            "referring_expression": "the roller",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__fetch_block_with_roller__clean__31/native-stage-1",
+        "step_id": "cd75faa90e5267299a017399dd4d3adca825198a9f86dd5925b571c6ff14f229"
+      },
+      "released_wam_condition": "Pick up the block and place it stably on the table surface with the left arm, and keep still with the right arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__fetch_block_with_roller__clean__31/native-stage-1",
+      "skill_instruction": "Pick up the block to place it stably on the table surface.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        199,
+        215
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Grasp",
+        "Hold"
+      ]
+    },
+    {
+      "arguments": {
+        "arm": "right",
+        "object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the roller"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "single_arm",
+      "primitive_id": "fetch_block_with_roller/released/4",
+      "released_step": {
+        "dependency": "none",
+        "left": null,
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "maintain control of the object",
+            "reference": null,
+            "target": "the roller",
+            "tool": null
+          },
+          "arguments": {
+            "effect_description": "maintain control of the object",
+            "hold_interval": "throughout the accompanying manipulation",
+            "hold_relation": "maintain control of the object",
+            "target": "the roller"
+          },
+          "effect_description": "maintain control of the object",
+          "hold_interval": "throughout the accompanying manipulation",
+          "hold_relation": "maintain control of the object",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 65,
+                "kind": "close",
+                "start": 52
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 65,
+                  "kind": "close",
+                  "start": 52
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "4aa45fac57d874064c438e7125e8811ccca8a1a0c31a59fe08de8eaae0ca6e8a"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 52,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__fetch_block_with_roller__clean__31::visual-cycle:right:0",
+            "pixel_xy": [
+              291.49,
+              111.5
+            ],
+            "referring_expression": "the roller",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__fetch_block_with_roller__clean__31/native-stage-1",
+        "step_id": "e493f6b968ab8780c15ca64ae4ab2f5a86b99def7d2739a389e95dd48126b355"
+      },
+      "released_wam_condition": "Keep still with the right arm.",
+      "skill_id": "bicoord__fetch_block_with_roller__clean__31/native-stage-1",
+      "skill_instruction": "Pick up the block to place it stably on the table surface.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        216,
+        221
+      ],
+      "type": "hold",
+      "v4_primitive": "Hold"
+    }
+  ],
+  "object_registry": [
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 65,
+          "kind": "close",
+          "start": 52
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 65,
+            "kind": "close",
+            "start": 52
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "4aa45fac57d874064c438e7125e8811ccca8a1a0c31a59fe08de8eaae0ca6e8a"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 52,
+      "instance_id": "visual-cycle:right:0",
+      "instance_uid": "bicoord__fetch_block_with_roller__clean__31::visual-cycle:right:0",
+      "pixel_xy": [
+        291.49,
+        111.5
+      ],
+      "referring_expression": "the roller",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 158,
+          "kind": "close",
+          "start": 145
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 158,
+            "kind": "close",
+            "start": 145
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "4aa45fac57d874064c438e7125e8811ccca8a1a0c31a59fe08de8eaae0ca6e8a"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 145,
+      "instance_id": "visual-cycle:left:0",
+      "instance_uid": "bicoord__fetch_block_with_roller__clean__31::visual-cycle:left:0",
+      "pixel_xy": [
+        65.0,
+        104.57
+      ],
+      "referring_expression": "the block",
+      "visibility_gate": "REVIEW_REQUIRED"
+    }
+  ],
+  "source_episode": "data/datasets/bicoord_source/fetch_block_with_roller/demo_clean/data/episode31.hdf5",
+  "instruction": "Use the stick to push the block that is under the table out from the under-table area Then Pick up the block to place it stably on the table surface.",
+  "actor_attributes": {},
+  "sources": [
+    {
+      "path": "data/datasets/bicoord_source/fetch_block_with_roller/demo_clean/data/episode31.hdf5",
+      "sha256": "4aa45fac57d874064c438e7125e8811ccca8a1a0c31a59fe08de8eaae0ca6e8a"
+    }
+  ]
+}

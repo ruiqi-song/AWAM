@@ -1,0 +1,235 @@
+{
+  "actor_attributes": {},
+  "instruction": "Move the block from the current bowl into another bowl, then take the bowl with the block to the designated grey area.",
+  "object_registry": [
+    {
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+      "instance_id": "semantic-role:b908abd2c4a8990d396c",
+      "referring_expression": "the bowl on the left"
+    },
+    {
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+      "instance_id": "semantic-role:29312db6d051b1659078",
+      "referring_expression": "the bowl on the right"
+    },
+    {
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+      "instance_id": "semantic-role:03569241cbcf3fe27ade",
+      "referring_expression": "the left bowl"
+    },
+    {
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+      "instance_id": "semantic-role:80dbda92fe5d56cd81ae",
+      "referring_expression": "the right bowl"
+    },
+    {
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+      "instance_id": "semantic-role:c7a45c88a422c78cf46d",
+      "referring_expression": "the middle in the air"
+    },
+    {
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+      "instance_id": "semantic-role:719d8197b7dae638d11c",
+      "referring_expression": "the bowl"
+    },
+    {
+      "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+      "instance_id": "semantic-role:37c4c438de4a0d3d5c5a",
+      "referring_expression": "the designated gray area"
+    }
+  ],
+  "records": [
+    {
+      "arguments": {
+        "left_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:b908abd2c4a8990d396c",
+          "referring_expression": "the bowl on the left"
+        },
+        "right_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:29312db6d051b1659078",
+          "referring_expression": "the bowl on the right"
+        }
+      },
+      "binding_provider": "corrected_train_source_semantic_role",
+      "primitive_id": "handover_block_with_bowls/corrected/0",
+      "released_step": {
+        "dependency": "parallel",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "controller": "left",
+          "instruction_template": "grasp.pick_up/v1",
+          "primitive": "Grasp",
+          "target": "the bowl on the left",
+          "termination_contract": {
+            "end": "stable control established",
+            "excludes": [
+              "destination transport"
+            ],
+            "goal": "establish stable control",
+            "start": "goal-directed acquisition approach"
+          }
+        },
+        "local_execution_goal": "Pick up the bowl on the left with the left arm and pick up the bowl on the right with the right arm.",
+        "ontology": "primitivewam-v11-control-goal-ontology/v3",
+        "right": {
+          "controller": "right",
+          "instruction_template": "grasp.pick_up/v1",
+          "primitive": "Grasp",
+          "target": "the bowl on the right",
+          "termination_contract": {
+            "end": "stable control established",
+            "excludes": [
+              "destination transport"
+            ],
+            "goal": "establish stable control",
+            "start": "goal-directed acquisition approach"
+          }
+        },
+        "schema_version": "11.0",
+        "step_id": "7ee9bb58a1ac7dd1c9c979d1c7db8e30f8508c3c2a75a05b7661a8acb4ef7524"
+      },
+      "released_wam_condition": "Pick up the bowl on the left with the left arm and pick up the bowl on the right with the right arm.",
+      "source_interval": [
+        0,
+        64
+      ],
+      "type": "Grasp+Grasp"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:03569241cbcf3fe27ade",
+          "referring_expression": "the left bowl"
+        },
+        "left_reference": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:80dbda92fe5d56cd81ae",
+          "referring_expression": "the right bowl"
+        },
+        "right_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:80dbda92fe5d56cd81ae",
+          "referring_expression": "the right bowl"
+        },
+        "right_reference": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:c7a45c88a422c78cf46d",
+          "referring_expression": "the middle in the air"
+        }
+      },
+      "binding_provider": "corrected_train_source_semantic_role",
+      "primitive_id": "handover_block_with_bowls/corrected/1",
+      "released_step": {
+        "dependency": "asymmetric",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": {
+          "contents": "the block",
+          "instruction_template": "pour.contents_to_receiver/v2",
+          "primitive": "Pour",
+          "receiver_container": "the right bowl",
+          "source": "the left bowl",
+          "termination_contract": {
+            "end": "the required contents transfer is established",
+            "excludes": [
+              "source acquisition",
+              "unverified generic tilting"
+            ],
+            "goal": "transfer the grounded contents from source to receiver",
+            "start": "controlled source begins the transfer motion"
+          },
+          "transfer_goal": {
+            "instruction": "transfer the block into the right bowl"
+          }
+        },
+        "local_execution_goal": "Pour the block from the left bowl into the right bowl with the left arm while you move the right bowl to the middle in the air with the right arm.",
+        "ontology": "primitivewam-v12-control-goal-ontology/v1",
+        "right": {
+          "destination": "the middle in the air",
+          "instruction_template": "carry.move_to_destination/v2",
+          "position_goal": {
+            "instruction": "reach the receiving region while retaining bowl control"
+          },
+          "primitive": "Carry",
+          "reference_relation": "to",
+          "target": "the right bowl",
+          "termination_contract": {
+            "end": "intermediate destination reached with control retained",
+            "excludes": [
+              "empty-arm motion",
+              "final placement transport"
+            ],
+            "goal": "controlled transport to an independently useful intermediate destination",
+            "start": "stable control plus purposeful intermediate transport"
+          }
+        },
+        "schema_version": "12.0",
+        "step_id": "083fc18cddac42cb9137027b1f675f7a3ae3227a7ae776d500e7386effd9bcfb"
+      },
+      "released_wam_condition": "Pour the block from the left bowl into the right bowl with the left arm while you move the right bowl to the middle in the air with the right arm.",
+      "source_interval": [
+        65,
+        106
+      ],
+      "type": "Pour+Carry"
+    },
+    {
+      "arguments": {
+        "right_object": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:719d8197b7dae638d11c",
+          "referring_expression": "the bowl"
+        },
+        "right_reference": {
+          "binding_status": "SEMANTIC_ROLE_ONLY_NOT_CURRENT_STATE",
+          "instance_id": "semantic-role:37c4c438de4a0d3d5c5a",
+          "referring_expression": "the designated gray area"
+        }
+      },
+      "binding_provider": "corrected_train_source_semantic_role",
+      "primitive_id": "handover_block_with_bowls/corrected/2",
+      "released_step": {
+        "dependency": "none",
+        "instruction_template": "primitivewam.bimanual_composition/v2",
+        "left": null,
+        "local_execution_goal": "Place the bowl in the designated gray area with the right arm.",
+        "ontology": "primitivewam-v11-control-goal-ontology/v3",
+        "right": {
+          "destination": "the designated gray area",
+          "instruction_template": "place.target_relation/v2",
+          "placement_relation": {
+            "instruction": "in the designated gray area"
+          },
+          "primitive": "Place",
+          "reference_relation": "in",
+          "target": "the bowl",
+          "termination_contract": {
+            "end": "final relation, release, and stabilization established",
+            "excludes": [
+              "independent intermediate transport"
+            ],
+            "goal": "establish the final relation, release, and stabilize",
+            "start": "final-destination transport after stable control"
+          }
+        },
+        "schema_version": "11.0",
+        "step_id": "3b9bf7535ea527b29ed5ee845a1177c7f597c638ee44a00cdf1993aac1c67ca9"
+      },
+      "released_wam_condition": "Place the bowl in the designated gray area with the right arm.",
+      "source_interval": [
+        107,
+        169
+      ],
+      "type": "Place"
+    }
+  ],
+  "source_episode": 1,
+  "sources": [
+    {
+      "path": "data/datasets/primitivewam_13/samples.jsonl",
+      "sha256": "15211a596108aa4f6c670837eddc2b8ef697f856725c3553e25234c34e6b56a7"
+    }
+  ]
+}

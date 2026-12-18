@@ -1,0 +1,1140 @@
+{
+  "task": "sort_nesting_dolls_by_size",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Arrange the five nesting dolls in a row from left to right, from smallest to largest.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+  "skills": [
+    {
+      "skill_name": "arrange_objects",
+      "start_frame": 0,
+      "end_frame": 718,
+      "arguments": {
+        "objects": "all five nesting dolls",
+        "relation": "from smallest to largest in a row from left to right"
+      },
+      "instruction": "Arrange all five nesting dolls from smallest to largest in a row from left to right."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 719,
+      "end_frame": 747,
+      "arguments": {},
+      "instruction": ""
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        33
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          83
+        ],
+        "right": [
+          0,
+          33
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 83,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 33,
+          "arguments": {
+            "target": "the smallest nesting doll",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the smallest nesting doll"
+        }
+      },
+      "instruction": "Grasp the smallest nesting doll with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the smallest nesting doll"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the smallest nesting doll"
+        }
+      }
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        34,
+        83
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          83
+        ],
+        "right": [
+          34,
+          83
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 83,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 34,
+          "end_frame": 83,
+          "arguments": {
+            "placement_relation": "in the middle of the table",
+            "target": "the smallest nesting doll",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Place",
+          "object": "the smallest nesting doll",
+          "reference": "in the middle of the table"
+        }
+      },
+      "instruction": "Place the smallest nesting doll in the middle of the table with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Place",
+          "object": "the smallest nesting doll",
+          "reference": "in the middle of the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Place",
+          "object": "the smallest nesting doll",
+          "reference": "in the middle of the table"
+        }
+      }
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        84,
+        131
+      ],
+      "source_segments": {
+        "left": [
+          84,
+          131
+        ],
+        "right": [
+          84,
+          131
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 84,
+          "end_frame": 131,
+          "arguments": {
+            "target": "the smallest nesting doll",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 84,
+          "end_frame": 131,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the smallest nesting doll"
+        }
+      },
+      "instruction": "Grasp the smallest nesting doll with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the smallest nesting doll"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the smallest nesting doll"
+        }
+      }
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "episode": 0,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        132,
+        177
+      ],
+      "source_segments": {
+        "left": [
+          132,
+          177
+        ],
+        "right": [
+          132,
+          177
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 132,
+          "end_frame": 177,
+          "arguments": {
+            "placement_relation": "at the leftmost position of the sorting row",
+            "target": "the smallest nesting doll",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 132,
+          "end_frame": 177,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the smallest nesting doll",
+          "reference": "at the leftmost position of the sorting row"
+        }
+      },
+      "instruction": "Precisely place the smallest nesting doll at the leftmost position of the sorting row with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the smallest nesting doll",
+          "reference": "at the leftmost position of the sorting row"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the smallest nesting doll",
+          "reference": "at the leftmost position of the sorting row"
+        }
+      }
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "episode": 0,
+      "split": "train",
+      "card": 5,
+      "interval": [
+        178,
+        225
+      ],
+      "source_segments": {
+        "left": [
+          178,
+          225
+        ],
+        "right": [
+          178,
+          225
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 178,
+          "end_frame": 225,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 178,
+          "end_frame": 225,
+          "arguments": {
+            "target": "the second-smallest nesting doll",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the second-smallest nesting doll"
+        }
+      },
+      "instruction": "Grasp the second-smallest nesting doll with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the second-smallest nesting doll"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the second-smallest nesting doll"
+        }
+      }
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "episode": 0,
+      "split": "train",
+      "card": 6,
+      "interval": [
+        226,
+        270
+      ],
+      "source_segments": {
+        "left": [
+          226,
+          270
+        ],
+        "right": [
+          226,
+          270
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 226,
+          "end_frame": 270,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 226,
+          "end_frame": 270,
+          "arguments": {
+            "placement_relation": "in the middle of the table",
+            "target": "the second-smallest nesting doll",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Place",
+          "object": "the second-smallest nesting doll",
+          "reference": "in the middle of the table"
+        }
+      },
+      "instruction": "Place the second-smallest nesting doll in the middle of the table with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Place",
+          "object": "the second-smallest nesting doll",
+          "reference": "in the middle of the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Place",
+          "object": "the second-smallest nesting doll",
+          "reference": "in the middle of the table"
+        }
+      }
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "episode": 0,
+      "split": "train",
+      "card": 7,
+      "interval": [
+        271,
+        319
+      ],
+      "source_segments": {
+        "left": [
+          271,
+          319
+        ],
+        "right": [
+          271,
+          319
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 271,
+          "end_frame": 319,
+          "arguments": {
+            "target": "the second-smallest nesting doll",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 271,
+          "end_frame": 319,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the second-smallest nesting doll"
+        }
+      },
+      "instruction": "Grasp the second-smallest nesting doll with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the second-smallest nesting doll"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the second-smallest nesting doll"
+        }
+      }
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "episode": 0,
+      "split": "train",
+      "card": 8,
+      "interval": [
+        320,
+        359
+      ],
+      "source_segments": {
+        "left": [
+          320,
+          359
+        ],
+        "right": [
+          320,
+          359
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 320,
+          "end_frame": 359,
+          "arguments": {
+            "placement_relation": "to the right of the smallest nesting doll",
+            "target": "the second-smallest nesting doll",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 320,
+          "end_frame": 359,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the second-smallest nesting doll",
+          "reference": "to the right of the smallest nesting doll"
+        }
+      },
+      "instruction": "Precisely place the second-smallest nesting doll to the right of the smallest nesting doll with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the second-smallest nesting doll",
+          "reference": "to the right of the smallest nesting doll"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the second-smallest nesting doll",
+          "reference": "to the right of the smallest nesting doll"
+        }
+      }
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "episode": 0,
+      "split": "train",
+      "card": 9,
+      "interval": [
+        360,
+        406
+      ],
+      "source_segments": {
+        "left": [
+          360,
+          406
+        ],
+        "right": [
+          360,
+          406
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 360,
+          "end_frame": 406,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 360,
+          "end_frame": 406,
+          "arguments": {
+            "target": "the middle-sized nesting doll",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the middle-sized nesting doll"
+        }
+      },
+      "instruction": "Grasp the middle-sized nesting doll with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the middle-sized nesting doll"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the middle-sized nesting doll"
+        }
+      }
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "episode": 0,
+      "split": "train",
+      "card": 10,
+      "interval": [
+        407,
+        455
+      ],
+      "source_segments": {
+        "left": [
+          407,
+          455
+        ],
+        "right": [
+          407,
+          455
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 407,
+          "end_frame": 455,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 407,
+          "end_frame": 455,
+          "arguments": {
+            "placement_relation": "to the right of the second-smallest nesting doll",
+            "target": "a middle-sized nesting doll",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "a middle-sized nesting doll",
+          "reference": "to the right of the second-smallest nesting doll"
+        }
+      },
+      "instruction": "Precisely place a middle-sized nesting doll to the right of the second-smallest nesting doll with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "a middle-sized nesting doll",
+          "reference": "to the right of the second-smallest nesting doll"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "a middle-sized nesting doll",
+          "reference": "to the right of the second-smallest nesting doll"
+        }
+      }
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "episode": 0,
+      "split": "train",
+      "card": 11,
+      "interval": [
+        456,
+        501
+      ],
+      "source_segments": {
+        "left": [
+          456,
+          501
+        ],
+        "right": [
+          456,
+          501
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 456,
+          "end_frame": 501,
+          "arguments": {
+            "target": "the second-largest nesting doll",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 456,
+          "end_frame": 501,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the second-largest nesting doll"
+        }
+      },
+      "instruction": "Grasp the second-largest nesting doll with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the second-largest nesting doll"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the second-largest nesting doll"
+        }
+      }
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "episode": 0,
+      "split": "train",
+      "card": 12,
+      "interval": [
+        502,
+        547
+      ],
+      "source_segments": {
+        "left": [
+          502,
+          547
+        ],
+        "right": [
+          502,
+          547
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 502,
+          "end_frame": 547,
+          "arguments": {
+            "placement_relation": "in the middle of the table",
+            "target": "the second-largest nesting doll",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 502,
+          "end_frame": 547,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Place",
+          "object": "the second-largest nesting doll",
+          "reference": "in the middle of the table"
+        }
+      },
+      "instruction": "Place the second-largest nesting doll in the middle of the table with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Place",
+          "object": "the second-largest nesting doll",
+          "reference": "in the middle of the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Place",
+          "object": "the second-largest nesting doll",
+          "reference": "in the middle of the table"
+        }
+      }
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "episode": 0,
+      "split": "train",
+      "card": 13,
+      "interval": [
+        548,
+        592
+      ],
+      "source_segments": {
+        "left": [
+          548,
+          592
+        ],
+        "right": [
+          548,
+          592
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 548,
+          "end_frame": 592,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 548,
+          "end_frame": 592,
+          "arguments": {
+            "target": "the second-largest nesting doll",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the second-largest nesting doll"
+        }
+      },
+      "instruction": "Grasp the second-largest nesting doll with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the second-largest nesting doll"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the second-largest nesting doll"
+        }
+      }
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "episode": 0,
+      "split": "train",
+      "card": 14,
+      "interval": [
+        593,
+        633
+      ],
+      "source_segments": {
+        "left": [
+          593,
+          747
+        ],
+        "right": [
+          593,
+          633
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 593,
+          "end_frame": 747,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 593,
+          "end_frame": 633,
+          "arguments": {
+            "placement_relation": "to the right of the third-smallest nesting doll",
+            "target": "the second-largest nesting doll",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the second-largest nesting doll",
+          "reference": "to the right of the third-smallest nesting doll"
+        }
+      },
+      "instruction": "Precisely place the second-largest nesting doll to the right of the third-smallest nesting doll with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the second-largest nesting doll",
+          "reference": "to the right of the third-smallest nesting doll"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the second-largest nesting doll",
+          "reference": "to the right of the third-smallest nesting doll"
+        }
+      }
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "episode": 0,
+      "split": "train",
+      "card": 15,
+      "interval": [
+        634,
+        676
+      ],
+      "source_segments": {
+        "left": [
+          593,
+          747
+        ],
+        "right": [
+          634,
+          676
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 593,
+          "end_frame": 747,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 634,
+          "end_frame": 676,
+          "arguments": {
+            "target": "the largest nesting doll",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the largest nesting doll"
+        }
+      },
+      "instruction": "Grasp the largest nesting doll with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the largest nesting doll"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the largest nesting doll"
+        }
+      }
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "episode": 0,
+      "split": "train",
+      "card": 16,
+      "interval": [
+        677,
+        718
+      ],
+      "source_segments": {
+        "left": [
+          593,
+          747
+        ],
+        "right": [
+          677,
+          718
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 593,
+          "end_frame": 747,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 677,
+          "end_frame": 718,
+          "arguments": {
+            "placement_relation": "at the rightmost position of the sorting row",
+            "target": "the largest nesting doll",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the largest nesting doll",
+          "reference": "at the rightmost position of the sorting row"
+        }
+      },
+      "instruction": "Precisely place the largest nesting doll at the rightmost position of the sorting row with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the largest nesting doll",
+          "reference": "at the rightmost position of the sorting row"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__sort_nesting_dolls_by_size__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "9104dd06df2fee39243338cfa2128329b2718d5a1967d40caa0f3fcd3c5296ba",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the largest nesting doll",
+          "reference": "at the rightmost position of the sorting row"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "a middle-sized nesting doll",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "the largest nesting doll",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_2",
+      "referring_expression": "the middle-sized nesting doll",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_3",
+      "referring_expression": "the second-largest nesting doll",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_4",
+      "referring_expression": "the second-smallest nesting doll",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_5",
+      "referring_expression": "the smallest nesting doll",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

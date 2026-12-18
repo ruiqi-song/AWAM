@@ -1,0 +1,23 @@
+{
+  "schema": "awam-primitive-deployment/v1",
+  "benchmark": "robodojo",
+  "language_condition": "primitive",
+  "sim_task": "robotwin_wam_3cam_384_1e-4",
+  "inference_mode": "one_pass_future_cache",
+  "camera_codec": "robodojo-native-antialias/v1",
+  "action_shape": [
+    32,
+    14
+  ],
+  "checkpoint_sha256": "aa52cc80fd31749e784c782efefbaef628b3e3f2eda99c11c8a3b79890e452f7",
+  "normalization_sha256": "fdf8334cdfe02be5b1e2ffd982f95c10a286f5e9a5bceccf7b23fa646f6388c0",
+  "dataset_manifest_sha256": "460468ff0317c7ebf64cf52afbabf97ce084033315e707505c34c42f930cd0a7",
+  "checkpoint": "ckpts/primitive9_balance_ab_20261120/last.pt",
+  "dataset_stats": "train_wam/configs/data/normalization_robodojo.json",
+  "model_base": "ckpts",
+  "memory": "train_awam/data/prior_memory_robodojo",
+  "execution_steps": 28,
+  "checkpoint_step": 10000,
+  "training_lineage_evidence": "User-selected primitive9_balance_ab_20261120/last.pt; step=10000 verified from checkpoint and last.json. Fixed RoboDojo normalization retained; original training recipe not supplied.",
+  "validation_scope": "Pinned official evaluator; one episode per task; Stage1 joint WAM/PHead diagnostics only"
+}

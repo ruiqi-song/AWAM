@@ -1,0 +1,43 @@
+{
+  "restored_tasks": [
+    "cook",
+    "exchange_pots",
+    "put_objects_cabinet"
+  ],
+  "source": "outputs/bicoord_v13_best_five_tasks_50_20261118/memory",
+  "source_manifest_sha256": "679ff2d4bfaab89ae5763c3b6c72cb40c398b768ac8bc1f67a79749c9b699845",
+  "retained_current_modified_markdown": {
+    "MEMORY.md": {
+      "nov18_sha256": "8f5ad3f276bd4d63eef13188cf75c1e972c1e45d468b2b68814f3ce1a8daa420",
+      "current_sha256": "9055beb99234b1ed2f5b10fa3f0f9dfde0e777d93945c9b4dba89d879e6da613"
+    },
+    "global/failure.md": {
+      "nov18_sha256": "68f86c91788000b1538e88e1d60c4825e2447b27722d83c9cba78e17f8cc9bf7",
+      "current_sha256": "2a93cac9f5a4efe8cc10168b7c46fd22da7c89c7a315cd4d819a3568fa07f227"
+    },
+    "global/perception.md": {
+      "nov18_sha256": "f24c3d8f3ab23f7d1fa488fce47b7948aec2cc0e8014849c64ddd0982e25b1f1",
+      "current_sha256": "99e387f8cb9b1b9368f8ddb06912a7df3ec37dd26b9a5426c1a297f4b9e5bb00"
+    },
+    "global/strategy.md": {
+      "nov18_sha256": "e97d1fec5ceb6e22c3e421449ab044a33033b35b8ca3fb89027a2976c2bfb9e1",
+      "current_sha256": "98695489af6da757b9b38a4893bd023a5a6f2cc7db32c5605903cb3f8b4dd0e2"
+    },
+    "task-family/task-family_bicoord_prior_tcollect_pens.md": {
+      "nov18_sha256": "5c64474c3354325fff354e468d8cd55a284940ef907d15a8f5516e3641bcef9e",
+      "current_sha256": "a104e955684ef12a34f4b1dabe05f6f334668bd08b5bc4a79825f189215484c9"
+    },
+    "task-family/task-family_bicoord_prior_tfetch_block_with_roller.md": {
+      "nov18_sha256": "262cdfed38a6f5ae29492b8977464f54e18ef89dcc1f51e048e4de223dad8128",
+      "current_sha256": "0eeba9fd53d663458bf9b79eedf970dd13a0997666d1ef217f627417b322de6a"
+    },
+    "task-family/task-family_bicoord_prior_tjigsaw.md": {
+      "nov18_sha256": "7ec05b2be8d01f9e2f008277685fd702ef32765f393388aedaeeba9f9f9c13aa",
+      "current_sha256": "beedd7ec9a993d75d1488ec0a1280ea4df052e57fbf0cf84291f85d7b252d150"
+    }
+  },
+  "preserved_current15_and_global": true,
+  "catalog_tasks": 18,
+  "online_effectiveness": "NOT_RUN",
+  "known_parent_hash_drift": "MEMORY.md and any declared hashes re-bound to backed-up current content under user-authorized alignment"
+}

@@ -1,0 +1,713 @@
+{
+  "task": "swap_blocks",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Swap the two blocks using the empty mat, pressing the button after each move.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__swap_blocks__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "ddad90310e0d50b4f4bdf91adc9e6b9fac1a083ebd00c7a01ff73101eec9bc08",
+  "skills": [
+    {
+      "skill_name": "place_objects",
+      "start_frame": 0,
+      "end_frame": 76,
+      "arguments": {
+        "constraint": "precisely",
+        "destination": "on the left pad",
+        "objects": "the block on the middle pad"
+      },
+      "instruction": "Place the block on the middle pad on the left pad precisely."
+    },
+    {
+      "skill_name": "press_object",
+      "start_frame": 77,
+      "end_frame": 134,
+      "arguments": {
+        "target_part": "the button",
+        "effector": "right"
+      },
+      "instruction": "Press the button with the right arm, once."
+    },
+    {
+      "skill_name": "place_objects",
+      "start_frame": 135,
+      "end_frame": 218,
+      "arguments": {
+        "constraint": "precisely",
+        "destination": "on the middle pad",
+        "objects": "the block on the right pad"
+      },
+      "instruction": "Place the block on the right pad on the middle pad precisely."
+    },
+    {
+      "skill_name": "press_object",
+      "start_frame": 219,
+      "end_frame": 273,
+      "arguments": {
+        "target_part": "the button",
+        "effector": "right"
+      },
+      "instruction": "Press the button with the right arm, once."
+    },
+    {
+      "skill_name": "place_objects",
+      "start_frame": 274,
+      "end_frame": 358,
+      "arguments": {
+        "constraint": "precisely",
+        "destination": "on the right pad",
+        "objects": "the block on the left pad"
+      },
+      "instruction": "Place the block on the left pad on the right pad precisely."
+    },
+    {
+      "skill_name": "press_object",
+      "start_frame": 359,
+      "end_frame": 416,
+      "arguments": {
+        "target_part": "the button",
+        "effector": "left"
+      },
+      "instruction": "Press the button with the left arm, once."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 417,
+      "end_frame": 443,
+      "arguments": {},
+      "instruction": ""
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "swap_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        35
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          273
+        ],
+        "right": [
+          0,
+          35
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 273,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 35,
+          "arguments": {
+            "target": "the block on the middle pad",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the block on the middle pad"
+        }
+      },
+      "instruction": "Grasp the block on the middle pad with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the block on the middle pad"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__swap_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "ddad90310e0d50b4f4bdf91adc9e6b9fac1a083ebd00c7a01ff73101eec9bc08",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__swap_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "ddad90310e0d50b4f4bdf91adc9e6b9fac1a083ebd00c7a01ff73101eec9bc08",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the block on the middle pad"
+        }
+      }
+    },
+    {
+      "task": "swap_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        36,
+        76
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          273
+        ],
+        "right": [
+          36,
+          76
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 273,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 36,
+          "end_frame": 76,
+          "arguments": {
+            "placement_relation": "on the left pad",
+            "target": "the block",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the block",
+          "reference": "on the left pad"
+        }
+      },
+      "instruction": "Precisely place the block on the left pad with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the block",
+          "reference": "on the left pad"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__swap_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "ddad90310e0d50b4f4bdf91adc9e6b9fac1a083ebd00c7a01ff73101eec9bc08",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__swap_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "ddad90310e0d50b4f4bdf91adc9e6b9fac1a083ebd00c7a01ff73101eec9bc08",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the block",
+          "reference": "on the left pad"
+        }
+      }
+    },
+    {
+      "task": "swap_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        77,
+        134
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          273
+        ],
+        "right": [
+          77,
+          134
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 273,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Press",
+          "start_frame": 77,
+          "end_frame": 134,
+          "arguments": {
+            "target_part": "the button",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Press",
+          "object": "the button"
+        }
+      },
+      "instruction": "Press the button once with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Press",
+          "object": "the button"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__swap_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "ddad90310e0d50b4f4bdf91adc9e6b9fac1a083ebd00c7a01ff73101eec9bc08",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__swap_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "ddad90310e0d50b4f4bdf91adc9e6b9fac1a083ebd00c7a01ff73101eec9bc08",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Press",
+          "object": "the button"
+        }
+      }
+    },
+    {
+      "task": "swap_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        135,
+        175
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          273
+        ],
+        "right": [
+          135,
+          175
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 273,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 135,
+          "end_frame": 175,
+          "arguments": {
+            "target": "the block on the right pad",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the block on the right pad"
+        }
+      },
+      "instruction": "Grasp the block on the right pad with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the block on the right pad"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__swap_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "ddad90310e0d50b4f4bdf91adc9e6b9fac1a083ebd00c7a01ff73101eec9bc08",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__swap_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "ddad90310e0d50b4f4bdf91adc9e6b9fac1a083ebd00c7a01ff73101eec9bc08",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the block on the right pad"
+        }
+      }
+    },
+    {
+      "task": "swap_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 5,
+      "interval": [
+        176,
+        218
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          273
+        ],
+        "right": [
+          176,
+          218
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 273,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 176,
+          "end_frame": 218,
+          "arguments": {
+            "placement_relation": "on the middle pad",
+            "target": "the block",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the block",
+          "reference": "on the middle pad"
+        }
+      },
+      "instruction": "Precisely place the block on the middle pad with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the block",
+          "reference": "on the middle pad"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__swap_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "ddad90310e0d50b4f4bdf91adc9e6b9fac1a083ebd00c7a01ff73101eec9bc08",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__swap_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "ddad90310e0d50b4f4bdf91adc9e6b9fac1a083ebd00c7a01ff73101eec9bc08",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the block",
+          "reference": "on the middle pad"
+        }
+      }
+    },
+    {
+      "task": "swap_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 6,
+      "interval": [
+        219,
+        273
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          273
+        ],
+        "right": [
+          219,
+          273
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 273,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Press",
+          "start_frame": 219,
+          "end_frame": 273,
+          "arguments": {
+            "target_part": "the button",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Press",
+          "object": "the button"
+        }
+      },
+      "instruction": "Press the button once with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Press",
+          "object": "the button"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__swap_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "ddad90310e0d50b4f4bdf91adc9e6b9fac1a083ebd00c7a01ff73101eec9bc08",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__swap_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "ddad90310e0d50b4f4bdf91adc9e6b9fac1a083ebd00c7a01ff73101eec9bc08",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Press",
+          "object": "the button"
+        }
+      }
+    },
+    {
+      "task": "swap_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 7,
+      "interval": [
+        274,
+        313
+      ],
+      "source_segments": {
+        "left": [
+          274,
+          313
+        ],
+        "right": [
+          274,
+          313
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 274,
+          "end_frame": 313,
+          "arguments": {
+            "target": "the block on the left pad",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 274,
+          "end_frame": 313,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the block on the left pad"
+        }
+      },
+      "instruction": "Grasp the block on the left pad with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the block on the left pad"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__swap_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "ddad90310e0d50b4f4bdf91adc9e6b9fac1a083ebd00c7a01ff73101eec9bc08",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__swap_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "ddad90310e0d50b4f4bdf91adc9e6b9fac1a083ebd00c7a01ff73101eec9bc08",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the block on the left pad"
+        }
+      }
+    },
+    {
+      "task": "swap_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 8,
+      "interval": [
+        314,
+        358
+      ],
+      "source_segments": {
+        "left": [
+          314,
+          358
+        ],
+        "right": [
+          314,
+          443
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 314,
+          "end_frame": 358,
+          "arguments": {
+            "placement_relation": "on the right pad",
+            "target": "the block",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 314,
+          "end_frame": 443,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the block",
+          "reference": "on the right pad"
+        }
+      },
+      "instruction": "Precisely place the block on the right pad with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the block",
+          "reference": "on the right pad"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__swap_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "ddad90310e0d50b4f4bdf91adc9e6b9fac1a083ebd00c7a01ff73101eec9bc08",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__swap_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "ddad90310e0d50b4f4bdf91adc9e6b9fac1a083ebd00c7a01ff73101eec9bc08",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the block",
+          "reference": "on the right pad"
+        }
+      }
+    },
+    {
+      "task": "swap_blocks",
+      "episode": 0,
+      "split": "train",
+      "card": 9,
+      "interval": [
+        359,
+        416
+      ],
+      "source_segments": {
+        "left": [
+          359,
+          416
+        ],
+        "right": [
+          314,
+          443
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Press",
+          "start_frame": 359,
+          "end_frame": 416,
+          "arguments": {
+            "target_part": "the button",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 314,
+          "end_frame": 443,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Press",
+          "object": "the button"
+        }
+      },
+      "instruction": "Press the button once with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Press",
+          "object": "the button"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__swap_blocks__arx_x5__0.annotation.json",
+      "annotation_sha256": "ddad90310e0d50b4f4bdf91adc9e6b9fac1a083ebd00c7a01ff73101eec9bc08",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__swap_blocks__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "ddad90310e0d50b4f4bdf91adc9e6b9fac1a083ebd00c7a01ff73101eec9bc08",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Press",
+          "object": "the button"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "the block",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "the block on the left pad",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_2",
+      "referring_expression": "the block on the middle pad",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_3",
+      "referring_expression": "the block on the right pad",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_4",
+      "referring_expression": "the button",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

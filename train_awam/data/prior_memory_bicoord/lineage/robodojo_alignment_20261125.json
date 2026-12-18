@@ -1,0 +1,13 @@
+{
+  "source_strategy": "train_awam/data/prior_memory_robodojo/global/strategy.md",
+  "source_strategy_sha256": "0c1b36cba711a63318ec62b957e0f061e9878535fac3f00afaa728e430b7a55b",
+  "prompt_sha256": "67885287a950ef51bbad7a4034f73ca84d8bc0fd6a34c8e10f76dc6b83d00b87",
+  "preserved": "All18 Family bodies, bindings, BiCoord Primitive and v13 catalog",
+  "adaptations": [
+    "No RoboDojo fixed Pour/Twist schedule",
+    "BiCoord left/right roles, no dual_arm schema",
+    "Perception guidance in shared Prompt; active globals Primitive+Strategy",
+    "Failure placeholder inactive"
+  ],
+  "online_effectiveness": "NOT_RUN"
+}

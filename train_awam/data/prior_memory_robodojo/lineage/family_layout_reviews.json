@@ -1,0 +1,120 @@
+{
+  "source_split": "train",
+  "reviews": {
+    "fasten_screws": {
+      "evidence": [
+        {
+          "frame": 0,
+          "image_sha256": "b8c5b8755510beaa149e458a41d243a450539d397872ea39cb408e082482d539",
+          "source": "data/datasets/robodojo_source/data/RoboDojo/fasten_screws/arx_x5/data/episode_0000000.hdf5",
+          "source_episode": 0,
+          "source_sha256": "722b9e958d0dac7b80d486d47651a361586da0d53d3980f36ca06304f933bcad",
+          "split": "train",
+          "task": "fasten_screws"
+        },
+        {
+          "frame": 0,
+          "image_sha256": "d84412e84596a5f1004affd3405922f54680c46e6e90b65b647ecbde612fa2cb",
+          "source": "data/datasets/robodojo_source/data/RoboDojo/fasten_screws/arx_x5/data/episode_0000009.hdf5",
+          "source_episode": 9,
+          "source_sha256": "48596bd1f0414ba39e85bf7f176a2448e9cd0c8e5d46bd8258fe1de4cff1a8ad",
+          "split": "train",
+          "task": "fasten_screws"
+        }
+      ],
+      "guidance": "Ground each nut and its same-color screw separately; color matching is the task constraint, while staging and arm assignment depend on their locations:\n\n- Same-side pair: the training episode 9 blue pair is acquired, placed onto the matching screw and twisted by the left arm without table staging.\n- Opposite-side pair: the training episode 0 blue nut starts on the right and its screw on the left; the right arm stages the nut, the left reacquires it, then precisely places and twists it on the matching screw.\n\nUse a supported direct route when its target pair is accessible to the demonstrated arm. Use the reviewed staging/reacquisition alternative when control must move to the destination-side arm; proximity alone does not transfer ownership. Do not impose staging solely because the generic backbone includes it, or reverse the nut/screw roles from task prose."
+    },
+    "fill_egg_holder": {
+      "evidence": [
+        {
+          "frame": 0,
+          "image_sha256": "1bcb55e099f9ceb20c894b88c11f56b6f1043fef62165cca8c789e1c6664108d",
+          "source": "data/datasets/robodojo_source/data/RoboDojo/fill_egg_holder/arx_x5/data/episode_0000000.hdf5",
+          "source_episode": 0,
+          "source_sha256": "5e2dfafb16897fe83f9c975684b706acbe20b72460d2d99fc5681971a57c25d5",
+          "split": "train",
+          "task": "fill_egg_holder"
+        },
+        {
+          "frame": 0,
+          "image_sha256": "5c3338d46bc5b3112e56521ce720b6ef2c6eb11ce757f97b74f9ed6c2d928cb7",
+          "source": "data/datasets/robodojo_source/data/RoboDojo/fill_egg_holder/arx_x5/data/episode_0000002.hdf5",
+          "source_episode": 2,
+          "source_sha256": "ced31a80106e86dfb646287e57d425ba1d01849e4bb58e208dadc4b4298cc298",
+          "split": "train",
+          "task": "fill_egg_holder"
+        }
+      ],
+      "guidance": "Locate the basket relative to the labeled robot arms and ground the holder separately. Training layouts support both side-specific solutions:\n\n- Basket on the right: acquire and precisely place eggs using the right-arm route (training episode 0).\n- Basket on the left: acquire and precisely place eggs using the left-arm route (training episode 2).\n\nChoose from the current basket/holder geometry, not the reference episode's arm. Retain the required number of distinct eggs and close the holder using an applicable reviewed action after filling. These are scene-conditioned alternatives, not fixed repetition counts."
+    },
+    "insert_tubes": {
+      "evidence": [
+        {
+          "frame": 0,
+          "image_sha256": "74664ba82fcb4ad9cdafb2794fc51af753bed4f6754a5acdcf5bc56d5a336f7e",
+          "source": "data/datasets/robodojo_source/data/RoboDojo/insert_tubes/arx_x5/data/episode_0000000.hdf5",
+          "source_episode": 0,
+          "source_sha256": "ce079f7ef7ecb63fdaabc6d24eacab3e4898f59321a692145901c6709c740bbe",
+          "split": "train",
+          "task": "insert_tubes"
+        },
+        {
+          "frame": 0,
+          "image_sha256": "ba493048ca61f452f8bec3c17050018cf3b010cb56d60939e0834335be836550",
+          "source": "data/datasets/robodojo_source/data/RoboDojo/insert_tubes/arx_x5/data/episode_0000001.hdf5",
+          "source_episode": 1,
+          "source_sha256": "717b0dc613aa88b582de8b1dbdff1e9628c09949b7652131ead16b115445f508",
+          "split": "train",
+          "task": "insert_tubes"
+        }
+      ],
+      "guidance": "Ground the rack and the remaining tube instances before selecting the acquisition side. Two reviewed layouts illustrate different starting assignments:\n\n- Two tubes on the left, one on the right: the reviewed route starts on the left, inserts/places that tube, then handles remaining tubes with their applicable same-side arms (training episode 0).\n- Two tubes on the right, one on the left: the reviewed route starts on the right (training episode 1).\n\nThe task requires all tubes in the rack, not a universal left-first order. Select a complete reviewed Grasp/place_precise route for a currently grounded tube and opening. Do not select an initial-side example when its tube instance is absent from that side."
+    },
+    "make_toast": {
+      "evidence": [
+        {
+          "frame": 0,
+          "image_sha256": "8dbd8bcc8f349f9af6476245551107ae5b2e3ac9df64169bd63ed3cb82b94b14",
+          "source": "data/datasets/robodojo_source/data/RoboDojo/make_toast/arx_x5/data/episode_0000001.hdf5",
+          "source_episode": 1,
+          "source_sha256": "e425be10468dbffac49ada884fc8fb0b14227c88dda5c84f70f417a933cdaa91",
+          "split": "train",
+          "task": "make_toast"
+        },
+        {
+          "frame": 0,
+          "image_sha256": "2e0c00497f9f948b25dae09a1299a302a29327a82422514c93f1014e91fa60a1",
+          "source": "data/datasets/robodojo_source/data/RoboDojo/make_toast/arx_x5/data/episode_0000002.hdf5",
+          "source_episode": 2,
+          "source_sha256": "9ca2710f627af129fcd0976862edb73072ac4a433d158035a0cba36cf527a70a",
+          "split": "train",
+          "task": "make_toast"
+        }
+      ],
+      "guidance": "Locate bread and toaster independently; the toaster-side arm is the receiving placement arm in these reviewed cross-workspace solutions:\n\n- Bread on the left and toaster on the right: left acquisition, left-to-right Handover, right precise placement into the toaster (training episode 1).\n- Bread on the right and toaster on the left: right acquisition, right-to-left Handover, left precise placement into the toaster (training episode 2).\n\nSelect the direction from current source/destination locations and available arms, preserving the same slice through transfer. The lever operation belongs to the toaster-side reviewed route. The first example does not establish a left-arm acquisition for every layout."
+    },
+    "pack_objects_into_box": {
+      "evidence": [
+        {
+          "frame": 0,
+          "image_sha256": "639d07b0d7fc3683dcddada509ea712446165e0916539713e6491aae46478453",
+          "source": "data/datasets/robodojo_source/data/RoboDojo/pack_objects_into_box/arx_x5/data/episode_0000000.hdf5",
+          "source_episode": 0,
+          "source_sha256": "035cba9725fd279e0a62b50ae80ddc92c6fdd0258ba6ab1820652469dd2acc58",
+          "split": "train",
+          "task": "pack_objects_into_box"
+        },
+        {
+          "frame": 0,
+          "image_sha256": "ef41d6a014ee5cd9c984dd4da9f55e615a999011507c919c4ff6848d09c2d0f1",
+          "source": "data/datasets/robodojo_source/data/RoboDojo/pack_objects_into_box/arx_x5/data/episode_0000008.hdf5",
+          "source_episode": 8,
+          "source_sha256": "921e3e113b3a5d98076512039c2267dd3fc0324e56c05e4a7748e0a09d4c30b0",
+          "split": "train",
+          "task": "pack_objects_into_box"
+        }
+      ],
+      "guidance": "Locate the intended box workspace and determine whether loose objects occupy it before choosing preparation:\n\n- In training episode 0 the central area contains loose objects; the route clears selected objects to the table edge before relocating the box and packing.\n- In training episode 8 the central area is open; the route positions the box without first clearing those objects, then packs them.\n\nTreat these as observed preparation alternatives, not a claim that every object inside a geometric zone must be moved. Clear only the objects that obstruct the currently selected supported box-positioning/packing route, preserve their identities for later packing, and retain the required front-facing-left orientation. A box that is still being positioned is not automatically ready to receive the held object."
+    }
+  }
+}

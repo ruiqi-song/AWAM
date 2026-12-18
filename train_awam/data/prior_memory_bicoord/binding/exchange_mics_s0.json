@@ -1,0 +1,1626 @@
+{
+  "records": [
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the microphone"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the microphone"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "primitive_id": "exchange_mics/released/0",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the microphone",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the microphone"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 65,
+                "kind": "close",
+                "start": 52
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 65,
+                  "kind": "close",
+                  "start": 52
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "85881e0180f96f237c0c35f6182dbe96b8d5f278f4a4bd76c61d18ab275692c6"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 52,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__exchange_mics__clean__37::visual-cycle:left:0",
+            "pixel_xy": [
+              99.71,
+              123.62
+            ],
+            "referring_expression": "the microphone",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the microphone",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the microphone"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 65,
+                "kind": "close",
+                "start": 52
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 65,
+                  "kind": "close",
+                  "start": 52
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "85881e0180f96f237c0c35f6182dbe96b8d5f278f4a4bd76c61d18ab275692c6"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 52,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__exchange_mics__clean__37::visual-cycle:right:0",
+            "pixel_xy": [
+              283.53,
+              129.51
+            ],
+            "referring_expression": "the microphone",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__exchange_mics__clean__37/native-stage-0",
+        "step_id": "58c953405cb01503986ac0639d5f481699f0d7eaaa1cc186cbb0283f4df3ea0f"
+      },
+      "released_wam_condition": "Collaborate with both arms to pick up the microphones.",
+      "skill_id": "bicoord__exchange_mics__clean__37/native-stage-0",
+      "skill_instruction": "Pick up the microphones.",
+      "skill_name": "acquire_objects",
+      "source_interval": [
+        0,
+        65
+      ],
+      "type": "grasp",
+      "v4_primitive": "Grasp"
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "exchange_mics/released/mixed/1",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "maintain control of the object",
+            "reference": null,
+            "target": "the microphone",
+            "tool": null
+          },
+          "arguments": {
+            "effect_description": "maintain control of the object",
+            "hold_interval": "throughout the accompanying manipulation",
+            "hold_relation": "maintain control of the object",
+            "target": "the microphone"
+          },
+          "effect_description": "maintain control of the object",
+          "hold_interval": "throughout the accompanying manipulation",
+          "hold_relation": "maintain control of the object",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 65,
+                "kind": "close",
+                "start": 52
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 65,
+                  "kind": "close",
+                  "start": 52
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "85881e0180f96f237c0c35f6182dbe96b8d5f278f4a4bd76c61d18ab275692c6"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 52,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__exchange_mics__clean__37::visual-cycle:left:0",
+            "pixel_xy": [
+              99.71,
+              123.62
+            ],
+            "referring_expression": "the microphone",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the area between the two signs",
+            "target": "the microphone",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the area between the two signs",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the microphone"
+          },
+          "destination": {
+            "category": "signs",
+            "instance_id": "semantic-reference:area_between_two_signs",
+            "referring_expression": "the area between the two signs"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 65,
+                "kind": "close",
+                "start": 52
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 65,
+                  "kind": "close",
+                  "start": 52
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "85881e0180f96f237c0c35f6182dbe96b8d5f278f4a4bd76c61d18ab275692c6"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 52,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__exchange_mics__clean__37::visual-cycle:right:0",
+            "pixel_xy": [
+              283.53,
+              129.51
+            ],
+            "referring_expression": "the microphone",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__exchange_mics__clean__37/native-stage-1",
+        "step_id": "fdbd7acb7a838d2e4b04347187a93cf0d7a1258fcb4f40f079eaab48548be7db"
+      },
+      "released_wam_condition": "Collaborate with both arms to place the microphone you are picking in the middle of the two signs, and move the left microphone to the area above the center.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__exchange_mics__clean__37/native-stage-1",
+      "skill_instruction": "Place the microphone you are picking in the middle of the two signs, and move the left microphone to the area above the center.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        66,
+        88
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Carry",
+        "Hold"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "exchange_mics/released/mixed/2",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "maintain control of the object",
+            "reference": null,
+            "target": "the microphone",
+            "tool": null
+          },
+          "arguments": {
+            "effect_description": "maintain control of the object",
+            "hold_interval": "throughout the accompanying manipulation",
+            "hold_relation": "maintain control of the object",
+            "target": "the microphone"
+          },
+          "effect_description": "maintain control of the object",
+          "hold_interval": "throughout the accompanying manipulation",
+          "hold_relation": "maintain control of the object",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 65,
+                "kind": "close",
+                "start": 52
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 65,
+                  "kind": "close",
+                  "start": 52
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "85881e0180f96f237c0c35f6182dbe96b8d5f278f4a4bd76c61d18ab275692c6"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 52,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__exchange_mics__clean__37::visual-cycle:left:0",
+            "pixel_xy": [
+              99.71,
+              123.62
+            ],
+            "referring_expression": "the microphone",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "at the area between the two signs",
+            "reference": "the area between the two signs",
+            "target": "the microphone",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the area between the two signs",
+            "effect_description": "at the area between the two signs",
+            "placement_relation": "at the area between the two signs",
+            "target": "the microphone"
+          },
+          "destination": {
+            "category": "signs",
+            "instance_id": "semantic-reference:area_between_two_signs",
+            "referring_expression": "the area between the two signs"
+          },
+          "effect_description": "at the area between the two signs",
+          "placement_relation": "at the area between the two signs",
+          "primitive": "Place",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 65,
+                "kind": "close",
+                "start": 52
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 65,
+                  "kind": "close",
+                  "start": 52
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "85881e0180f96f237c0c35f6182dbe96b8d5f278f4a4bd76c61d18ab275692c6"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 52,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__exchange_mics__clean__37::visual-cycle:right:0",
+            "pixel_xy": [
+              283.53,
+              129.51
+            ],
+            "referring_expression": "the microphone",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__exchange_mics__clean__37/native-stage-1",
+        "step_id": "f06b6ab6891b4ca64cf45758b90696e20896e4297cb805015e95699ce2fe057e"
+      },
+      "released_wam_condition": "Collaborate with both arms to place the microphone you are picking in the middle of the two signs, and move the left microphone to the area above the center.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__exchange_mics__clean__37/native-stage-1",
+      "skill_instruction": "Place the microphone you are picking in the middle of the two signs, and move the left microphone to the area above the center.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        89,
+        106
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Hold",
+        "Place"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "exchange_mics/released/mixed/3",
+      "released_step": {
+        "dependency": "handover",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the microphone",
+            "tool": null
+          },
+          "arguments": {
+            "giver_arm": "left",
+            "receiver_arm": "right",
+            "target": "the microphone",
+            "transfer_id": "bicoord__exchange_mics__clean__37/goal1"
+          },
+          "giver_arm": "left",
+          "primitive": "Handover",
+          "receiver_arm": "right",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 65,
+                "kind": "close",
+                "start": 52
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 65,
+                  "kind": "close",
+                  "start": 52
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "85881e0180f96f237c0c35f6182dbe96b8d5f278f4a4bd76c61d18ab275692c6"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 52,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__exchange_mics__clean__37::visual-cycle:left:0",
+            "pixel_xy": [
+              99.71,
+              123.62
+            ],
+            "referring_expression": "the microphone",
+            "visibility_gate": "REVIEW_REQUIRED"
+          },
+          "transfer_id": "bicoord__exchange_mics__clean__37/goal1"
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the microphone",
+            "tool": null
+          },
+          "arguments": {
+            "giver_arm": "left",
+            "receiver_arm": "right",
+            "target": "the microphone",
+            "transfer_id": "bicoord__exchange_mics__clean__37/goal1"
+          },
+          "giver_arm": "left",
+          "primitive": "Grasp",
+          "receiver_arm": "right",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 65,
+                "kind": "close",
+                "start": 52
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 65,
+                  "kind": "close",
+                  "start": 52
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "85881e0180f96f237c0c35f6182dbe96b8d5f278f4a4bd76c61d18ab275692c6"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 52,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__exchange_mics__clean__37::visual-cycle:left:0",
+            "pixel_xy": [
+              99.71,
+              123.62
+            ],
+            "referring_expression": "the microphone",
+            "visibility_gate": "REVIEW_REQUIRED"
+          },
+          "transfer_id": "bicoord__exchange_mics__clean__37/goal1"
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__exchange_mics__clean__37/native-stage-2",
+        "step_id": "2afeaf02a1d14a226c2b039af080a5cfc790e30765db73819c7cd803927ea818"
+      },
+      "released_wam_condition": "Collaborate with both arms to handover the microphone which the left arm is picking.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__exchange_mics__clean__37/native-stage-2",
+      "skill_instruction": "Handover the microphone which the left arm is picking.",
+      "skill_name": "handover",
+      "source_interval": [
+        107,
+        273
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Grasp",
+        "Handover"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "exchange_mics/released/mixed/4",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the microphone",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the microphone"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 390,
+                "kind": "close",
+                "start": 377
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 390,
+                  "kind": "close",
+                  "start": 377
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "85881e0180f96f237c0c35f6182dbe96b8d5f278f4a4bd76c61d18ab275692c6"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 377,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__exchange_mics__clean__37::visual-cycle:left:1",
+            "pixel_xy": [
+              172.54,
+              123.91
+            ],
+            "referring_expression": "the microphone",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the right gray square",
+            "target": "the microphone",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the right gray square",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the microphone"
+          },
+          "destination": {
+            "category": "square",
+            "instance_id": "semantic-reference:right_gray_square",
+            "referring_expression": "the right gray square"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 65,
+                "kind": "close",
+                "start": 52
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 65,
+                  "kind": "close",
+                  "start": 52
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "85881e0180f96f237c0c35f6182dbe96b8d5f278f4a4bd76c61d18ab275692c6"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 52,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__exchange_mics__clean__37::visual-cycle:left:0",
+            "pixel_xy": [
+              99.71,
+              123.62
+            ],
+            "referring_expression": "the microphone",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__exchange_mics__clean__37/native-stage-3",
+        "step_id": "05afa6c54964b4efb853aa6b0ef69b40e3befea5cf9be6d129e1cd03efffd149"
+      },
+      "released_wam_condition": "Collaborate with both arms to pick up the microphone in the middle with the left arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__exchange_mics__clean__37/native-stage-3",
+      "skill_instruction": "Pick up the microphone in the middle with the left arm.",
+      "skill_name": "acquire_objects",
+      "source_interval": [
+        274,
+        301
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Carry",
+        "Grasp"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "exchange_mics/released/mixed/5",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the microphone",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the microphone"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 390,
+                "kind": "close",
+                "start": 377
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 390,
+                  "kind": "close",
+                  "start": 377
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "85881e0180f96f237c0c35f6182dbe96b8d5f278f4a4bd76c61d18ab275692c6"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 377,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__exchange_mics__clean__37::visual-cycle:left:1",
+            "pixel_xy": [
+              172.54,
+              123.91
+            ],
+            "referring_expression": "the microphone",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "maintain control of the object",
+            "reference": null,
+            "target": "the microphone",
+            "tool": null
+          },
+          "arguments": {
+            "effect_description": "maintain control of the object",
+            "hold_interval": "throughout the accompanying manipulation",
+            "hold_relation": "maintain control of the object",
+            "target": "the microphone"
+          },
+          "effect_description": "maintain control of the object",
+          "hold_interval": "throughout the accompanying manipulation",
+          "hold_relation": "maintain control of the object",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 65,
+                "kind": "close",
+                "start": 52
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 65,
+                  "kind": "close",
+                  "start": 52
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "85881e0180f96f237c0c35f6182dbe96b8d5f278f4a4bd76c61d18ab275692c6"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 52,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__exchange_mics__clean__37::visual-cycle:left:0",
+            "pixel_xy": [
+              99.71,
+              123.62
+            ],
+            "referring_expression": "the microphone",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__exchange_mics__clean__37/native-stage-3",
+        "step_id": "06358c2627bd39f01aaec2bdf72449aebb65dc4802497fdd4353df408ed94b54"
+      },
+      "released_wam_condition": "Collaborate with both arms to pick up the microphone in the middle with the left arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__exchange_mics__clean__37/native-stage-3",
+      "skill_instruction": "Pick up the microphone in the middle with the left arm.",
+      "skill_name": "acquire_objects",
+      "source_interval": [
+        302,
+        327
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Grasp",
+        "Hold"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "exchange_mics/released/mixed/6",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the microphone",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the microphone"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 390,
+                "kind": "close",
+                "start": 377
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 390,
+                  "kind": "close",
+                  "start": 377
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "85881e0180f96f237c0c35f6182dbe96b8d5f278f4a4bd76c61d18ab275692c6"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 377,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__exchange_mics__clean__37::visual-cycle:left:1",
+            "pixel_xy": [
+              172.54,
+              123.91
+            ],
+            "referring_expression": "the microphone",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the right gray square",
+            "target": "the microphone",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the right gray square",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the microphone"
+          },
+          "destination": {
+            "category": "square",
+            "instance_id": "semantic-reference:right_gray_square",
+            "referring_expression": "the right gray square"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 65,
+                "kind": "close",
+                "start": 52
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 65,
+                  "kind": "close",
+                  "start": 52
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "85881e0180f96f237c0c35f6182dbe96b8d5f278f4a4bd76c61d18ab275692c6"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 52,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__exchange_mics__clean__37::visual-cycle:left:0",
+            "pixel_xy": [
+              99.71,
+              123.62
+            ],
+            "referring_expression": "the microphone",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__exchange_mics__clean__37/native-stage-3",
+        "step_id": "05afa6c54964b4efb853aa6b0ef69b40e3befea5cf9be6d129e1cd03efffd149"
+      },
+      "released_wam_condition": "Collaborate with both arms to pick up the microphone in the middle with the left arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__exchange_mics__clean__37/native-stage-3",
+      "skill_instruction": "Pick up the microphone in the middle with the left arm.",
+      "skill_name": "acquire_objects",
+      "source_interval": [
+        328,
+        357
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Carry",
+        "Grasp"
+      ]
+    },
+    {
+      "arguments": {},
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "bimanual_mixed",
+      "primitive_id": "exchange_mics/released/mixed/7",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the microphone",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the microphone"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 390,
+                "kind": "close",
+                "start": 377
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 390,
+                  "kind": "close",
+                  "start": 377
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "85881e0180f96f237c0c35f6182dbe96b8d5f278f4a4bd76c61d18ab275692c6"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 377,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__exchange_mics__clean__37::visual-cycle:left:1",
+            "pixel_xy": [
+              172.54,
+              123.91
+            ],
+            "referring_expression": "the microphone",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "maintain control of the object",
+            "reference": null,
+            "target": "the microphone",
+            "tool": null
+          },
+          "arguments": {
+            "effect_description": "maintain control of the object",
+            "hold_interval": "throughout the accompanying manipulation",
+            "hold_relation": "maintain control of the object",
+            "target": "the microphone"
+          },
+          "effect_description": "maintain control of the object",
+          "hold_interval": "throughout the accompanying manipulation",
+          "hold_relation": "maintain control of the object",
+          "primitive": "Hold",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 65,
+                "kind": "close",
+                "start": 52
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 65,
+                  "kind": "close",
+                  "start": 52
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "85881e0180f96f237c0c35f6182dbe96b8d5f278f4a4bd76c61d18ab275692c6"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 52,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__exchange_mics__clean__37::visual-cycle:left:0",
+            "pixel_xy": [
+              99.71,
+              123.62
+            ],
+            "referring_expression": "the microphone",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__exchange_mics__clean__37/native-stage-3",
+        "step_id": "06358c2627bd39f01aaec2bdf72449aebb65dc4802497fdd4353df408ed94b54"
+      },
+      "released_wam_condition": "Collaborate with both arms to pick up the microphone in the middle with the left arm.",
+      "runtime_status": "SUPPORTED_BIMANUAL_MIXED_EXECUTOR_V1",
+      "skill_id": "bicoord__exchange_mics__clean__37/native-stage-3",
+      "skill_instruction": "Pick up the microphone in the middle with the left arm.",
+      "skill_name": "acquire_objects",
+      "source_interval": [
+        358,
+        390
+      ],
+      "type": "bimanual_mixed",
+      "v4_primitives": [
+        "Grasp",
+        "Hold"
+      ]
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:1",
+          "referring_expression": "the microphone"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the microphone"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "position_goal": "reach the placement position",
+      "primitive_id": "exchange_mics/released/8",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the left gray square",
+            "target": "the microphone",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the left gray square",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the microphone"
+          },
+          "destination": {
+            "category": "square",
+            "instance_id": "semantic-reference:left_gray_square",
+            "referring_expression": "the left gray square"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 390,
+                "kind": "close",
+                "start": 377
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 390,
+                  "kind": "close",
+                  "start": 377
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "85881e0180f96f237c0c35f6182dbe96b8d5f278f4a4bd76c61d18ab275692c6"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 377,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__exchange_mics__clean__37::visual-cycle:left:1",
+            "pixel_xy": [
+              172.54,
+              123.91
+            ],
+            "referring_expression": "the microphone",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the right gray square",
+            "target": "the microphone",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the right gray square",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the microphone"
+          },
+          "destination": {
+            "category": "square",
+            "instance_id": "semantic-reference:right_gray_square",
+            "referring_expression": "the right gray square"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 65,
+                "kind": "close",
+                "start": 52
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 65,
+                  "kind": "close",
+                  "start": 52
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "85881e0180f96f237c0c35f6182dbe96b8d5f278f4a4bd76c61d18ab275692c6"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 52,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__exchange_mics__clean__37::visual-cycle:left:0",
+            "pixel_xy": [
+              99.71,
+              123.62
+            ],
+            "referring_expression": "the microphone",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__exchange_mics__clean__37/native-stage-4",
+        "step_id": "e38bedac22f287d28f67bc31040f7a26a3d204b129d8b706eac0cc81e6295010"
+      },
+      "released_wam_condition": "Collaborate with both arms to place two microphones on the correct signs.",
+      "skill_id": "bicoord__exchange_mics__clean__37/native-stage-4",
+      "skill_instruction": "Place two microphones on the correct signs.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        391,
+        398
+      ],
+      "type": "move",
+      "v4_primitive": "Carry"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:1",
+          "referring_expression": "the microphone"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the microphone"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "position_goal": "reach the placement position",
+      "primitive_id": "exchange_mics/released/9",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the left gray square",
+            "target": "the microphone",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the left gray square",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the microphone"
+          },
+          "destination": {
+            "category": "square",
+            "instance_id": "semantic-reference:left_gray_square",
+            "referring_expression": "the left gray square"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 390,
+                "kind": "close",
+                "start": 377
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 390,
+                  "kind": "close",
+                  "start": 377
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "85881e0180f96f237c0c35f6182dbe96b8d5f278f4a4bd76c61d18ab275692c6"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 377,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__exchange_mics__clean__37::visual-cycle:left:1",
+            "pixel_xy": [
+              172.54,
+              123.91
+            ],
+            "referring_expression": "the microphone",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the right gray square",
+            "target": "the microphone",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the right gray square",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the microphone"
+          },
+          "destination": {
+            "category": "square",
+            "instance_id": "semantic-reference:right_gray_square",
+            "referring_expression": "the right gray square"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 65,
+                "kind": "close",
+                "start": 52
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 65,
+                  "kind": "close",
+                  "start": 52
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "85881e0180f96f237c0c35f6182dbe96b8d5f278f4a4bd76c61d18ab275692c6"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 52,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__exchange_mics__clean__37::visual-cycle:left:0",
+            "pixel_xy": [
+              99.71,
+              123.62
+            ],
+            "referring_expression": "the microphone",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__exchange_mics__clean__37/native-stage-4",
+        "step_id": "e38bedac22f287d28f67bc31040f7a26a3d204b129d8b706eac0cc81e6295010"
+      },
+      "released_wam_condition": "Collaborate with both arms to place two microphones on the correct signs.",
+      "skill_id": "bicoord__exchange_mics__clean__37/native-stage-4",
+      "skill_instruction": "Place two microphones on the correct signs.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        399,
+        410
+      ],
+      "type": "move",
+      "v4_primitive": "Carry"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:1",
+          "referring_expression": "the microphone"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the microphone"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "placement_relation": "on the left gray square",
+      "primitive_id": "exchange_mics/released/10",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "on the left gray square",
+            "reference": "the left gray square",
+            "target": "the microphone",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the left gray square",
+            "effect_description": "on the left gray square",
+            "placement_relation": "on the left gray square",
+            "target": "the microphone"
+          },
+          "destination": {
+            "category": "square",
+            "instance_id": "semantic-reference:left_gray_square",
+            "referring_expression": "the left gray square"
+          },
+          "effect_description": "on the left gray square",
+          "placement_relation": "on the left gray square",
+          "primitive": "Place",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 390,
+                "kind": "close",
+                "start": 377
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 390,
+                  "kind": "close",
+                  "start": 377
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "85881e0180f96f237c0c35f6182dbe96b8d5f278f4a4bd76c61d18ab275692c6"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 377,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__exchange_mics__clean__37::visual-cycle:left:1",
+            "pixel_xy": [
+              172.54,
+              123.91
+            ],
+            "referring_expression": "the microphone",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "on the right gray square",
+            "reference": "the right gray square",
+            "target": "the microphone",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the right gray square",
+            "effect_description": "on the right gray square",
+            "placement_relation": "on the right gray square",
+            "target": "the microphone"
+          },
+          "destination": {
+            "category": "square",
+            "instance_id": "semantic-reference:right_gray_square",
+            "referring_expression": "the right gray square"
+          },
+          "effect_description": "on the right gray square",
+          "placement_relation": "on the right gray square",
+          "primitive": "Place",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 65,
+                "kind": "close",
+                "start": 52
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 65,
+                  "kind": "close",
+                  "start": 52
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "85881e0180f96f237c0c35f6182dbe96b8d5f278f4a4bd76c61d18ab275692c6"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 52,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__exchange_mics__clean__37::visual-cycle:left:0",
+            "pixel_xy": [
+              99.71,
+              123.62
+            ],
+            "referring_expression": "the microphone",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__exchange_mics__clean__37/native-stage-4",
+        "step_id": "722cdc4ba3ca375bf14060d26e7e8e89d1b67b6da4e53a99112478130ae32c40"
+      },
+      "released_wam_condition": "Collaborate with both arms to place two microphones on the correct signs.",
+      "skill_id": "bicoord__exchange_mics__clean__37/native-stage-4",
+      "skill_instruction": "Place two microphones on the correct signs.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        411,
+        433
+      ],
+      "type": "place",
+      "v4_primitive": "Place"
+    }
+  ],
+  "object_registry": [
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 65,
+          "kind": "close",
+          "start": 52
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 65,
+            "kind": "close",
+            "start": 52
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "85881e0180f96f237c0c35f6182dbe96b8d5f278f4a4bd76c61d18ab275692c6"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 52,
+      "instance_id": "visual-cycle:left:0",
+      "instance_uid": "bicoord__exchange_mics__clean__37::visual-cycle:left:0",
+      "pixel_xy": [
+        99.71,
+        123.62
+      ],
+      "referring_expression": "the microphone",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 65,
+          "kind": "close",
+          "start": 52
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 65,
+            "kind": "close",
+            "start": 52
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "85881e0180f96f237c0c35f6182dbe96b8d5f278f4a4bd76c61d18ab275692c6"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 52,
+      "instance_id": "visual-cycle:right:0",
+      "instance_uid": "bicoord__exchange_mics__clean__37::visual-cycle:right:0",
+      "pixel_xy": [
+        283.53,
+        129.51
+      ],
+      "referring_expression": "the microphone",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "category": "signs",
+      "instance_id": "semantic-reference:area_between_two_signs",
+      "referring_expression": "the area between the two signs"
+    },
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 390,
+          "kind": "close",
+          "start": 377
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 390,
+            "kind": "close",
+            "start": 377
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "85881e0180f96f237c0c35f6182dbe96b8d5f278f4a4bd76c61d18ab275692c6"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 377,
+      "instance_id": "visual-cycle:left:1",
+      "instance_uid": "bicoord__exchange_mics__clean__37::visual-cycle:left:1",
+      "pixel_xy": [
+        172.54,
+        123.91
+      ],
+      "referring_expression": "the microphone",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "category": "square",
+      "instance_id": "semantic-reference:right_gray_square",
+      "referring_expression": "the right gray square"
+    },
+    {
+      "category": "square",
+      "instance_id": "semantic-reference:left_gray_square",
+      "referring_expression": "the left gray square"
+    }
+  ],
+  "source_episode": "data/datasets/bicoord_source/exchange_mics/demo_clean/data/episode37.hdf5",
+  "instruction": "Pick up the microphones Then Place the microphone you are picking in the middle of the two signs, and move the left microphone to the area above the center Then Handover the microphone which the left arm is picking Then Pick up the microphone in the middle with the left arm Then Place two microphones on the correct signs.",
+  "actor_attributes": {},
+  "sources": [
+    {
+      "path": "data/datasets/bicoord_source/exchange_mics/demo_clean/data/episode37.hdf5",
+      "sha256": "85881e0180f96f237c0c35f6182dbe96b8d5f278f4a4bd76c61d18ab275692c6"
+    }
+  ]
+}

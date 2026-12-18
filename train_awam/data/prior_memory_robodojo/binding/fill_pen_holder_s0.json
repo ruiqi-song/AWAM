@@ -1,0 +1,966 @@
+{
+  "task": "fill_pen_holder",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Hold the pen holder with one hand, place all pens into it with the other hand, then put it back down.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__fill_pen_holder__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "5faead81a160919214a6d5cb659db7456289a61361826b442b7539534ead38fa",
+  "skills": [
+    {
+      "skill_name": "acquire_objects",
+      "start_frame": 0,
+      "end_frame": 115,
+      "arguments": {
+        "objects": "the pen holder",
+        "arm": "left"
+      },
+      "instruction": "Pick up the pen holder with the left arm."
+    },
+    {
+      "skill_name": "place_objects",
+      "start_frame": 116,
+      "end_frame": 828,
+      "arguments": {
+        "constraint": "while keeping the pen holder stable",
+        "destination": "into the pen holder",
+        "objects": "the pens"
+      },
+      "instruction": "Place the pens into the pen holder while keeping the pen holder stable."
+    },
+    {
+      "skill_name": "place_objects",
+      "start_frame": 829,
+      "end_frame": 885,
+      "arguments": {
+        "constraint": "upright",
+        "destination": "in the middle of the table",
+        "objects": "the filled pen holder"
+      },
+      "instruction": "Place the filled pen holder in the middle of the table upright."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 886,
+      "end_frame": 932,
+      "arguments": {},
+      "instruction": ""
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "fill_pen_holder",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        83
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          83
+        ],
+        "right": [
+          0,
+          115
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 83,
+          "arguments": {
+            "target": "the pen holder",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 115,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the pen holder"
+        }
+      },
+      "instruction": "Grasp the pen holder with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the pen holder"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fill_pen_holder__arx_x5__0.annotation.json",
+      "annotation_sha256": "5faead81a160919214a6d5cb659db7456289a61361826b442b7539534ead38fa",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fill_pen_holder__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "5faead81a160919214a6d5cb659db7456289a61361826b442b7539534ead38fa",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the pen holder"
+        }
+      }
+    },
+    {
+      "task": "fill_pen_holder",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        84,
+        115
+      ],
+      "source_segments": {
+        "left": [
+          84,
+          115
+        ],
+        "right": [
+          0,
+          115
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Carry",
+          "start_frame": 84,
+          "end_frame": 115,
+          "arguments": {
+            "destination": "to the air above the table center",
+            "target": "the pen holder",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 115,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Carry",
+          "object": "the pen holder",
+          "reference": "to the air above the table center"
+        }
+      },
+      "instruction": "Move the pen holder to the air above the table center with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Carry",
+          "object": "the pen holder",
+          "reference": "to the air above the table center"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fill_pen_holder__arx_x5__0.annotation.json",
+      "annotation_sha256": "5faead81a160919214a6d5cb659db7456289a61361826b442b7539534ead38fa",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fill_pen_holder__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "5faead81a160919214a6d5cb659db7456289a61361826b442b7539534ead38fa",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Carry",
+          "object": "the pen holder",
+          "reference": "to the air above the table center"
+        }
+      }
+    },
+    {
+      "task": "fill_pen_holder",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        116,
+        187
+      ],
+      "source_segments": {
+        "left": [
+          116,
+          828
+        ],
+        "right": [
+          116,
+          187
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Hold",
+          "start_frame": 116,
+          "end_frame": 828,
+          "arguments": {
+            "hold_relation": "keep it stable while the pens are placed into it",
+            "target": "the pen holder",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 116,
+          "end_frame": 187,
+          "arguments": {
+            "target": "a pen on the table",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Hold",
+          "object": "the pen holder",
+          "reference": "steady"
+        },
+        "right": {
+          "primitive": "Grasp",
+          "object": "a pen on the table"
+        }
+      },
+      "instruction": "Hold the pen holder steady with the left arm, and grasp a pen on the table with the right arm.",
+      "mode": "parallel_roles",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Hold",
+          "object": "the pen holder",
+          "reference": "steady"
+        },
+        "right": {
+          "primitive": "Grasp",
+          "object": "a pen on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fill_pen_holder__arx_x5__0.annotation.json",
+      "annotation_sha256": "5faead81a160919214a6d5cb659db7456289a61361826b442b7539534ead38fa",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fill_pen_holder__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "5faead81a160919214a6d5cb659db7456289a61361826b442b7539534ead38fa",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Hold",
+          "object": "the pen holder",
+          "reference": "steady"
+        },
+        "right": {
+          "primitive": "Grasp",
+          "object": "a pen on the table"
+        }
+      }
+    },
+    {
+      "task": "fill_pen_holder",
+      "episode": 0,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        188,
+        313
+      ],
+      "source_segments": {
+        "left": [
+          116,
+          828
+        ],
+        "right": [
+          188,
+          313
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Hold",
+          "start_frame": 116,
+          "end_frame": 828,
+          "arguments": {
+            "hold_relation": "keep it stable while the pens are placed into it",
+            "target": "the pen holder",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 188,
+          "end_frame": 313,
+          "arguments": {
+            "placement_relation": "into the pen holder",
+            "target": "the pen",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Hold",
+          "object": "the pen holder",
+          "reference": "steady"
+        },
+        "right": {
+          "primitive": "Place",
+          "object": "the pen",
+          "reference": "into the pen holder"
+        }
+      },
+      "instruction": "Hold the pen holder steady with the left arm, and place the pen into the pen holder with the right arm.",
+      "mode": "parallel_roles",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Hold",
+          "object": "the pen holder",
+          "reference": "steady"
+        },
+        "right": {
+          "primitive": "Place",
+          "object": "the pen",
+          "reference": "into the pen holder"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fill_pen_holder__arx_x5__0.annotation.json",
+      "annotation_sha256": "5faead81a160919214a6d5cb659db7456289a61361826b442b7539534ead38fa",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fill_pen_holder__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "5faead81a160919214a6d5cb659db7456289a61361826b442b7539534ead38fa",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Hold",
+          "object": "the pen holder",
+          "reference": "steady"
+        },
+        "right": {
+          "primitive": "Place",
+          "object": "the pen",
+          "reference": "into the pen holder"
+        }
+      }
+    },
+    {
+      "task": "fill_pen_holder",
+      "episode": 0,
+      "split": "train",
+      "card": 5,
+      "interval": [
+        314,
+        385
+      ],
+      "source_segments": {
+        "left": [
+          116,
+          828
+        ],
+        "right": [
+          314,
+          385
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Hold",
+          "start_frame": 116,
+          "end_frame": 828,
+          "arguments": {
+            "hold_relation": "keep it stable while the pens are placed into it",
+            "target": "the pen holder",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 314,
+          "end_frame": 385,
+          "arguments": {
+            "target": "a pen on the table",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Hold",
+          "object": "the pen holder",
+          "reference": "steady"
+        },
+        "right": {
+          "primitive": "Grasp",
+          "object": "a pen on the table"
+        }
+      },
+      "instruction": "Hold the pen holder steady with the left arm, and grasp a pen on the table with the right arm.",
+      "mode": "parallel_roles",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Hold",
+          "object": "the pen holder",
+          "reference": "steady"
+        },
+        "right": {
+          "primitive": "Grasp",
+          "object": "a pen on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fill_pen_holder__arx_x5__0.annotation.json",
+      "annotation_sha256": "5faead81a160919214a6d5cb659db7456289a61361826b442b7539534ead38fa",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fill_pen_holder__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "5faead81a160919214a6d5cb659db7456289a61361826b442b7539534ead38fa",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Hold",
+          "object": "the pen holder",
+          "reference": "steady"
+        },
+        "right": {
+          "primitive": "Grasp",
+          "object": "a pen on the table"
+        }
+      }
+    },
+    {
+      "task": "fill_pen_holder",
+      "episode": 0,
+      "split": "train",
+      "card": 6,
+      "interval": [
+        386,
+        502
+      ],
+      "source_segments": {
+        "left": [
+          116,
+          828
+        ],
+        "right": [
+          386,
+          502
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Hold",
+          "start_frame": 116,
+          "end_frame": 828,
+          "arguments": {
+            "hold_relation": "keep it stable while the pens are placed into it",
+            "target": "the pen holder",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 386,
+          "end_frame": 502,
+          "arguments": {
+            "placement_relation": "into the pen holder",
+            "target": "the pen",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Hold",
+          "object": "the pen holder",
+          "reference": "steady"
+        },
+        "right": {
+          "primitive": "Place",
+          "object": "the pen",
+          "reference": "into the pen holder"
+        }
+      },
+      "instruction": "Hold the pen holder steady with the left arm, and place the pen into the pen holder with the right arm.",
+      "mode": "parallel_roles",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Hold",
+          "object": "the pen holder",
+          "reference": "steady"
+        },
+        "right": {
+          "primitive": "Place",
+          "object": "the pen",
+          "reference": "into the pen holder"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fill_pen_holder__arx_x5__0.annotation.json",
+      "annotation_sha256": "5faead81a160919214a6d5cb659db7456289a61361826b442b7539534ead38fa",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fill_pen_holder__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "5faead81a160919214a6d5cb659db7456289a61361826b442b7539534ead38fa",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Hold",
+          "object": "the pen holder",
+          "reference": "steady"
+        },
+        "right": {
+          "primitive": "Place",
+          "object": "the pen",
+          "reference": "into the pen holder"
+        }
+      }
+    },
+    {
+      "task": "fill_pen_holder",
+      "episode": 0,
+      "split": "train",
+      "card": 7,
+      "interval": [
+        503,
+        591
+      ],
+      "source_segments": {
+        "left": [
+          116,
+          828
+        ],
+        "right": [
+          503,
+          591
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Hold",
+          "start_frame": 116,
+          "end_frame": 828,
+          "arguments": {
+            "hold_relation": "keep it stable while the pens are placed into it",
+            "target": "the pen holder",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 503,
+          "end_frame": 591,
+          "arguments": {
+            "target": "a pen on the table",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Hold",
+          "object": "the pen holder",
+          "reference": "steady"
+        },
+        "right": {
+          "primitive": "Grasp",
+          "object": "a pen on the table"
+        }
+      },
+      "instruction": "Hold the pen holder steady with the left arm, and grasp a pen on the table with the right arm.",
+      "mode": "parallel_roles",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Hold",
+          "object": "the pen holder",
+          "reference": "steady"
+        },
+        "right": {
+          "primitive": "Grasp",
+          "object": "a pen on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fill_pen_holder__arx_x5__0.annotation.json",
+      "annotation_sha256": "5faead81a160919214a6d5cb659db7456289a61361826b442b7539534ead38fa",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fill_pen_holder__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "5faead81a160919214a6d5cb659db7456289a61361826b442b7539534ead38fa",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Hold",
+          "object": "the pen holder",
+          "reference": "steady"
+        },
+        "right": {
+          "primitive": "Grasp",
+          "object": "a pen on the table"
+        }
+      }
+    },
+    {
+      "task": "fill_pen_holder",
+      "episode": 0,
+      "split": "train",
+      "card": 8,
+      "interval": [
+        592,
+        686
+      ],
+      "source_segments": {
+        "left": [
+          116,
+          828
+        ],
+        "right": [
+          592,
+          686
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Hold",
+          "start_frame": 116,
+          "end_frame": 828,
+          "arguments": {
+            "hold_relation": "keep it stable while the pens are placed into it",
+            "target": "the pen holder",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 592,
+          "end_frame": 686,
+          "arguments": {
+            "placement_relation": "into the pen holder",
+            "target": "the pen",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Hold",
+          "object": "the pen holder",
+          "reference": "steady"
+        },
+        "right": {
+          "primitive": "Place",
+          "object": "the pen",
+          "reference": "into the pen holder"
+        }
+      },
+      "instruction": "Hold the pen holder steady with the left arm, and place the pen into the pen holder with the right arm.",
+      "mode": "parallel_roles",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Hold",
+          "object": "the pen holder",
+          "reference": "steady"
+        },
+        "right": {
+          "primitive": "Place",
+          "object": "the pen",
+          "reference": "into the pen holder"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fill_pen_holder__arx_x5__0.annotation.json",
+      "annotation_sha256": "5faead81a160919214a6d5cb659db7456289a61361826b442b7539534ead38fa",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fill_pen_holder__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "5faead81a160919214a6d5cb659db7456289a61361826b442b7539534ead38fa",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Hold",
+          "object": "the pen holder",
+          "reference": "steady"
+        },
+        "right": {
+          "primitive": "Place",
+          "object": "the pen",
+          "reference": "into the pen holder"
+        }
+      }
+    },
+    {
+      "task": "fill_pen_holder",
+      "episode": 0,
+      "split": "train",
+      "card": 9,
+      "interval": [
+        687,
+        745
+      ],
+      "source_segments": {
+        "left": [
+          116,
+          828
+        ],
+        "right": [
+          687,
+          745
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Hold",
+          "start_frame": 116,
+          "end_frame": 828,
+          "arguments": {
+            "hold_relation": "keep it stable while the pens are placed into it",
+            "target": "the pen holder",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 687,
+          "end_frame": 745,
+          "arguments": {
+            "target": "a pen on the table",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Hold",
+          "object": "the pen holder",
+          "reference": "steady"
+        },
+        "right": {
+          "primitive": "Grasp",
+          "object": "a pen on the table"
+        }
+      },
+      "instruction": "Hold the pen holder steady with the left arm, and grasp a pen on the table with the right arm.",
+      "mode": "parallel_roles",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Hold",
+          "object": "the pen holder",
+          "reference": "steady"
+        },
+        "right": {
+          "primitive": "Grasp",
+          "object": "a pen on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fill_pen_holder__arx_x5__0.annotation.json",
+      "annotation_sha256": "5faead81a160919214a6d5cb659db7456289a61361826b442b7539534ead38fa",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fill_pen_holder__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "5faead81a160919214a6d5cb659db7456289a61361826b442b7539534ead38fa",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Hold",
+          "object": "the pen holder",
+          "reference": "steady"
+        },
+        "right": {
+          "primitive": "Grasp",
+          "object": "a pen on the table"
+        }
+      }
+    },
+    {
+      "task": "fill_pen_holder",
+      "episode": 0,
+      "split": "train",
+      "card": 10,
+      "interval": [
+        746,
+        828
+      ],
+      "source_segments": {
+        "left": [
+          116,
+          828
+        ],
+        "right": [
+          746,
+          828
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Hold",
+          "start_frame": 116,
+          "end_frame": 828,
+          "arguments": {
+            "hold_relation": "keep it stable while the pens are placed into it",
+            "target": "the pen holder",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 746,
+          "end_frame": 828,
+          "arguments": {
+            "placement_relation": "into the pen holder",
+            "target": "the pen",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Hold",
+          "object": "the pen holder",
+          "reference": "steady"
+        },
+        "right": {
+          "primitive": "Place",
+          "object": "the pen",
+          "reference": "into the pen holder"
+        }
+      },
+      "instruction": "Hold the pen holder steady with the left arm, and place the pen into the pen holder with the right arm.",
+      "mode": "parallel_roles",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Hold",
+          "object": "the pen holder",
+          "reference": "steady"
+        },
+        "right": {
+          "primitive": "Place",
+          "object": "the pen",
+          "reference": "into the pen holder"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fill_pen_holder__arx_x5__0.annotation.json",
+      "annotation_sha256": "5faead81a160919214a6d5cb659db7456289a61361826b442b7539534ead38fa",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fill_pen_holder__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "5faead81a160919214a6d5cb659db7456289a61361826b442b7539534ead38fa",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Hold",
+          "object": "the pen holder",
+          "reference": "steady"
+        },
+        "right": {
+          "primitive": "Place",
+          "object": "the pen",
+          "reference": "into the pen holder"
+        }
+      }
+    },
+    {
+      "task": "fill_pen_holder",
+      "episode": 0,
+      "split": "train",
+      "card": 11,
+      "interval": [
+        829,
+        885
+      ],
+      "source_segments": {
+        "left": [
+          829,
+          885
+        ],
+        "right": [
+          829,
+          885
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 829,
+          "end_frame": 885,
+          "arguments": {
+            "placement_relation": "on the table",
+            "target": "the pen holder",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "Reset",
+          "start_frame": 829,
+          "end_frame": 885,
+          "arguments": {}
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Place",
+          "object": "the pen holder",
+          "reference": "on the table"
+        }
+      },
+      "instruction": "Place the pen holder on the table with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Place",
+          "object": "the pen holder",
+          "reference": "on the table"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__fill_pen_holder__arx_x5__0.annotation.json",
+      "annotation_sha256": "5faead81a160919214a6d5cb659db7456289a61361826b442b7539534ead38fa",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__fill_pen_holder__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "5faead81a160919214a6d5cb659db7456289a61361826b442b7539534ead38fa",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Place",
+          "object": "the pen holder",
+          "reference": "on the table"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "a pen on the table",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "the pen",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_2",
+      "referring_expression": "the pen holder",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

@@ -1,0 +1,551 @@
+{
+  "task": "organize_table",
+  "source_episode": 0,
+  "split": "train",
+  "instruction": "Place the mouse on the mouse pad, push the keyboard into the frame, put the figurine on the stand, place the alarm clock on the drawer, then open the drawer and put all remaining miscellaneous items inside.",
+  "source_annotation": "ckpts/robodojo_primitive_9/annotations/robodojo__organize_table__arx_x5__0.annotation.json",
+  "source_annotation_sha256": "31fdc94660b1f3debd2dc9f96ac00fc20d3bc4ab4250d16192c6ac0c01877d5c",
+  "skills": [
+    {
+      "skill_name": "place_objects",
+      "start_frame": 0,
+      "end_frame": 492,
+      "arguments": {
+        "constraint": "with the clock on the drawer, the figurine on the stand, and the mouse on the mouse pad",
+        "destination": "at their designated locations on the table",
+        "objects": "the alarm clock, the figurine, and the mouse"
+      },
+      "instruction": "Place the alarm clock, the figurine, and the mouse at their designated locations on the table with the clock on the drawer, the figurine on the stand, and the mouse on the mouse pad."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 493,
+      "end_frame": 550,
+      "arguments": {},
+      "instruction": ""
+    },
+    {
+      "skill_name": "push_objects",
+      "start_frame": 551,
+      "end_frame": 808,
+      "arguments": {
+        "destination": "into the frame",
+        "objects": "the keyboard"
+      },
+      "instruction": "Push the keyboard into the frame."
+    },
+    {
+      "skill_name": "reset",
+      "start_frame": 809,
+      "end_frame": 837,
+      "arguments": {},
+      "instruction": ""
+    }
+  ],
+  "excluded_compositions": [],
+  "skill_slot_issues": [],
+  "records": [
+    {
+      "task": "organize_table",
+      "episode": 0,
+      "split": "train",
+      "card": 1,
+      "interval": [
+        0,
+        68
+      ],
+      "source_segments": {
+        "left": [
+          0,
+          68
+        ],
+        "right": [
+          0,
+          353
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 0,
+          "end_frame": 68,
+          "arguments": {
+            "target": "the alarm clock",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 353,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the alarm clock"
+        }
+      },
+      "instruction": "Grasp the alarm clock with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the alarm clock"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__organize_table__arx_x5__0.annotation.json",
+      "annotation_sha256": "31fdc94660b1f3debd2dc9f96ac00fc20d3bc4ab4250d16192c6ac0c01877d5c",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__organize_table__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "31fdc94660b1f3debd2dc9f96ac00fc20d3bc4ab4250d16192c6ac0c01877d5c",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the alarm clock"
+        }
+      }
+    },
+    {
+      "task": "organize_table",
+      "episode": 0,
+      "split": "train",
+      "card": 2,
+      "interval": [
+        69,
+        120
+      ],
+      "source_segments": {
+        "left": [
+          69,
+          120
+        ],
+        "right": [
+          0,
+          353
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 69,
+          "end_frame": 120,
+          "arguments": {
+            "placement_relation": "on the drawer",
+            "target": "the alarm clock",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 353,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the alarm clock",
+          "reference": "on the drawer"
+        }
+      },
+      "instruction": "Precisely place the alarm clock on the drawer with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the alarm clock",
+          "reference": "on the drawer"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__organize_table__arx_x5__0.annotation.json",
+      "annotation_sha256": "31fdc94660b1f3debd2dc9f96ac00fc20d3bc4ab4250d16192c6ac0c01877d5c",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__organize_table__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "31fdc94660b1f3debd2dc9f96ac00fc20d3bc4ab4250d16192c6ac0c01877d5c",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the alarm clock",
+          "reference": "on the drawer"
+        }
+      }
+    },
+    {
+      "task": "organize_table",
+      "episode": 0,
+      "split": "train",
+      "card": 3,
+      "interval": [
+        121,
+        246
+      ],
+      "source_segments": {
+        "left": [
+          121,
+          246
+        ],
+        "right": [
+          0,
+          353
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "start_frame": 121,
+          "end_frame": 246,
+          "arguments": {
+            "target": "the figurine",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 353,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the figurine"
+        }
+      },
+      "instruction": "Grasp the figurine with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "Grasp",
+          "object": "the figurine"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__organize_table__arx_x5__0.annotation.json",
+      "annotation_sha256": "31fdc94660b1f3debd2dc9f96ac00fc20d3bc4ab4250d16192c6ac0c01877d5c",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__organize_table__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "31fdc94660b1f3debd2dc9f96ac00fc20d3bc4ab4250d16192c6ac0c01877d5c",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "Grasp",
+          "object": "the figurine"
+        }
+      }
+    },
+    {
+      "task": "organize_table",
+      "episode": 0,
+      "split": "train",
+      "card": 4,
+      "interval": [
+        247,
+        353
+      ],
+      "source_segments": {
+        "left": [
+          247,
+          353
+        ],
+        "right": [
+          0,
+          353
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Place",
+          "start_frame": 247,
+          "end_frame": 353,
+          "arguments": {
+            "placement_relation": "on the stand",
+            "target": "the figurine",
+            "arm": "left"
+          }
+        },
+        "right": {
+          "primitive": "inactive",
+          "start_frame": 0,
+          "end_frame": 353,
+          "arguments": null
+        }
+      },
+      "normalized_lanes": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the figurine",
+          "reference": "on the stand"
+        }
+      },
+      "instruction": "Precisely place the figurine on the stand with the left arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "left": {
+          "primitive": "place_precise",
+          "object": "the figurine",
+          "reference": "on the stand"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__organize_table__arx_x5__0.annotation.json",
+      "annotation_sha256": "31fdc94660b1f3debd2dc9f96ac00fc20d3bc4ab4250d16192c6ac0c01877d5c",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__organize_table__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "31fdc94660b1f3debd2dc9f96ac00fc20d3bc4ab4250d16192c6ac0c01877d5c",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "left": {
+          "primitive": "place_precise",
+          "object": "the figurine",
+          "reference": "on the stand"
+        }
+      }
+    },
+    {
+      "task": "organize_table",
+      "episode": 0,
+      "split": "train",
+      "card": 5,
+      "interval": [
+        354,
+        441
+      ],
+      "source_segments": {
+        "left": [
+          354,
+          441
+        ],
+        "right": [
+          354,
+          441
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Reset",
+          "start_frame": 354,
+          "end_frame": 441,
+          "arguments": {}
+        },
+        "right": {
+          "primitive": "Grasp",
+          "start_frame": 354,
+          "end_frame": 441,
+          "arguments": {
+            "target": "the mouse",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the mouse"
+        }
+      },
+      "instruction": "Grasp the mouse with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "Grasp",
+          "object": "the mouse"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__organize_table__arx_x5__0.annotation.json",
+      "annotation_sha256": "31fdc94660b1f3debd2dc9f96ac00fc20d3bc4ab4250d16192c6ac0c01877d5c",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__organize_table__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "31fdc94660b1f3debd2dc9f96ac00fc20d3bc4ab4250d16192c6ac0c01877d5c",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "Grasp",
+          "object": "the mouse"
+        }
+      }
+    },
+    {
+      "task": "organize_table",
+      "episode": 0,
+      "split": "train",
+      "card": 6,
+      "interval": [
+        442,
+        492
+      ],
+      "source_segments": {
+        "left": [
+          442,
+          550
+        ],
+        "right": [
+          442,
+          492
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "inactive",
+          "start_frame": 442,
+          "end_frame": 550,
+          "arguments": null
+        },
+        "right": {
+          "primitive": "Place",
+          "start_frame": 442,
+          "end_frame": 492,
+          "arguments": {
+            "placement_relation": "on the mouse pad",
+            "target": "the mouse",
+            "arm": "right"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the mouse",
+          "reference": "on the mouse pad"
+        }
+      },
+      "instruction": "Precisely place the mouse on the mouse pad with the right arm.",
+      "mode": "single",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "right": {
+          "primitive": "place_precise",
+          "object": "the mouse",
+          "reference": "on the mouse pad"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__organize_table__arx_x5__0.annotation.json",
+      "annotation_sha256": "31fdc94660b1f3debd2dc9f96ac00fc20d3bc4ab4250d16192c6ac0c01877d5c",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__organize_table__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "31fdc94660b1f3debd2dc9f96ac00fc20d3bc4ab4250d16192c6ac0c01877d5c",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "right": {
+          "primitive": "place_precise",
+          "object": "the mouse",
+          "reference": "on the mouse pad"
+        }
+      }
+    },
+    {
+      "task": "organize_table",
+      "episode": 0,
+      "split": "train",
+      "card": 8,
+      "interval": [
+        551,
+        808
+      ],
+      "source_segments": {
+        "left": [
+          551,
+          808
+        ],
+        "right": [
+          551,
+          808
+        ]
+      },
+      "original_lanes": {
+        "left": {
+          "primitive": "Push",
+          "start_frame": 551,
+          "end_frame": 808,
+          "arguments": {
+            "push_goal": "into the frame",
+            "target": "the keyboard",
+            "arm": "both"
+          }
+        },
+        "right": {
+          "primitive": "Push",
+          "start_frame": 551,
+          "end_frame": 808,
+          "arguments": {
+            "push_goal": "into the frame",
+            "target": "the keyboard",
+            "arm": "both"
+          }
+        }
+      },
+      "normalized_lanes": {
+        "dual_arm": {
+          "primitive": "Push",
+          "object": "the keyboard",
+          "reference": "into the frame"
+        }
+      },
+      "instruction": "Use both arms to push the keyboard into the frame.",
+      "mode": "annotation_shared_action",
+      "status": "INCLUDED",
+      "primitive_action": {
+        "dual_arm": {
+          "primitive": "Push",
+          "object": "the keyboard",
+          "reference": "into the frame"
+        }
+      },
+      "slot_issues": [],
+      "annotation": "data/datasets/robodojo_primitive_9/annotations/robodojo__organize_table__arx_x5__0.annotation.json",
+      "annotation_sha256": "31fdc94660b1f3debd2dc9f96ac00fc20d3bc4ab4250d16192c6ac0c01877d5c",
+      "source_annotation": "data/datasets/robodojo_label_9/robodojo__organize_table__arx_x5__0.annotation.json",
+      "source_annotation_sha256": "31fdc94660b1f3debd2dc9f96ac00fc20d3bc4ab4250d16192c6ac0c01877d5c",
+      "executable_capability": true,
+      "demonstrated_action": {
+        "action": "execute_primitive",
+        "dual_arm": {
+          "primitive": "Push",
+          "object": "the keyboard",
+          "reference": "into the frame"
+        }
+      }
+    }
+  ],
+  "boundary_evidence": "ANNOTATION_DERIVED_NOT_PHYSICALLY_VERIFIED",
+  "binding_role": "private_source_route_not_live_scene_state",
+  "benchmark": "robodojo",
+  "source_route_complete": true,
+  "runtime_route_complete": true,
+  "object_registry": [
+    {
+      "instance_id": "role_0",
+      "referring_expression": "the alarm clock",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_1",
+      "referring_expression": "the figurine",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_2",
+      "referring_expression": "the keyboard",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    },
+    {
+      "instance_id": "role_3",
+      "referring_expression": "the mouse",
+      "binding_authority": "semantic_training_role_only_not_simulator_actor"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "audit": "outputs/bicoord_strategy_full_audit_20261125",
+  "corrected": [
+    "Explicit complete binding discipline in Prompt and Family"
+  ],
+  "families_changed": [
+    "task-family_bicoord_prior_tclean_table.md",
+    "task-family_bicoord_prior_thandover_block_with_bowls.md",
+    "task-family_bicoord_prior_tfetch_block_with_roller.md",
+    "task-family_bicoord_prior_tjigsaw.md",
+    "task-family_bicoord_prior_tcook.md",
+    "task-family_bicoord_prior_tstack_bowls.md",
+    "task-family_bicoord_prior_tput_objects_cabinet.md",
+    "task-family_bicoord_prior_texchange_pots.md",
+    "task-family_bicoord_prior_tdivide_block_tower.md",
+    "task-family_bicoord_prior_tbuild_tower_with_blocks.md",
+    "task-family_bicoord_prior_tmatch_blocks_with_signs.md",
+    "task-family_bicoord_prior_tsweep_block.md",
+    "task-family_bicoord_prior_tplace_plate_and_cup.md",
+    "task-family_bicoord_prior_tbalance_roller.md",
+    "task-family_bicoord_prior_tcollect_pens.md",
+    "task-family_bicoord_prior_textract_bottom_block_to_top.md",
+    "task-family_bicoord_prior_texchange_mics.md",
+    "task-family_bicoord_prior_tbuild_bridge.md"
+  ],
+  "online_effectiveness": "NOT_RUN"
+}

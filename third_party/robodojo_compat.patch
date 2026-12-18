@@ -1,0 +1,93 @@
+--- official/env/robot_manager/robot_manager.py
++++ training/env/robot_manager/robot_manager.py
+@@ -547,4 +547,5 @@
+                 yml_path=robot.curobo_yml_path,
+                 table_height=0.74 - root_pose[2],
++                device=self.device,
+             )
+             self.ik_solver[robot.robot_name] = self.planner[robot.robot_name]
+--- official/env/planner_manager/curobo_planner.py
++++ training/env/planner_manager/curobo_planner.py
+@@ -32,4 +32,5 @@
+         yml_path=None,
+         table_height=0.74,
++        device=None,
+     ):
+         if yml_path is not None:
+@@ -68,5 +69,10 @@
+             self._active_to_cspace_idx.append(self.cspace_joint_names.index(joint_name))
+ 
+-        self.device_cfg = DeviceCfg()
++        # Physics may use the native CPU/USD particle/conveyor path; CuRobo
++        # itself still requires CUDA streams and must not inherit that device.
++        planner_device = torch.device(device) if device is not None else None
++        if planner_device is None or planner_device.type == "cpu":
++            planner_device = torch.device(f"cuda:{torch.cuda.current_device()}")
++        self.device_cfg = DeviceCfg(device=planner_device)
+ 
+         self.use_cuda_graph = True
+--- official/env/scene_manager/layout_manager.py
++++ training/env/scene_manager/layout_manager.py
+@@ -432,4 +432,11 @@
+                 env_pos = deepcopy(self.scene_manager.env_origins[env_idx]).to(device)
+                 pos = pos + env_pos
++            # Layout/reward geometry uses NumPy (as does the garment branch).
++            # Isaac articulations may now return CUDA tensors; copy at this
++            # public geometry boundary rather than implicitly converting them.
++            if isinstance(pos, torch.Tensor):
++                pos = pos.detach().cpu().numpy()
++            if isinstance(rot, torch.Tensor):
++                rot = rot.detach().cpu().numpy()
+             return (pos, rot)
+         elif instance_type in ["garment", "geometry"]:
+--- official/env/scene_manager/objects/geometry.py
++++ training/env/scene_manager/objects/geometry.py
+@@ -273,8 +273,6 @@
+         root_pose = torch.cat([translation, orientation])
+         if is_relative and hasattr(self, "env_origin"):
+-            env_origin_tensor = (
+-                torch.tensor(self.env_origin, dtype=torch.float32, device=root_pose.device)
+-                if isinstance(self.env_origin, np.ndarray)
+-                else self.env_origin
++            env_origin_tensor = torch.as_tensor(
++                self.env_origin, dtype=root_pose.dtype, device=root_pose.device
+             )
+             if env_origin_tensor.dim() == 0:
+--- official/env/scene_manager/objects/articulation.py
++++ training/env/scene_manager/objects/articulation.py
+@@ -233,6 +233,11 @@
+         self.physics_sim_view = SimulationManager.get_physics_sim_view()
+         super().initialize(physics_sim_view=self.physics_sim_view)
+-        self.upper_joint_positions = self.dof_properties["upper"].copy()
+-        self.lower_joint_positions = self.dof_properties["lower"].copy()
++        # SingleArticulation.dof_properties builds a NumPy structured array
++        # from GPU max-effort tensors even when only joint limits are needed.
++        limits = self._articulation_view.get_dof_limits()[0]
++        if isinstance(limits, torch.Tensor):
++            limits = limits.detach().cpu().numpy()
++        self.upper_joint_positions = np.asarray(limits)[:, 1].copy()
++        self.lower_joint_positions = np.asarray(limits)[:, 0].copy()
+         self.initial_joint_positions = self.get_current_joint_positions()
+         self.initial_drive_targets = self._capture_drive_targets()
+--- official/env/camera_manager/capture/tiled_capture_manager.py
++++ training/env/camera_manager/capture/tiled_capture_manager.py
+@@ -128,5 +128,5 @@
+                 import warp as wp
+ 
+-                self._output_buffers[cam_id][annotator_name] = wp.zeros(shape, dtype=spec["dtype"], device="cuda:0")
++                self._output_buffers[cam_id][annotator_name] = wp.zeros(shape, dtype=spec["dtype"], device=str(self.device))
+ 
+     def step(self, env_ids: List[int] = None, cam_ids: List[int] = None) -> List[List[List[any]]]:
+--- official/env/camera_manager/capture/camera_view.py
++++ training/env/camera_manager/capture/camera_view.py
+@@ -309,4 +309,10 @@
+             tiled_data: wp.array = data
+             info = {}
++        # CPU physics/capture buffers may make Replicator return NumPy rather
++        # than a Warp array. Normalize representation before reshape kernels;
++        # keep the requested output device and original pixel channel order.
++        if isinstance(tiled_data, np.ndarray):
++            tiled_data = wp.array(np.ascontiguousarray(tiled_data),
++                                  dtype=spec["dtype"], device=output_device)
+         # tiled image
+         if tiled:

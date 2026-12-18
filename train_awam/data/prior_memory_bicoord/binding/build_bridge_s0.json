@@ -1,0 +1,866 @@
+{
+  "records": [
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the left blue block"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the right blue block"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "primitive_id": "build_bridge/released/0",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the left blue block",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the left blue block"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 64,
+                "kind": "close",
+                "start": 51
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 64,
+                  "kind": "close",
+                  "start": 51
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "7f4263b2975e3640dba751c0df42d4f8262c85fa0fe8e43ea08cb4f28a95d7e5"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 51,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__build_bridge__clean__65::visual-cycle:left:0",
+            "pixel_xy": [
+              107.14,
+              150.51
+            ],
+            "referring_expression": "the left blue block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the right blue block",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the right blue block"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 64,
+                "kind": "close",
+                "start": 51
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 64,
+                  "kind": "close",
+                  "start": 51
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "7f4263b2975e3640dba751c0df42d4f8262c85fa0fe8e43ea08cb4f28a95d7e5"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 51,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__build_bridge__clean__65::visual-cycle:right:0",
+            "pixel_xy": [
+              230.71,
+              152.88
+            ],
+            "referring_expression": "the right blue block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__build_bridge__clean__65/native-stage-0",
+        "step_id": "7a2b222e6af9ae93a45275f4649713d2ceb49f403d045860e3d961afe42c7e42"
+      },
+      "released_wam_condition": "Pick up the blue block on the left with the left arm, and pick up the blue block on the right with the right arm.",
+      "skill_id": "bicoord__build_bridge__clean__65/native-stage-0",
+      "skill_instruction": "Pick up two blue blocks.",
+      "skill_name": "acquire_objects",
+      "source_interval": [
+        0,
+        64
+      ],
+      "type": "grasp",
+      "v4_primitive": "Grasp"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the left blue block"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the right blue block"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "position_goal": "reach the placement position",
+      "primitive_id": "build_bridge/released/1",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the left support position",
+            "target": "the left blue block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the left support position",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the left blue block"
+          },
+          "destination": {
+            "category": "position",
+            "instance_id": "semantic-reference:left_support_position",
+            "referring_expression": "the left support position"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 64,
+                "kind": "close",
+                "start": 51
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 64,
+                  "kind": "close",
+                  "start": 51
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "7f4263b2975e3640dba751c0df42d4f8262c85fa0fe8e43ea08cb4f28a95d7e5"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 51,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__build_bridge__clean__65::visual-cycle:left:0",
+            "pixel_xy": [
+              107.14,
+              150.51
+            ],
+            "referring_expression": "the left blue block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "reach the placement position",
+            "reference": "the right support position",
+            "target": "the right blue block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the right support position",
+            "effect_description": "reach the placement position",
+            "position_goal": "reach the placement position",
+            "target": "the right blue block"
+          },
+          "destination": {
+            "category": "position",
+            "instance_id": "semantic-reference:right_support_position",
+            "referring_expression": "the right support position"
+          },
+          "effect_description": "reach the placement position",
+          "position_goal": "reach the placement position",
+          "primitive": "Carry",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 64,
+                "kind": "close",
+                "start": 51
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 64,
+                  "kind": "close",
+                  "start": 51
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "7f4263b2975e3640dba751c0df42d4f8262c85fa0fe8e43ea08cb4f28a95d7e5"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 51,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__build_bridge__clean__65::visual-cycle:right:0",
+            "pixel_xy": [
+              230.71,
+              152.88
+            ],
+            "referring_expression": "the right blue block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__build_bridge__clean__65/native-stage-1",
+        "step_id": "33abccfec4bea2a96b9be3f3b247c7f58d9da406210c12e441b0493b34985e04"
+      },
+      "released_wam_condition": "Place the blue block on the left to keep a proper distance with the right block with the left arm, and place the blue block on the right to keep a proper distance with the left block with the right arm.",
+      "skill_id": "bicoord__build_bridge__clean__65/native-stage-1",
+      "skill_instruction": "Place two blue blocks at proper distance.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        65,
+        112
+      ],
+      "type": "move",
+      "v4_primitive": "Carry"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:0",
+          "referring_expression": "the left blue block"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:0",
+          "referring_expression": "the right blue block"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "placement_relation": "on the left support position",
+      "primitive_id": "build_bridge/released/2",
+      "released_step": {
+        "dependency": "parallel",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "on the left support position",
+            "reference": "the left support position",
+            "target": "the left blue block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the left support position",
+            "effect_description": "on the left support position",
+            "placement_relation": "on the left support position",
+            "target": "the left blue block"
+          },
+          "destination": {
+            "category": "position",
+            "instance_id": "semantic-reference:left_support_position",
+            "referring_expression": "the left support position"
+          },
+          "effect_description": "on the left support position",
+          "placement_relation": "on the left support position",
+          "primitive": "Place",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 64,
+                "kind": "close",
+                "start": 51
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 64,
+                  "kind": "close",
+                  "start": 51
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "7f4263b2975e3640dba751c0df42d4f8262c85fa0fe8e43ea08cb4f28a95d7e5"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 51,
+            "instance_id": "visual-cycle:left:0",
+            "instance_uid": "bicoord__build_bridge__clean__65::visual-cycle:left:0",
+            "pixel_xy": [
+              107.14,
+              150.51
+            ],
+            "referring_expression": "the left blue block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "on the right support position",
+            "reference": "the right support position",
+            "target": "the right blue block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the right support position",
+            "effect_description": "on the right support position",
+            "placement_relation": "on the right support position",
+            "target": "the right blue block"
+          },
+          "destination": {
+            "category": "position",
+            "instance_id": "semantic-reference:right_support_position",
+            "referring_expression": "the right support position"
+          },
+          "effect_description": "on the right support position",
+          "placement_relation": "on the right support position",
+          "primitive": "Place",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 64,
+                "kind": "close",
+                "start": 51
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 64,
+                  "kind": "close",
+                  "start": 51
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "7f4263b2975e3640dba751c0df42d4f8262c85fa0fe8e43ea08cb4f28a95d7e5"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 51,
+            "instance_id": "visual-cycle:right:0",
+            "instance_uid": "bicoord__build_bridge__clean__65::visual-cycle:right:0",
+            "pixel_xy": [
+              230.71,
+              152.88
+            ],
+            "referring_expression": "the right blue block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__build_bridge__clean__65/native-stage-1",
+        "step_id": "d8c40a5bd384d34c42bc0f058e487543b24ef213300dbe8e04f64ff181117f42"
+      },
+      "released_wam_condition": "Place the blue block on the left to keep a proper distance with the right block with the left arm, and place the blue block on the right to keep a proper distance with the left block with the right arm.",
+      "skill_id": "bicoord__build_bridge__clean__65/native-stage-1",
+      "skill_instruction": "Place two blue blocks at proper distance.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        113,
+        129
+      ],
+      "type": "place",
+      "v4_primitive": "Place"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:1",
+          "referring_expression": "the red block"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:1",
+          "referring_expression": "the red block"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "primitive_id": "build_bridge/released/3",
+      "released_step": {
+        "dependency": "coupled",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the red block",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "left",
+            "target": "the red block"
+          },
+          "controller": "left",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 209,
+                "kind": "close",
+                "start": 196
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 209,
+                  "kind": "close",
+                  "start": 196
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "7f4263b2975e3640dba751c0df42d4f8262c85fa0fe8e43ea08cb4f28a95d7e5"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 196,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__build_bridge__clean__65::visual-cycle:left:1",
+            "pixel_xy": [
+              102.16,
+              76.03
+            ],
+            "referring_expression": "the red block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": null,
+            "reference": null,
+            "target": "the red block",
+            "tool": null
+          },
+          "arguments": {
+            "controller": "right",
+            "target": "the red block"
+          },
+          "controller": "right",
+          "primitive": "Grasp",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 209,
+                "kind": "close",
+                "start": 196
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 209,
+                  "kind": "close",
+                  "start": 196
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "7f4263b2975e3640dba751c0df42d4f8262c85fa0fe8e43ea08cb4f28a95d7e5"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 196,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__build_bridge__clean__65::visual-cycle:right:1",
+            "pixel_xy": [
+              205.12,
+              79.19
+            ],
+            "referring_expression": "the red block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__build_bridge__clean__65/native-stage-2",
+        "step_id": "92d73d8e0c0beb283bbcfa92d8465d52e5a26487d95e67e1afbbe28d143cbe0e"
+      },
+      "released_wam_condition": "Collaborate with both arms to pick up the red block.",
+      "skill_id": "bicoord__build_bridge__clean__65/native-stage-2",
+      "skill_instruction": "Pick up the red block.",
+      "skill_name": "acquire_objects",
+      "source_interval": [
+        130,
+        209
+      ],
+      "type": "grasp",
+      "v4_primitive": "Grasp"
+    },
+    {
+      "arguments": {
+        "left_object": {
+          "instance_id": "visual-cycle:left:1",
+          "referring_expression": "the red block"
+        },
+        "right_object": {
+          "instance_id": "visual-cycle:right:1",
+          "referring_expression": "the red block"
+        }
+      },
+      "binding_provider": "released_primitivewam_review_plus_physics_catalog_v1",
+      "interaction_mode": "dual_independent",
+      "placement_relation": "across the two blue support blocks, with one support under each end",
+      "primitive_id": "build_bridge/released/6",
+      "released_step": {
+        "dependency": "coupled",
+        "left": {
+          "_canonical_expressions": {
+            "receiver": "across the two blue support blocks, with one support under each end",
+            "reference": "the two blue support blocks",
+            "target": "the red block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the two blue support blocks",
+            "effect_description": "across the two blue support blocks, with one support under each end",
+            "placement_relation": "across the two blue support blocks, with one support under each end",
+            "target": "the red block"
+          },
+          "destination": {
+            "category": "blocks",
+            "instance_id": "semantic-reference:two_blue_support_blocks",
+            "referring_expression": "the two blue support blocks"
+          },
+          "effect_description": "across the two blue support blocks, with one support under each end",
+          "placement_relation": "across the two blue support blocks, with one support under each end",
+          "primitive": "Place",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 209,
+                "kind": "close",
+                "start": 196
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 209,
+                  "kind": "close",
+                  "start": 196
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "7f4263b2975e3640dba751c0df42d4f8262c85fa0fe8e43ea08cb4f28a95d7e5"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 196,
+            "instance_id": "visual-cycle:left:1",
+            "instance_uid": "bicoord__build_bridge__clean__65::visual-cycle:left:1",
+            "pixel_xy": [
+              102.16,
+              76.03
+            ],
+            "referring_expression": "the red block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "right": {
+          "_canonical_expressions": {
+            "receiver": "across the two blue support blocks, with one support under each end",
+            "reference": "the two blue support blocks",
+            "target": "the red block",
+            "tool": null
+          },
+          "arguments": {
+            "destination": "the two blue support blocks",
+            "effect_description": "across the two blue support blocks, with one support under each end",
+            "placement_relation": "across the two blue support blocks, with one support under each end",
+            "target": "the red block"
+          },
+          "destination": {
+            "category": "blocks",
+            "instance_id": "semantic-reference:two_blue_support_blocks",
+            "referring_expression": "the two blue support blocks"
+          },
+          "effect_description": "across the two blue support blocks, with one support under each end",
+          "placement_relation": "across the two blue support blocks, with one support under each end",
+          "primitive": "Place",
+          "target": {
+            "binding_evidence": {
+              "close_command": {
+                "after": 0.0,
+                "before": 1.0,
+                "end": 209,
+                "kind": "close",
+                "start": 196
+              },
+              "closing_components": [
+                {
+                  "after": 0.0,
+                  "before": 1.0,
+                  "end": 209,
+                  "kind": "close",
+                  "start": 196
+                }
+              ],
+              "contact_counts": {},
+              "physical_control": "UNKNOWN",
+              "provider": "current_episode_contact_or_tcp_projection",
+              "source_sha256": "7f4263b2975e3640dba751c0df42d4f8262c85fa0fe8e43ea08cb4f28a95d7e5"
+            },
+            "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+            "camera": "head_camera",
+            "frame": 196,
+            "instance_id": "visual-cycle:right:1",
+            "instance_uid": "bicoord__build_bridge__clean__65::visual-cycle:right:1",
+            "pixel_xy": [
+              205.12,
+              79.19
+            ],
+            "referring_expression": "the red block",
+            "visibility_gate": "REVIEW_REQUIRED"
+          }
+        },
+        "schema_version": "4.0",
+        "skill_id": "bicoord__build_bridge__clean__65/native-stage-3",
+        "step_id": "f2c2a0e911647b83c468765c7ad02a35af32b9887bd5661cf0ba214c6e57b5d2"
+      },
+      "released_wam_condition": "Collaborate with both arms to place the red block with two blue blocks exactly under both ends.",
+      "skill_id": "bicoord__build_bridge__clean__65/native-stage-3",
+      "skill_instruction": "Place the red block with two blue blocks exactly under both ends.",
+      "skill_name": "place_objects",
+      "source_interval": [
+        270,
+        304
+      ],
+      "type": "place",
+      "v4_primitive": "Place"
+    }
+  ],
+  "object_registry": [
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 64,
+          "kind": "close",
+          "start": 51
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 64,
+            "kind": "close",
+            "start": 51
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "7f4263b2975e3640dba751c0df42d4f8262c85fa0fe8e43ea08cb4f28a95d7e5"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 51,
+      "instance_id": "visual-cycle:left:0",
+      "instance_uid": "bicoord__build_bridge__clean__65::visual-cycle:left:0",
+      "pixel_xy": [
+        107.14,
+        150.51
+      ],
+      "referring_expression": "the left blue block",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 64,
+          "kind": "close",
+          "start": 51
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 64,
+            "kind": "close",
+            "start": 51
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "7f4263b2975e3640dba751c0df42d4f8262c85fa0fe8e43ea08cb4f28a95d7e5"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 51,
+      "instance_id": "visual-cycle:right:0",
+      "instance_uid": "bicoord__build_bridge__clean__65::visual-cycle:right:0",
+      "pixel_xy": [
+        230.71,
+        152.88
+      ],
+      "referring_expression": "the right blue block",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "category": "position",
+      "instance_id": "semantic-reference:left_support_position",
+      "referring_expression": "the left support position"
+    },
+    {
+      "category": "position",
+      "instance_id": "semantic-reference:right_support_position",
+      "referring_expression": "the right support position"
+    },
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 209,
+          "kind": "close",
+          "start": 196
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 209,
+            "kind": "close",
+            "start": 196
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "7f4263b2975e3640dba751c0df42d4f8262c85fa0fe8e43ea08cb4f28a95d7e5"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 196,
+      "instance_id": "visual-cycle:left:1",
+      "instance_uid": "bicoord__build_bridge__clean__65::visual-cycle:left:1",
+      "pixel_xy": [
+        102.16,
+        76.03
+      ],
+      "referring_expression": "the red block",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "binding_evidence": {
+        "close_command": {
+          "after": 0.0,
+          "before": 1.0,
+          "end": 209,
+          "kind": "close",
+          "start": 196
+        },
+        "closing_components": [
+          {
+            "after": 0.0,
+            "before": 1.0,
+            "end": 209,
+            "kind": "close",
+            "start": 196
+          }
+        ],
+        "contact_counts": {},
+        "physical_control": "UNKNOWN",
+        "provider": "current_episode_contact_or_tcp_projection",
+        "source_sha256": "7f4263b2975e3640dba751c0df42d4f8262c85fa0fe8e43ea08cb4f28a95d7e5"
+      },
+      "binding_status": "TCP_PROJECTION_REQUIRES_VISUAL_REVIEW",
+      "camera": "head_camera",
+      "frame": 196,
+      "instance_id": "visual-cycle:right:1",
+      "instance_uid": "bicoord__build_bridge__clean__65::visual-cycle:right:1",
+      "pixel_xy": [
+        205.12,
+        79.19
+      ],
+      "referring_expression": "the red block",
+      "visibility_gate": "REVIEW_REQUIRED"
+    },
+    {
+      "category": "blocks",
+      "instance_id": "semantic-reference:two_blue_support_blocks",
+      "referring_expression": "the two blue support blocks"
+    }
+  ],
+  "source_episode": "data/datasets/bicoord_source/build_bridge/demo_clean/data/episode65.hdf5",
+  "instruction": "Pick up two blue blocks Then Place two blue blocks at proper distance Then Pick up the red block Then Place the red block with two blue blocks exactly under both ends.",
+  "actor_attributes": {},
+  "sources": [
+    {
+      "path": "data/datasets/bicoord_source/build_bridge/demo_clean/data/episode65.hdf5",
+      "sha256": "7f4263b2975e3640dba751c0df42d4f8262c85fa0fe8e43ea08cb4f28a95d7e5"
+    }
+  ]
+}

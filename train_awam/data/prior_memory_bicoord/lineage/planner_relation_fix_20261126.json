@@ -1,0 +1,6 @@
+{
+  "source": "outputs/bicoord_planner_relation_fix_20261126/memory_before",
+  "scope": "Original instance vs current owner; grounded destination; control/support check before dependent action",
+  "effectiveness": "NOT_RUN",
+  "bindings_unchanged": true
+}
